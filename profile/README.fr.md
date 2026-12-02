@@ -53,6 +53,7 @@
 
 Nous aidons les fondateurs, les organisations et les communautés à transformer leurs idées en solutions concrètes : des produits numériques et systèmes opérationnels intégrés aux récits porteurs de sens, plateformes d’apprentissage et programmes collaboratifs.
 
+<br clear="all">
 <p align="center">
   <img src="../assets/svg/motion/strategy-to-growth.fr.svg" width="781" alt="Flux de la stratégie à la croissance">
 </p>
@@ -331,6 +332,7 @@ Que vous souhaitiez entrer sur le marché indonésien, établir une présence lo
 
 ### <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> Notre parcours de bout en bout
 
+<br clear="all">
 <img src="../assets/svg/motion/end-to-end.fr.svg" width="756" alt="Flux animé de bout en bout de Sophistec">
 
 </div>
@@ -745,6 +747,7 @@ Sophistec associe réflexion produit, ingénierie logicielle, intelligence
 artificielle, données, infrastructure et intégration de systèmes afin de construire
 des produits numériques concrets de bout en bout.
 
+<br clear="all">
 <p align="center">
 <img src="../assets/svg/motion/technology.fr.svg" width="786" alt="Workflow technologique Sophistec">
 </p>
@@ -1125,6 +1128,7 @@ responsables et conçues pour évoluer**.
 
 ## <img src="../assets/mascots/sophistec-omnichannel-badge.webp?v=3" height="56" align="absmiddle" alt=""> La boucle d’ingénierie Sophistec
 
+<br clear="all">
 <p align="center">
 <img src="../assets/svg/motion/engineering-loop.fr.svg" width="787" alt="Animation de la boucle d’ingénierie Sophistec">
 </p>
@@ -1169,6 +1173,7 @@ des disciplines isolées.
 
 ## <img src="../assets/mascots/sophistec-aivora-badge.webp?v=3" height="56" align="absmiddle" alt=""> Architecture produit native de l’IA
 
+<br clear="all">
 <p align="center">
 <img src="../assets/svg/motion/ai-native.fr.svg" width="681" alt="Animation de l’architecture native de l’IA de Sophistec">
 </p>

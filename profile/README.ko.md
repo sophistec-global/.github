@@ -53,6 +53,7 @@
 
 우리는 창업가, 조직, 커뮤니티가 아이디어를 실용적인 솔루션으로 전환하도록 돕습니다. 디지털 제품과 통합 운영 시스템부터 의미 있는 스토리, 학습 플랫폼, 협업 프로그램까지 폭넓게 지원합니다.
 
+<br clear="all">
 <p align="center">
   <img src="../assets/svg/motion/strategy-to-growth.ko.svg" width="522" alt="전략에서 성장까지의 워크플로">
 </p>
@@ -331,6 +332,7 @@ Sophistec는 비즈니스 전략, 기술, 창의성, 성장, 교육, 커뮤니�
 
 ### <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> 우리의 엔드투엔드 여정
 
+<br clear="all">
 <img src="../assets/svg/motion/end-to-end.ko.svg" width="590" alt="Sophistec 엔드투엔드 워크플로">
 
 </div>
@@ -739,6 +741,7 @@ Sophistec는 제품 사고, 소프트웨어 엔지니어링, 인공지능,
 데이터, 인프라, 시스템 통합을 결합하여
 실용적인 디지털 제품을 엔드투엔드로 구축합니다.
 
+<br clear="all">
 <p align="center">
 <img src="../assets/svg/motion/technology.ko.svg" width="597" alt="Sophistec 기술 워크플로">
 </p>
@@ -1119,6 +1122,7 @@ AI는 개발을 가속하고, 반복 작업을 자동화하며, 지식에 대한
 
 ## <img src="../assets/mascots/sophistec-omnichannel-badge.webp?v=3" height="56" align="absmiddle" alt=""> Sophistec 엔지니어링 루프
 
+<br clear="all">
 <p align="center">
 <img src="../assets/svg/motion/engineering-loop.ko.svg" width="526" alt="Sophistec 엔지니어링 루프 애니메이션">
 </p>
@@ -1163,6 +1167,7 @@ Sophistec는 프론트엔드, 백엔드, 인프라, 데이터, AI를
 
 ## <img src="../assets/mascots/sophistec-aivora-badge.webp?v=3" height="56" align="absmiddle" alt=""> AI 네이티브 제품 아키텍처
 
+<br clear="all">
 <p align="center">
 <img src="../assets/svg/motion/ai-native.ko.svg" width="601" alt="Sophistec AI 네이티브 아키텍처 애니메이션">
 </p>

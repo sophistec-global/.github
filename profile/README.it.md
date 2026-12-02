@@ -53,6 +53,7 @@
 
 Aiutiamo founder, organizzazioni e community a trasformare le idee in soluzioni concrete: dai prodotti digitali e sistemi operativi integrati a storie di valore, piattaforme di apprendimento e programmi collaborativi.
 
+<br clear="all">
 <p align="center">
   <img src="../assets/svg/motion/strategy-to-growth.it.svg" width="651" alt="Workflow dalla strategia alla crescita">
 </p>
@@ -331,6 +332,7 @@ Che si tratti di entrare nel mercato indonesiano, creare una presenza locale, sv
 
 ### <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> Il nostro percorso end-to-end
 
+<br clear="all">
 <img src="../assets/svg/motion/end-to-end.it.svg" width="796" alt="Workflow end-to-end animato di Sophistec">
 
 </div>
@@ -745,6 +747,7 @@ Sophistec combina product thinking, software engineering, intelligenza
 artificiale, dati, infrastruttura e integrazione di sistemi per realizzare
 prodotti digitali concreti end-to-end.
 
+<br clear="all">
 <p align="center">
 <img src="../assets/svg/motion/technology.it.svg" width="701" alt="Workflow tecnologico Sophistec">
 </p>
@@ -1123,6 +1126,7 @@ responsabile e progettata per evolvere**.
 
 ## <img src="../assets/mascots/sophistec-omnichannel-badge.webp?v=3" height="56" align="absmiddle" alt=""> Il ciclo di engineering Sophistec
 
+<br clear="all">
 <p align="center">
 <img src="../assets/svg/motion/engineering-loop.it.svg" width="738" alt="Animazione del ciclo di engineering Sophistec">
 </p>
@@ -1167,6 +1171,7 @@ discipline isolate.
 
 ## <img src="../assets/mascots/sophistec-aivora-badge.webp?v=3" height="56" align="absmiddle" alt=""> Architettura di prodotto AI-native
 
+<br clear="all">
 <p align="center">
 <img src="../assets/svg/motion/ai-native.it.svg" width="673" alt="Animazione dell’architettura AI-native Sophistec">
 </p>

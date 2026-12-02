@@ -53,6 +53,7 @@
 
 Kami membantu founder, organisasi, dan komunitas mengubah ide menjadi solusi praktis: mulai dari produk digital dan sistem operasional terintegrasi hingga cerita yang bermakna, platform pembelajaran, dan program kolaboratif.
 
+<br clear="all">
 <p align="center">
   <img src="../assets/svg/motion/strategy-to-growth.id.svg" width="608" alt="Strategy to growth workflow">
 </p>
@@ -331,6 +332,7 @@ Baik Anda sedang memasuki pasar Indonesia, membangun kehadiran lokal, mengembang
 
 ### <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> Perjalanan End-to-End Kami
 
+<br clear="all">
 <img src="../assets/svg/motion/end-to-end.id.svg" width="667" alt="Sophistec animated end-to-end workflow">
 
 </div>
@@ -745,6 +747,7 @@ Sophistec menggabungkan product thinking, software engineering, artificial
 intelligence, data, infrastruktur, dan integrasi sistem untuk membangun
 produk digital praktis secara end-to-end.
 
+<br clear="all">
 <p align="center">
 <img src="../assets/svg/motion/technology.id.svg" width="640" alt="Sophistec technology workflow">
 </p>
@@ -1124,6 +1127,7 @@ bertanggung jawab, dan dirancang untuk terus berkembang**.
 
 ## <img src="../assets/mascots/sophistec-omnichannel-badge.webp?v=3" height="56" align="absmiddle" alt=""> Siklus Engineering Sophistec
 
+<br clear="all">
 <p align="center">
 <img src="../assets/svg/motion/engineering-loop.id.svg" width="745" alt="Sophistec engineering loop animation">
 </p>
@@ -1168,6 +1172,7 @@ disiplin yang terpisah.
 
 ## <img src="../assets/mascots/sophistec-aivora-badge.webp?v=3" height="56" align="absmiddle" alt=""> Arsitektur Produk AI-Native
 
+<br clear="all">
 <p align="center">
 <img src="../assets/svg/motion/ai-native.id.svg" width="635" alt="Sophistec AI-native architecture animation">
 </p>

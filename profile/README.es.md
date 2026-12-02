@@ -53,6 +53,7 @@
 
 Ayudamos a fundadores, organizaciones y comunidades a convertir ideas en soluciones prácticas: desde productos digitales y sistemas operativos integrados hasta historias con propósito, plataformas de aprendizaje y programas colaborativos.
 
+<br clear="all">
 <p align="center">
   <img src="../assets/svg/motion/strategy-to-growth.es.svg" width="762" alt="Flujo de trabajo desde la estrategia hasta el crecimiento">
 </p>
@@ -331,6 +332,7 @@ Ya sea que estés entrando al mercado de Indonesia, estableciendo presencia loca
 
 ### <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> Nuestro recorrido de principio a fin
 
+<br clear="all">
 <img src="../assets/svg/motion/end-to-end.es.svg" width="776" alt="Flujo animado de principio a fin de Sophistec">
 
 </div>
@@ -743,6 +745,7 @@ Sophistec combina pensamiento de producto, ingeniería de software, inteligencia
 artificial, datos, infraestructura e integración de sistemas para construir
 productos digitales prácticos de principio a fin.
 
+<br clear="all">
 <p align="center">
 <img src="../assets/svg/motion/technology.es.svg" width="686" alt="Flujo tecnológico de Sophistec">
 </p>
@@ -1126,6 +1129,7 @@ responsable y diseñada para evolucionar**.
 
 ## <img src="../assets/mascots/sophistec-omnichannel-badge.webp?v=3" height="56" align="absmiddle" alt=""> El ciclo de ingeniería de Sophistec
 
+<br clear="all">
 <p align="center">
 <img src="../assets/svg/motion/engineering-loop.es.svg" width="758" alt="Animación del ciclo de ingeniería de Sophistec">
 </p>
@@ -1169,6 +1173,7 @@ de tratar frontend, backend, infraestructura, datos e IA como disciplinas aislad
 
 ## <img src="../assets/mascots/sophistec-aivora-badge.webp?v=3" height="56" align="absmiddle" alt=""> Arquitectura de producto nativa de IA
 
+<br clear="all">
 <p align="center">
 <img src="../assets/svg/motion/ai-native.es.svg" width="718" alt="Animación de arquitectura nativa de IA de Sophistec">
 </p>

@@ -53,6 +53,7 @@
 
 We help founders, organizations, and communities turn ideas into practical solutions: from digital products and integrated operational systems to meaningful stories, learning platforms, and collaborative programs.
 
+<br clear="all">
 <p align="center">
   <img src="../assets/svg/motion/strategy-to-growth.en.svg" width="608" alt="Strategy to growth workflow">
 </p>
@@ -331,6 +332,7 @@ Whether you are entering the Indonesian market, establishing a local presence, b
 
 ### <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> Our End-to-End Journey
 
+<br clear="all">
 <img src="../assets/svg/motion/end-to-end.en.svg" width="667" alt="Sophistec animated end-to-end workflow">
 
 </div>
@@ -745,6 +747,7 @@ Sophistec combines product thinking, software engineering, artificial
 intelligence, data, infrastructure, and system integration to build
 practical digital products from end to end.
 
+<br clear="all">
 <p align="center">
 <img src="../assets/svg/motion/technology.en.svg" width="640" alt="Sophistec technology workflow">
 </p>
@@ -1125,6 +1128,7 @@ responsible, and designed to evolve**.
 
 ## <img src="../assets/mascots/sophistec-omnichannel-badge.webp?v=3" height="56" align="absmiddle" alt=""> The Sophistec Engineering Loop
 
+<br clear="all">
 <p align="center">
 <img src="../assets/svg/motion/engineering-loop.en.svg" width="745" alt="Sophistec engineering loop animation">
 </p>
@@ -1169,6 +1173,7 @@ isolated disciplines.
 
 ## <img src="../assets/mascots/sophistec-aivora-badge.webp?v=3" height="56" align="absmiddle" alt=""> AI-Native Product Architecture
 
+<br clear="all">
 <p align="center">
 <img src="../assets/svg/motion/ai-native.en.svg" width="635" alt="Sophistec AI-native architecture animation">
 </p>

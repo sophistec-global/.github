@@ -53,6 +53,7 @@
 
 私たちは、創業者、組織、コミュニティがアイデアを実用的なソリューションへ変えることを支援します。デジタルプロダクトや統合型業務システムから、意義あるストーリー、学習プラットフォーム、協働プログラムまで幅広く対応します。
 
+<br clear="all">
 <p align="center">
   <img src="../assets/svg/motion/strategy-to-growth.ja.svg" width="552" alt="戦略から成長までのワークフロー">
 </p>
@@ -331,6 +332,7 @@ Sophistec は、ビジネス戦略、テクノロジー、クリエイティビ�
 
 ### <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> エンドツーエンドのジャーニー
 
+<br clear="all">
 <img src="../assets/svg/motion/end-to-end.ja.svg" width="612" alt="Sophistec エンドツーエンドワークフロー">
 
 </div>
@@ -739,6 +741,7 @@ Sophistec は、プロダクト思考、ソフトウェアエンジニアリン�
 データ、インフラストラクチャ、システム統合を組み合わせ、
 実用的なデジタルプロダクトをエンドツーエンドで構築します。
 
+<br clear="all">
 <p align="center">
 <img src="../assets/svg/motion/technology.ja.svg" width="687" alt="Sophistec テクノロジーワークフロー">
 </p>
@@ -1119,6 +1122,7 @@ AI は開発を加速し、反復作業を自動化し、知識へのアクセ�
 
 ## <img src="../assets/mascots/sophistec-omnichannel-badge.webp?v=3" height="56" align="absmiddle" alt=""> Sophistec エンジニアリングループ
 
+<br clear="all">
 <p align="center">
 <img src="../assets/svg/motion/engineering-loop.ja.svg" width="634" alt="Sophistec エンジニアリングループ">
 </p>
@@ -1163,6 +1167,7 @@ Sophistec は、フロントエンド、バックエンド、インフラ、デ�
 
 ## <img src="../assets/mascots/sophistec-aivora-badge.webp?v=3" height="56" align="absmiddle" alt=""> AIネイティブ・プロダクトアーキテクチャ
 
+<br clear="all">
 <p align="center">
 <img src="../assets/svg/motion/ai-native.ja.svg" width="672" alt="Sophistec AIネイティブアーキテクチャ">
 </p>

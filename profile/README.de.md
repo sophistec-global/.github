@@ -53,6 +53,7 @@
 
 Wir unterstützen Gründer, Organisationen und Communities dabei, Ideen in praktische Lösungen zu verwandeln: von digitalen Produkten und integrierten Betriebssystemen bis hin zu wirkungsvollen Geschichten, Lernplattformen und kollaborativen Programmen.
 
+<br clear="all">
 <p align="center">
   <img src="../assets/svg/motion/strategy-to-growth.de.svg" width="697" alt="Workflow von der Strategie bis zum Wachstum">
 </p>
@@ -331,6 +332,7 @@ Ob Markteintritt in Indonesien, Aufbau einer lokalen Präsenz, Entwicklung eines
 
 ### <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> Unsere End-to-End-Reise
 
+<br clear="all">
 <img src="../assets/svg/motion/end-to-end.de.svg" width="722" alt="Animierter End-to-End-Workflow von Sophistec">
 
 </div>
@@ -745,6 +747,7 @@ Sophistec verbindet Produktdenken, Software Engineering, künstliche
 Intelligenz, Daten, Infrastruktur und Systemintegration, um
 praxisnahe digitale Produkte End-to-End zu entwickeln.
 
+<br clear="all">
 <p align="center">
 <img src="../assets/svg/motion/technology.de.svg" width="746" alt="Sophistec Technologie-Workflow">
 </p>
@@ -1125,6 +1128,7 @@ verantwortungsvoll und auf Weiterentwicklung ausgelegt** ist.
 
 ## <img src="../assets/mascots/sophistec-omnichannel-badge.webp?v=3" height="56" align="absmiddle" alt=""> Der Sophistec Engineering Loop
 
+<br clear="all">
 <p align="center">
 <img src="../assets/svg/motion/engineering-loop.de.svg" width="785" alt="Animation des Sophistec Engineering Loop">
 </p>
@@ -1169,6 +1173,7 @@ isolierte Disziplinen zu behandeln.
 
 ## <img src="../assets/mascots/sophistec-aivora-badge.webp?v=3" height="56" align="absmiddle" alt=""> KI-native Produktarchitektur
 
+<br clear="all">
 <p align="center">
 <img src="../assets/svg/motion/ai-native.de.svg" width="636" alt="Animation der KI-nativen Sophistec Architektur">
 </p>

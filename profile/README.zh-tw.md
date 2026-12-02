@@ -53,6 +53,7 @@
 
 我們協助創辦人、組織與社群將想法轉化為可實際落地的解決方案，從數位產品與整合式營運系統，到具有意義的內容敘事、學習平台與協作計畫。
 
+<br clear="all">
 <p align="center">
   <img src="../assets/svg/motion/strategy-to-growth.zh-tw.svg" width="522" alt="從策略到成長的工作流程">
 </p>
@@ -331,6 +332,7 @@ Sophistec 將商業策略、科技、創意、成長、教育與社群整合於�
 
 ### <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> 我們的端到端旅程
 
+<br clear="all">
 <img src="../assets/svg/motion/end-to-end.zh-tw.svg" width="582" alt="Sophistec 動態端到端工作流程">
 
 </div>
@@ -724,6 +726,7 @@ LLM、Agent、RAG、記憶、工具、MCP、API、權限與商業邏輯可以協
 Sophistec 結合產品思維、軟體工程、人工智慧、資料、基礎架構與系統整合，
 端到端打造可實際落地的數位產品。
 
+<br clear="all">
 <p align="center">
 <img src="../assets/svg/motion/technology.zh-tw.svg" width="537" alt="Sophistec 技術工作流程">
 </p>
@@ -1061,6 +1064,7 @@ AI 可以加速開發、自動化重複工作、改善知識取得方式，並�
 
 ## <img src="../assets/mascots/sophistec-omnichannel-badge.webp?v=3" height="56" align="absmiddle" alt=""> Sophistec 工程迴圈
 
+<br clear="all">
 <p align="center">
 <img src="../assets/svg/motion/engineering-loop.zh-tw.svg" width="537" alt="Sophistec 工程迴圈動畫">
 </p>
@@ -1103,6 +1107,7 @@ Sophistec 的設計涵蓋完整技術棧，
 
 ## <img src="../assets/mascots/sophistec-aivora-badge.webp?v=3" height="56" align="absmiddle" alt=""> AI 原生產品架構
 
+<br clear="all">
 <p align="center">
 <img src="../assets/svg/motion/ai-native.zh-tw.svg" width="552" alt="Sophistec AI 原生架構動畫">
 </p>

@@ -53,6 +53,7 @@ A **Sophistec Global** é um ecossistema multidisciplinar que reúne estratégia
 
 Ajudamos fundadores, organizações e comunidades a transformar ideias em soluções práticas: de produtos digitais e sistemas operacionais integrados a histórias relevantes, plataformas de aprendizagem e programas colaborativos.
 
+<br clear="all">
 <p align="center">
   <img src="../assets/svg/motion/strategy-to-growth.pt-br.svg" width="749" alt="Fluxo da estratégia ao crescimento">
 </p>
@@ -331,6 +332,7 @@ Seja para entrar no mercado indonésio, estabelecer presença local, desenvolver
 
 ### <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> Nossa Jornada de Ponta a Ponta
 
+<br clear="all">
 <img src="../assets/svg/motion/end-to-end.pt-br.svg" width="755" alt="Fluxo animado de ponta a ponta da Sophistec">
 
 </div>
@@ -744,6 +746,7 @@ A Sophistec combina pensamento de produto, engenharia de software, inteligência
 artificial, dados, infraestrutura e integração de sistemas para construir
 produtos digitais práticos de ponta a ponta.
 
+<br clear="all">
 <p align="center">
 <img src="../assets/svg/motion/technology.pt-br.svg" width="681" alt="Fluxo de tecnologia da Sophistec">
 </p>
@@ -1123,6 +1126,7 @@ responsável e projetada para evoluir**.
 
 ## <img src="../assets/mascots/sophistec-omnichannel-badge.webp?v=3" height="56" align="absmiddle" alt=""> O Loop de Engenharia Sophistec
 
+<br clear="all">
 <p align="center">
 <img src="../assets/svg/motion/engineering-loop.pt-br.svg" width="745" alt="Animação do loop de engenharia Sophistec">
 </p>
@@ -1167,6 +1171,7 @@ disciplinas isoladas.
 
 ## <img src="../assets/mascots/sophistec-aivora-badge.webp?v=3" height="56" align="absmiddle" alt=""> Arquitetura de Produto Nativa de IA
 
+<br clear="all">
 <p align="center">
 <img src="../assets/svg/motion/ai-native.pt-br.svg" width="703" alt="Animação da arquitetura nativa de IA da Sophistec">
 </p>
