@@ -5,6 +5,14 @@
 </p>
 
 <p align="center">
+  <img src="../assets/mascots/sophistec-dev-house-hi.webp" width="108" alt="Dex says hi">
+  <img src="../assets/mascots/sophistec-academy-hi.webp" width="108" alt="Sage says hi">
+  <img src="../assets/mascots/sophistec-global-hi.webp" width="150" alt="Vin says hi">
+  <img src="../assets/mascots/sophistec-studio-hi.webp" width="108" alt="Lenz says hi">
+  <img src="../assets/mascots/sophistec-growth-hub-hi.webp" width="108" alt="Nova says hi">
+</p>
+
+<p align="center">
   <strong>Choose your language</strong><br>
   <a href="./README.md" title="English"><img src="https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7-English-1D3557?style=for-the-badge" alt="English"></a>
   <a href="./README.id.md" title="Indonesia (current language)"><img src="https://img.shields.io/badge/%F0%9F%87%AE%F0%9F%87%A9-Indonesia-6D28D9?style=for-the-badge" alt="Indonesia (current language)"></a>
@@ -19,7 +27,7 @@
   <a href="./README.pt-br.md" title="Português"><img src="https://img.shields.io/badge/%F0%9F%87%A7%F0%9F%87%B7-Português-1D3557?style=for-the-badge" alt="Português"></a>
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&amp;weight=600&amp;size=20&amp;pause=1200&amp;color=0B5FFF&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Strategy+%C2%B7+Technology+%C2%B7+Education+%C2%B7+Creativity+%C2%B7+Komunitas;From+Market+Entry+to+Digital+Growth" alt="Sophistec Global animated introduction">
+<img src="../assets/svg/motion/intro.id.svg" width="727" alt="Sophistec Global animated introduction">
 
 <sub>Strategy · Software · SaaS · Creative Technology · Education · Komunitas</sub>
 
@@ -37,59 +45,283 @@
 
 ---
 
-## Kami Membangun Solusi yang Membantu Individu dan Bisnis Bergerak Maju.
+## <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> Kami Membangun Solusi yang Membantu Individu dan Bisnis Bergerak Maju.
+
+<img src="../assets/mascots/sophistec-global-stand.webp?v=3" align="right" height="120" alt="Vin, the Sophistec Global mascot">
 
 **Sophistec Global** adalah ekosistem multidisiplin yang menyatukan strategi bisnis, pengembangan perangkat lunak, produk SaaS, media kreatif, pendidikan, dan komunitas.
 
 Kami membantu founder, organisasi, dan komunitas mengubah ide menjadi solusi praktis: mulai dari produk digital dan sistem operasional terintegrasi hingga cerita yang bermakna, platform pembelajaran, dan program kolaboratif.
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&amp;size=18&amp;pause=850&amp;color=00A99D&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Strategy+%E2%86%92+Design+%E2%86%92+Build+%E2%86%92+Launch+%E2%86%92+Grow" alt="Strategy to growth workflow">
+  <img src="../assets/svg/motion/strategy-to-growth.id.svg" width="608" alt="Strategy to growth workflow">
 </p>
 
-## Perusahaan & Brand Kami
+## <img src="../assets/mascots/sophistec-dev-house-badge.webp?v=3" height="56" align="absmiddle" alt=""> Perusahaan & Brand Kami
 
-| Logo | Brand | Fungsinya | Jelajahi |
-| :---: | --- | --- | --- |
-| <img src="../assets/logos/main_sophistec_global_01.png" width="52" alt="Sophistec Global logo"> | **Sophistec Global** | Konsultasi masuk pasar Indonesia, pendirian perusahaan, Employer of Record (EOR), dukungan perekrutan lokal, fasilitasi investasi, dan ekspansi bisnis lintas negara. | <a href="https://sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
-| <img src="../assets/logos/main_dev_house_01.png" width="52" alt="Sophistec Dev House logo"> | **Sophistec Dev House** | Pengembangan perangkat lunak kustom, aplikasi mobile, integrasi API, AI, otomasi, cloud, data, UI/UX, dan tim teknologi. | <a href="https://devhouse.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
-| <img src="../assets/logos/main_academy_01.png" width="52" alt="Sophistec Academy logo"> | **Sophistec Academy** | Program pembelajaran, pelatihan eksekutif, edukasi founder, dan berbagi pengetahuan. | <a href="https://academy.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
-| <img src="../assets/logos/main_studio_01.png" width="52" alt="Sophistec Studio logo"> | **Sophistec Studio** | Teknologi kreatif, fotografi, videografi, dokumentasi acara, dan pengalaman brand. | <a href="https://studio.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
-| <img src="../assets/logos/main_growth_hub_01.png" width="52" alt="Sophistec Growth Hub logo"> | **Sophistec Growth Hub** | Pemasaran strategis, hubungan masyarakat, media sosial, pertumbuhan brand, dan keterlibatan komunitas. | <a href="https://growthhub.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
-| <img src="../assets/logos/main_founder_scape_01.png" width="52" alt="Founder Scape logo"> | **Founder Scape** | Platform dan podcast yang membahas bisnis, inovasi, kepemimpinan, dan dampak. | <a href="https://founderscape.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
-| <img src="../assets/logos/main_dd_walk_01.png" width="52" alt="DD Walk logo"> | **DD Walk** | Platform yang berfokus pada gaya hidup dan eksplorasi di bawah ekosistem Sophistec. | <a href="https://ddwalk.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
-| <img src="../assets/logos/main_chill_mama_01.png" width="52" alt="Chill Mama logo"> | **Chill Mama** | Brand gaya hidup yang berfokus pada komunitas. | <a href="https://chillmama.ca/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
+| Logo | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Maskot&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Brand | Fungsinya | Jelajahi |
+| :---: | :---: | --- | --- | --- |
+| <img src="../assets/logos/main_sophistec_global_01.png" width="52" alt="Sophistec Global logo"> | <img src="../assets/mascots/sophistec-global-stand.webp?v=3" height="64" alt="Vin, the Sophistec Global mascot"><br><sub>Vin</sub> | **Sophistec Global** | Konsultasi masuk pasar Indonesia, pendirian perusahaan, Employer of Record (EOR), dukungan perekrutan lokal, fasilitasi investasi, dan ekspansi bisnis lintas negara. | <a href="https://sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
+| <img src="../assets/logos/main_dev_house_01.png" width="52" alt="Sophistec Dev House logo"> | <img src="../assets/mascots/sophistec-dev-house-stand.webp?v=3" height="64" alt="Dex, the Sophistec Dev House mascot"><br><sub>Dex</sub> | **Sophistec Dev House** | Pengembangan perangkat lunak kustom, aplikasi mobile, integrasi API, AI, otomasi, cloud, data, UI/UX, dan tim teknologi. | <a href="https://devhouse.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
+| <img src="../assets/logos/main_academy_01.png" width="52" alt="Sophistec Academy logo"> | <img src="../assets/mascots/sophistec-academy-stand.webp?v=3" height="64" alt="Sage, the Sophistec Academy mascot"><br><sub>Sage</sub> | **Sophistec Academy** | Program pembelajaran, pelatihan eksekutif, edukasi founder, dan berbagi pengetahuan. | <a href="https://academy.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
+| <img src="../assets/logos/main_studio_01.png" width="52" alt="Sophistec Studio logo"> | <img src="../assets/mascots/sophistec-studio-stand.webp?v=3" height="64" alt="Lenz, the Sophistec Studio mascot"><br><sub>Lenz</sub> | **Sophistec Studio** | Teknologi kreatif, fotografi, videografi, dokumentasi acara, dan pengalaman brand. | <a href="https://studio.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
+| <img src="../assets/logos/main_growth_hub_01.png" width="52" alt="Sophistec Growth Hub logo"> | <img src="../assets/mascots/sophistec-growth-hub-stand.webp?v=3" height="64" alt="Nova, the Sophistec Growth Hub mascot"><br><sub>Nova</sub> | **Sophistec Growth Hub** | Pemasaran strategis, hubungan masyarakat, media sosial, pertumbuhan brand, dan keterlibatan komunitas. | <a href="https://growthhub.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
+| <img src="../assets/logos/main_founder_scape_01.png" width="52" alt="Founder Scape logo"> | <img src="../assets/mascots/sophistec-founder-scape-stand.webp?v=3" height="64" alt="Echo, the Founder Scape mascot"><br><sub>Echo</sub> | **Founder Scape** | Platform dan podcast yang membahas bisnis, inovasi, kepemimpinan, dan dampak. | <a href="https://founderscape.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
+| <img src="../assets/logos/main_dd_walk_01.png" width="52" alt="DD Walk logo"> | <img src="../assets/mascots/sophistec-dd-walk-stand.webp?v=3" height="64" alt="Dash, the DD Walk mascot"><br><sub>Dash</sub> | **DD Walk** | Platform yang berfokus pada gaya hidup dan eksplorasi di bawah ekosistem Sophistec. | <a href="https://ddwalk.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
+| <img src="../assets/logos/main_chill_mama_01.png" width="52" alt="Chill Mama logo"> | <img src="../assets/mascots/sophistec-chill-mama-stand.webp?v=3" height="64" alt="Nana, the Chill Mama mascot"><br><sub>Nana</sub> | **Chill Mama** | Brand gaya hidup yang berfokus pada komunitas. | <a href="https://chillmama.ca/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
 
-## Produk Digital Kami
+## <img src="../assets/mascots/sophistec-optima-solutions-badge.webp?v=3" height="56" align="absmiddle" alt=""> Produk Digital Kami
 
-| Logo | Produk | Fokus | Jelajahi |
-| :---: | --- | --- | --- |
-| <img src="../assets/logos/main_optima_solutions_01.png" width="52" alt="Sophistec Optima Solutions logo"> | **Sophistec Optima Solutions** | Optimasi bisnis dan solusi digital untuk organisasi. | <a href="https://optimasolutions.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
-| <img src="../assets/logos/main_sophistec_global_01.png" width="52" alt="Sophistec Aivora logo"> | **Sophistec Aivora** | Platform agen AI untuk bantuan cerdas, orkestrasi alur kerja, dan otomasi bisnis. | <a href="https://aivora.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
-| <img src="../assets/logos/main_data_craft_01.png" width="52" alt="Sophistec Data Craft logo"> | **Sophistec Data Craft** | Solusi berbasis data, analitik, dan kecerdasan digital. | <a href="https://datacraft.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
-| <img src="../assets/logos/main_c4c_01.png" width="52" alt="Sophistec C4C logo"> | **Sophistec C4C** | Platform khusus dalam ekosistem Sophistec. | <a href="https://c4c.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
-| <img src="../assets/logos/main_omnichannel_01.png" width="52" alt="Sophistec Omnichannel logo"> | **Sophistec Omnichannel** | Operasional perdagangan terpadu dengan integrasi marketplace, logistik, pembayaran, dan kanal penjualan. | <a href="https://omnichannel.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
-| <img src="../assets/logos/main_market_craft_01.png" width="52" alt="Sophistec Market Craft logo"> | **Sophistec Market Craft** | Solusi pertumbuhan digital, pemasaran, dan kebutuhan yang berhadapan langsung dengan pasar. | <a href="https://marketcraft.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
-| <img src="../assets/logos/main_sophistec_global_01.png" width="52" alt="Sophistec Vendix logo"> | **Sophistec Vendix** | Platform mesin penjual otomatis terhubung untuk inventaris, pembayaran, telemetri, dan pengelolaan operasional. | <a href="https://vendix.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
-| <img src="../assets/logos/main_smart_rack_01.png" width="52" alt="Sophistec Smart Rack logo"> | **Sophistec Smart Rack** | Solusi operasional pintar dan pengelolaan rak. | <a href="https://smartrack.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
-| <img src="../assets/logos/main_service_hub_01.png" width="52" alt="Sophistec Service Hub logo"> | **Sophistec Service Hub** | Solusi dukungan dan manajemen layanan terpusat. | <a href="https://servicehub.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
-| <img src="../assets/logos/main_medicore_01.png" width="52" alt="Sophistec Medicore logo"> | **Sophistec Medicore** | Manajemen layanan kesehatan terhubung untuk rumah sakit, klinik, apotek, laboratorium, dan radiologi. | <a href="https://medicore.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
-| <img src="../assets/logos/main_denticon_01.png" width="52" alt="Sophistec Denticon logo"> | **Sophistec Denticon** | Solusi digital untuk praktik kedokteran gigi dan operasional kesehatan mulut. | <a href="https://denticon.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
-| <img src="../assets/logos/main_sophistec_global_01.png" width="52" alt="Sophistec Key Trust logo"> | **Sophistec Key Trust** | Identitas dan keamanan perangkat berbasis hardware menggunakan teknologi **Physical Unclonable Function (PUF)** dan autentikasi **FIDO2**, yang dirancang untuk mengamankan setiap identitas dari lapisan paling dasar. | <a href="https://keytrust.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
-| <img src="../assets/logos/main_sophistec_global_01.png" width="52" alt="Sophistec Lumora logo"> | **Sophistec Lumora** | Platform photobooth modern untuk pengalaman foto di lokasi acara, roaming/mingle photography, frame acara ber-branding, berbagi instan, dan ucapan virtual. | <a href="https://lumora.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
-| <img src="../assets/logos/main_career_hub_01.png" width="52" alt="Sophistec Career Hub logo"> | **Sophistec Career Hub** | Platform pengembangan karier dan talenta. | <a href="https://careerhub.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
-| <img src="../assets/logos/main_edu_pro_01.png" width="52" alt="Sophistec Edu Pro logo"> | **Sophistec Edu Pro** | Solusi pendidikan dan pembelajaran profesional. | <a href="https://edupro.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
-| <img src="../assets/logos/main_edu_plus_01.png" width="52" alt="Sophistec Edu Plus logo"> | **Sophistec Edu Plus** | Solusi pendidikan dan pembelajaran yang mudah diakses untuk komunitas yang lebih luas. | <a href="https://eduplus.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
+| Logo | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Maskot&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Produk | Fokus | Jelajahi |
+| :---: | :---: | --- | --- | --- |
+| <img src="../assets/logos/main_optima_solutions_01.png" width="52" alt="Sophistec Optima Solutions logo"> | <img src="../assets/mascots/sophistec-optima-solutions-stand.webp?v=3" height="64" alt="Oliver, the Sophistec Optima Solutions mascot"><br><sub>Oliver</sub> | **Sophistec Optima Solutions** | Optimasi bisnis dan solusi digital untuk organisasi. | <a href="https://optimasolutions.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
+| <img src="../assets/logos/main_aivora_01.png" width="52" alt="Sophistec Aivora logo"> | <img src="../assets/mascots/sophistec-aivora-stand.webp?v=3" height="64" alt="Ivo, the Sophistec Aivora mascot"><br><sub>Ivo</sub> | **Sophistec Aivora** | Platform agen AI untuk bantuan cerdas, orkestrasi alur kerja, dan otomasi bisnis. | <a href="https://aivora.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
+| <img src="../assets/logos/main_aureon_01.png" width="52" alt="Sophistec Aureon logo"> | <img src="../assets/mascots/sophistec-aureon-stand.webp?v=3" height="64" alt="Auro, the Sophistec Aureon mascot"><br><sub>Auro</sub> | **Sophistec Aureon** | Token AI premium sesuai kebutuhan: satu API key untuk banyak model AI, dompet kredit bersama, routing model, serta kontrol anggaran dan penggunaan. | <a href="https://aureon.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
+| <img src="../assets/logos/main_data_craft_01.png" width="52" alt="Sophistec Data Craft logo"> | <img src="../assets/mascots/sophistec-data-craft-stand.webp?v=3" height="64" alt="Dara, the Sophistec Data Craft mascot"><br><sub>Dara</sub> | **Sophistec Data Craft** | Solusi berbasis data, analitik, dan kecerdasan digital. | <a href="https://datacraft.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
+| <img src="../assets/logos/main_c4c_01.png" width="52" alt="Sophistec C4C logo"> | <img src="../assets/mascots/sophistec-c4c-stand.webp?v=3" height="64" alt="Cleo, the Sophistec C4C mascot"><br><sub>Cleo</sub> | **Sophistec C4C** | Platform khusus dalam ekosistem Sophistec. | <a href="https://c4c.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
+| <img src="../assets/logos/main_omnichannel_01.png" width="52" alt="Sophistec Omnichannel logo"> | <img src="../assets/mascots/sophistec-omnichannel-stand.webp?v=3" height="64" alt="Link, the Sophistec Omnichannel mascot"><br><sub>Link</sub> | **Sophistec Omnichannel** | Operasional perdagangan terpadu dengan integrasi marketplace, logistik, pembayaran, dan kanal penjualan. | <a href="https://omnichannel.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
+| <img src="../assets/logos/main_travier_01.png" width="52" alt="Sophistec Travier logo"> | <img src="../assets/mascots/sophistec-travier-stand.webp?v=3" height="64" alt="Tavi, the Sophistec Travier mascot"><br><sub>Tavi</sub> | **Sophistec Travier** | Channel manager OTA untuk hotel, villa, dan operator multi-properti: satu kalender yang menyinkronkan ketersediaan, harga, dan booking di semua channel. | <a href="https://devhouse.sophistec.global/products/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
+| <img src="../assets/logos/main_market_craft_01.png" width="52" alt="Sophistec Market Craft logo"> | <img src="../assets/mascots/sophistec-market-craft-stand.webp?v=3" height="64" alt="Clara, the Sophistec Market Craft mascot"><br><sub>Clara</sub> | **Sophistec Market Craft** | Solusi pertumbuhan digital, pemasaran, dan kebutuhan yang berhadapan langsung dengan pasar. | <a href="https://marketcraft.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
+| <img src="../assets/logos/main_vendix_01.png" width="52" alt="Sophistec Vendix logo"> | <img src="../assets/mascots/sophistec-vendix-stand.webp?v=3" height="64" alt="Vico, the Sophistec Vendix mascot"><br><sub>Vico</sub> | **Sophistec Vendix** | Platform mesin penjual otomatis terhubung untuk inventaris, pembayaran, telemetri, dan pengelolaan operasional. | <a href="https://vendix.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
+| <img src="../assets/logos/main_smart_rack_01.png" width="52" alt="Sophistec Smart Rack logo"> | <img src="../assets/mascots/sophistec-smart-rack-stand.webp?v=3" height="64" alt="Rafi, the Sophistec Smart Rack mascot"><br><sub>Rafi</sub> | **Sophistec Smart Rack** | Solusi operasional pintar dan pengelolaan rak. | <a href="https://smartrack.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
+| <img src="../assets/logos/main_service_hub_01.png" width="52" alt="Sophistec Service Hub logo"> | <img src="../assets/mascots/sophistec-service-hub-stand.webp?v=3" height="64" alt="Sam, the Sophistec Service Hub mascot"><br><sub>Sam</sub> | **Sophistec Service Hub** | Solusi dukungan dan manajemen layanan terpusat. | <a href="https://servicehub.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
+| <img src="../assets/logos/main_medicore_01.png" width="52" alt="Sophistec Medicore logo"> | <img src="../assets/mascots/sophistec-medicore-stand.webp?v=3" height="64" alt="Marco, the Sophistec Medicore mascot"><br><sub>Marco</sub> | **Sophistec Medicore** | Manajemen layanan kesehatan terhubung untuk rumah sakit, klinik, apotek, laboratorium, dan radiologi. | <a href="https://medicore.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
+| <img src="../assets/logos/main_denticon_01.png" width="52" alt="Sophistec Denticon logo"> | <img src="../assets/mascots/sophistec-denticon-stand.webp?v=3" height="64" alt="Dena, the Sophistec Denticon mascot"><br><sub>Dena</sub> | **Sophistec Denticon** | Solusi digital untuk praktik kedokteran gigi dan operasional kesehatan mulut. | <a href="https://denticon.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
+| <img src="../assets/logos/main_key_trust_01.png" width="52" alt="Sophistec Key Trust logo"> | <img src="../assets/mascots/sophistec-key-trust-stand.webp?v=3" height="64" alt="Kai, the Sophistec Key Trust mascot"><br><sub>Kai</sub> | **Sophistec Key Trust** | Identitas dan keamanan perangkat berbasis hardware menggunakan teknologi **Physical Unclonable Function (PUF)** dan autentikasi **FIDO2**, yang dirancang untuk mengamankan setiap identitas dari lapisan paling dasar. | <a href="https://keytrust.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
+| <img src="../assets/logos/main_lumora_01.png" width="52" alt="Sophistec Lumora logo"> | <img src="../assets/mascots/sophistec-lumora-stand.webp?v=3" height="64" alt="Lumi, the Sophistec Lumora mascot"><br><sub>Lumi</sub> | **Sophistec Lumora** | Platform photobooth modern untuk pengalaman foto di lokasi acara, roaming/mingle photography, frame acara ber-branding, berbagi instan, dan ucapan virtual. | <a href="https://lumora.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
+| <img src="../assets/logos/main_nexus_01.png" width="52" alt="Sophistec Nexus logo"> | <img src="../assets/mascots/sophistec-nexus-stand.webp?v=3" height="64" alt="Neo &amp; Nia, the Sophistec Nexus mascot"><br><sub>Neo &amp; Nia</sub> | **Sophistec Nexus** | Kembaran digital organisasi Anda yang hidup, dengan kantor dan cabang virtual, peta tim dan peran, kepemilikan proses, serta tampilan langsung pekerjaan dan data. | <a href="https://nexus.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
+| <img src="../assets/logos/main_career_hub_01.png" width="52" alt="Sophistec Career Hub logo"> | <img src="../assets/mascots/sophistec-career-hub-stand.webp?v=3" height="64" alt="Cara, the Sophistec Career Hub mascot"><br><sub>Cara</sub> | **Sophistec Career Hub** | Platform pengembangan karier dan talenta. | <a href="https://careerhub.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
+| <img src="../assets/logos/main_edu_pro_01.png" width="52" alt="Sophistec Edu Pro logo"> | <img src="../assets/mascots/sophistec-edu-pro-stand.webp?v=3" height="64" alt="Sofi, the Sophistec Edu Pro mascot"><br><sub>Sofi</sub> | **Sophistec Edu Pro** | Solusi pendidikan dan pembelajaran profesional. | <a href="https://edupro.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
+| <img src="../assets/logos/main_edu_plus_01.png" width="52" alt="Sophistec Edu Plus logo"> | <img src="../assets/mascots/sophistec-edu-plus-stand.webp?v=3" height="64" alt="Edo, the Sophistec Edu Plus mascot"><br><sub>Edo</sub> | **Sophistec Edu Plus** | Solusi pendidikan dan pembelajaran yang mudah diakses untuk komunitas yang lebih luas. | <a href="https://eduplus.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
 
-## Komunitas
+## <img src="../assets/mascots/sophistec-wander-lens-badge.webp?v=3" height="56" align="absmiddle" alt=""> Komunitas
 
-| Logo | Komunitas | Tujuan | Jelajahi |
-| :---: | --- | --- | --- |
-| <img src="../assets/logos/main_wander_lens_01.png" width="52" alt="Sophistec Wander Lens logo"> | **Sophistec Wander Lens** | Komunitas bagi orang-orang yang menjelajah, mendokumentasikan, dan mengalami dunia melalui visual storytelling. | <a href="https://wanderlens.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
-| <img src="../assets/logos/main_photo_walk_01.png" width="52" alt="Sophistec Photo Walk logo"> | **Sophistec Photo Walk** | Komunitas fotografi yang menciptakan peluang untuk belajar, terhubung, dan menjelajah bersama. | <a href="https://photowalk.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
-| <img src="../assets/logos/main_sophistec_global_01.png" width="52" alt="Sophistec Global logo"> | **NASA Space Apps Challenge Indonesia** | Komunitas inovasi global dan program lokal yang menghubungkan orang-orang yang menggunakan open data untuk menyelesaikan tantangan dunia nyata. | <a href="https://nasaspaceappsindonesia.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
+| Logo | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Maskot&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Komunitas | Tujuan | Jelajahi |
+| :---: | :---: | --- | --- | --- |
+| <img src="../assets/logos/main_wander_lens_01.png" width="52" alt="Sophistec Wander Lens logo"> | <img src="../assets/mascots/sophistec-wander-lens-stand.webp?v=3" height="64" alt="Mira, the Sophistec Wander Lens mascot"><br><sub>Mira</sub> | **Sophistec Wander Lens** | Komunitas bagi orang-orang yang menjelajah, mendokumentasikan, dan mengalami dunia melalui visual storytelling. | <a href="https://wanderlens.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
+| <img src="../assets/logos/main_photo_walk_01.png" width="52" alt="Sophistec Photo Walk logo"> | <img src="../assets/mascots/sophistec-photo-walk-stand.webp?v=3" height="64" alt="Pace, the Sophistec Photo Walk mascot"><br><sub>Pace</sub> | **Sophistec Photo Walk** | Komunitas fotografi yang menciptakan peluang untuk belajar, terhubung, dan menjelajah bersama. | <a href="https://photowalk.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
+| <img src="../assets/logos/main_nasa_space_apps_01.png" width="52" alt="NASA Space Apps Challenge logo"> | <img src="../assets/mascots/sophistec-global-stand.webp?v=3" height="64" alt="Vin, the Sophistec Global mascot"><br><sub>Vin</sub> | **NASA Space Apps Challenge Indonesia** | Komunitas inovasi global dan program lokal yang menghubungkan orang-orang yang menggunakan open data untuk menyelesaikan tantangan dunia nyata. | <a href="https://nasaspaceappsindonesia.sophistec.global/" target="_blank" rel="noopener noreferrer">Jelajahi</a> |
 
-## Satu Ekosistem, Dukungan End-to-End
+## <img src="../assets/mascots/sophistec-nexus-badge.webp?v=3" height="56" align="absmiddle" alt=""> Kenalan dengan Sophistec Global Assistants
+
+<p align="center">
+  <img src="../assets/mascots/sophistec-global-wave.webp" width="64" alt="Vin" title="Vin · Sophistec Global">
+  <img src="../assets/mascots/sophistec-dev-house-wave.webp" width="64" alt="Dex" title="Dex · Sophistec Dev House">
+  <img src="../assets/mascots/sophistec-academy-wave.webp" width="64" alt="Sage" title="Sage · Sophistec Academy">
+  <img src="../assets/mascots/sophistec-studio-wave.webp" width="64" alt="Lenz" title="Lenz · Sophistec Studio">
+  <img src="../assets/mascots/sophistec-growth-hub-wave.webp" width="64" alt="Nova" title="Nova · Sophistec Growth Hub">
+  <img src="../assets/mascots/sophistec-aivora-wave.webp" width="64" alt="Ivo" title="Ivo · Sophistec Aivora">
+  <img src="../assets/mascots/sophistec-aureon-wave.webp" width="64" alt="Auro" title="Auro · Sophistec Aureon">
+  <img src="../assets/mascots/sophistec-c4c-wave.webp" width="64" alt="Cleo" title="Cleo · Sophistec C4C">
+  <img src="../assets/mascots/sophistec-career-hub-wave.webp" width="64" alt="Cara" title="Cara · Sophistec Career Hub">
+  <img src="../assets/mascots/sophistec-data-craft-wave.webp" width="64" alt="Dara" title="Dara · Sophistec Data Craft">
+  <img src="../assets/mascots/sophistec-denticon-wave.webp" width="64" alt="Dena" title="Dena · Sophistec Denticon">
+  <img src="../assets/mascots/sophistec-edu-plus-wave.webp" width="64" alt="Edo" title="Edo · Sophistec Edu Plus">
+  <img src="../assets/mascots/sophistec-edu-pro-wave.webp" width="64" alt="Sofi" title="Sofi · Sophistec Edu Pro">
+  <img src="../assets/mascots/sophistec-key-trust-wave.webp" width="64" alt="Kai" title="Kai · Sophistec Key Trust">
+  <img src="../assets/mascots/sophistec-lumora-wave.webp" width="64" alt="Lumi" title="Lumi · Sophistec Lumora">
+  <img src="../assets/mascots/sophistec-market-craft-wave.webp" width="64" alt="Clara" title="Clara · Sophistec Market Craft">
+  <img src="../assets/mascots/sophistec-medicore-wave.webp" width="64" alt="Marco" title="Marco · Sophistec Medicore">
+  <img src="../assets/mascots/sophistec-nexus-wave.webp" width="64" alt="Neo &amp; Nia" title="Neo &amp; Nia · Sophistec Nexus">
+  <img src="../assets/mascots/sophistec-omnichannel-wave.webp" width="64" alt="Link" title="Link · Sophistec Omnichannel">
+  <img src="../assets/mascots/sophistec-travier-wave.webp" width="64" alt="Tavi" title="Tavi · Sophistec Travier">
+  <img src="../assets/mascots/sophistec-optima-solutions-wave.webp" width="64" alt="Oliver" title="Oliver · Sophistec Optima Solutions">
+  <img src="../assets/mascots/sophistec-photo-walk-wave.webp" width="64" alt="Pace" title="Pace · Sophistec Photo Walk">
+  <img src="../assets/mascots/sophistec-service-hub-wave.webp" width="64" alt="Sam" title="Sam · Sophistec Service Hub">
+  <img src="../assets/mascots/sophistec-smart-rack-wave.webp" width="64" alt="Rafi" title="Rafi · Sophistec Smart Rack">
+  <img src="../assets/mascots/sophistec-vendix-wave.webp" width="64" alt="Vico" title="Vico · Sophistec Vendix">
+  <img src="../assets/mascots/sophistec-wander-lens-wave.webp" width="64" alt="Mira" title="Mira · Sophistec Wander Lens">
+  <img src="../assets/mascots/sophistec-founder-scape-wave.webp" width="64" alt="Echo" title="Echo · Founder Scape">
+  <img src="../assets/mascots/sophistec-dd-walk-wave.webp" width="64" alt="Dash" title="Dash · DD Walk">
+  <img src="../assets/mascots/sophistec-chill-mama-wave.webp" width="64" alt="Nana" title="Nana · Chill Mama">
+</p>
+
+Setiap brand Sophistec punya maskotnya sendiri. Klik video untuk berkenalan dengan mereka dalam sekitar satu menit (berbahasa Inggris, dengan teks).
+
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=NDHo6Sean6w" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-global.webp" width="100%" alt="Meet Vin: Sophistec Global in 60 Seconds"></a><br>
+      <b>▶ Kenalan dengan Vin</b><br><sub>Sophistec Global · 1:01</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=LmNgG6qMxEE" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-dev-house.webp" width="100%" alt="Meet Dex: Sophistec Dev House in 60 Seconds"></a><br>
+      <b>▶ Kenalan dengan Dex</b><br><sub>Sophistec Dev House · 1:01</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=Z_F-X7_er8M" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-academy.webp" width="100%" alt="Meet Sage: Sophistec Academy in 60 Seconds"></a><br>
+      <b>▶ Kenalan dengan Sage</b><br><sub>Sophistec Academy · 1:03</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=b3I0143V1IQ" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-studio.webp" width="100%" alt="Meet Lenz: Sophistec Studio in 60 Seconds"></a><br>
+      <b>▶ Kenalan dengan Lenz</b><br><sub>Sophistec Studio · 1:06</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=rAStpY_vmgg" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-growth-hub.webp" width="100%" alt="Meet Nova: Sophistec Growth Hub in 60 Seconds"></a><br>
+      <b>▶ Kenalan dengan Nova</b><br><sub>Sophistec Growth Hub · 1:09</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=RotrstJsb54" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-aivora.webp" width="100%" alt="Meet Ivo: Sophistec Aivora in 60 Seconds"></a><br>
+      <b>▶ Kenalan dengan Ivo</b><br><sub>Sophistec Aivora · 1:05</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=7XXC1zmLogk" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-aureon.webp" width="100%" alt="Meet Auro: Sophistec Aureon in 60 Seconds"></a><br>
+      <b>▶ Kenalan dengan Auro</b><br><sub>Sophistec Aureon · 1:02</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=lLkqL3AgoPg" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-c4c.webp" width="100%" alt="Meet Cleo: Sophistec C4C in 60 Seconds"></a><br>
+      <b>▶ Kenalan dengan Cleo</b><br><sub>Sophistec C4C · 1:06</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=Bpeeiq0u9bk" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-career-hub.webp" width="100%" alt="Meet Cara: Sophistec Career Hub in 60 Seconds"></a><br>
+      <b>▶ Kenalan dengan Cara</b><br><sub>Sophistec Career Hub · 1:11</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=ModrzRi2qdU" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-data-craft.webp" width="100%" alt="Meet Dara: Sophistec Data Craft in 60 Seconds"></a><br>
+      <b>▶ Kenalan dengan Dara</b><br><sub>Sophistec Data Craft · 0:56</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=LupD-2EGCRk" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-denticon.webp" width="100%" alt="Meet Dena: Sophistec Denticon in 60 Seconds"></a><br>
+      <b>▶ Kenalan dengan Dena</b><br><sub>Sophistec Denticon · 1:10</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=YEbZdkD9og4" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-edu-plus.webp" width="100%" alt="Meet Edo: Sophistec Edu Plus in 60 Seconds"></a><br>
+      <b>▶ Kenalan dengan Edo</b><br><sub>Sophistec Edu Plus · 1:05</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=Qe_-Xo4WQMs" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-edu-pro.webp" width="100%" alt="Meet Sofi: Sophistec Edu Pro in 60 Seconds"></a><br>
+      <b>▶ Kenalan dengan Sofi</b><br><sub>Sophistec Edu Pro · 0:58</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=_xL_35EdgwU" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-key-trust.webp" width="100%" alt="Meet Kai: Sophistec Key Trust in 60 Seconds"></a><br>
+      <b>▶ Kenalan dengan Kai</b><br><sub>Sophistec Key Trust · 1:04</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=tBirMxKyVGY" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-lumora.webp" width="100%" alt="Meet Lumi: Sophistec Lumora in 60 Seconds"></a><br>
+      <b>▶ Kenalan dengan Lumi</b><br><sub>Sophistec Lumora · 1:00</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=qNGFbWroxIA" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-market-craft.webp" width="100%" alt="Meet Clara: Sophistec Market Craft in 60 Seconds"></a><br>
+      <b>▶ Kenalan dengan Clara</b><br><sub>Sophistec Market Craft · 1:04</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=BiF7XVzWqLg" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-medicore.webp" width="100%" alt="Meet Marco: Sophistec Medicore in 60 Seconds"></a><br>
+      <b>▶ Kenalan dengan Marco</b><br><sub>Sophistec Medicore · 1:03</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=oiJTAkwdixQ" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-nexus.webp" width="100%" alt="Meet Neo &amp; Nia: Sophistec Nexus in 60 Seconds"></a><br>
+      <b>▶ Kenalan dengan Neo &amp; Nia</b><br><sub>Sophistec Nexus · 1:00</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=c5dWYo2s9Ic" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-omnichannel.webp" width="100%" alt="Meet Link: Sophistec Omnichannel in 60 Seconds"></a><br>
+      <b>▶ Kenalan dengan Link</b><br><sub>Sophistec Omnichannel · 1:04</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=cMAB3o0q96o" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-optima-solutions.webp" width="100%" alt="Meet Oliver: Sophistec Optima Solutions in 60 Seconds"></a><br>
+      <b>▶ Kenalan dengan Oliver</b><br><sub>Sophistec Optima Solutions · 1:07</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=Ui-hJt4kvus" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-service-hub.webp" width="100%" alt="Meet Sam: Sophistec Service Hub in 60 Seconds"></a><br>
+      <b>▶ Kenalan dengan Sam</b><br><sub>Sophistec Service Hub · 1:00</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=rMj4zGhUeco" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-smart-rack.webp" width="100%" alt="Meet Rafi: Sophistec Smart Rack in 60 Seconds"></a><br>
+      <b>▶ Kenalan dengan Rafi</b><br><sub>Sophistec Smart Rack · 0:59</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=QSiLE8GHA78" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-vendix.webp" width="100%" alt="Meet Vico: Sophistec Vendix in 60 Seconds"></a><br>
+      <b>▶ Kenalan dengan Vico</b><br><sub>Sophistec Vendix · 1:10</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=5-uRFZEa13s" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-travier.webp" width="100%" alt="Meet Tavi: Sophistec Travier in 60 Seconds"></a><br>
+      <b>▶ Kenalan dengan Tavi</b><br><sub>Sophistec Travier · 0:59</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=70UdoOM6AgY" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-wander-lens.webp" width="100%" alt="Meet Mira: Sophistec Wander Lens in 60 Seconds"></a><br>
+      <b>▶ Kenalan dengan Mira</b><br><sub>Sophistec Wander Lens · 1:06</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=hNsIC7k6iy0" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-photo-walk.webp" width="100%" alt="Meet Pace: Sophistec Photo Walk in 60 Seconds"></a><br>
+      <b>▶ Kenalan dengan Pace</b><br><sub>Sophistec Photo Walk · 0:56</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=ZLngH4aocqc" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-founder-scape.webp" width="100%" alt="Meet Echo: Sophistec Founder Scape in 60 Seconds"></a><br>
+      <b>▶ Kenalan dengan Echo</b><br><sub>Founder Scape · 1:04</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=VhEcX_Zq3p4" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-dd-walk.webp" width="100%" alt="Meet Dash: Sophistec DD Walk in 60 Seconds"></a><br>
+      <b>▶ Kenalan dengan Dash</b><br><sub>DD Walk · 1:03</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=lIAUNXHgxxw" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-chill-mama.webp" width="100%" alt="Meet Nana: Sophistec Chill Mama in 60 Seconds"></a><br>
+      <b>▶ Kenalan dengan Nana</b><br><sub>Chill Mama · 0:56</sub>
+    </td>
+  </tr>
+</table>
+
+## <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> Selamat Datang di Sophistec City
+
+Setiap brand punya gedungnya sendiri di kota kami. Klik sebuah gedung untuk mengunjunginya.
+
+<table>
+  <tr>
+    <td align="center" valign="bottom" width="16%"><a href="https://sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-global.webp?v=3" width="100%" alt="Sophistec Global building"></a><br><sub><b>Global</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://devhouse.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-dev-house.webp?v=3" width="100%" alt="Sophistec Dev House building"></a><br><sub><b>Dev House</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://academy.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-academy.webp?v=3" width="100%" alt="Sophistec Academy building"></a><br><sub><b>Academy</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://studio.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-studio.webp?v=3" width="100%" alt="Sophistec Studio building"></a><br><sub><b>Studio</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://growthhub.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-growth-hub.webp?v=3" width="100%" alt="Sophistec Growth Hub building"></a><br><sub><b>Growth Hub</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://aivora.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-aivora.webp?v=3" width="100%" alt="Sophistec Aivora building"></a><br><sub><b>Aivora</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="bottom" width="16%"><a href="https://aureon.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-aureon.webp?v=3" width="100%" alt="Sophistec Aureon building"></a><br><sub><b>Aureon</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://c4c.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-c4c.webp?v=3" width="100%" alt="Sophistec C4C building"></a><br><sub><b>C4C</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://careerhub.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-career-hub.webp?v=3" width="100%" alt="Sophistec Career Hub building"></a><br><sub><b>Career Hub</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://datacraft.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-data-craft.webp?v=3" width="100%" alt="Sophistec Data Craft building"></a><br><sub><b>Data Craft</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://denticon.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-denticon.webp?v=3" width="100%" alt="Sophistec Denticon building"></a><br><sub><b>Denticon</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://eduplus.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-edu-plus.webp?v=3" width="100%" alt="Sophistec Edu Plus building"></a><br><sub><b>Edu Plus</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="bottom" width="16%"><a href="https://edupro.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-edu-pro.webp?v=3" width="100%" alt="Sophistec Edu Pro building"></a><br><sub><b>Edu Pro</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://keytrust.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-key-trust.webp?v=3" width="100%" alt="Sophistec Key Trust building"></a><br><sub><b>Key Trust</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://lumora.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-lumora.webp?v=3" width="100%" alt="Sophistec Lumora building"></a><br><sub><b>Lumora</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://marketcraft.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-market-craft.webp?v=3" width="100%" alt="Sophistec Market Craft building"></a><br><sub><b>Market Craft</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://medicore.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-medicore.webp?v=3" width="100%" alt="Sophistec Medicore building"></a><br><sub><b>Medicore</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://nexus.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-nexus.webp?v=3" width="100%" alt="Sophistec Nexus building"></a><br><sub><b>Nexus</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="bottom" width="16%"><a href="https://omnichannel.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-omnichannel.webp?v=3" width="100%" alt="Sophistec Omnichannel building"></a><br><sub><b>Omnichannel</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://devhouse.sophistec.global/products/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-travier.webp?v=3" width="100%" alt="Sophistec Travier building"></a><br><sub><b>Travier</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://optimasolutions.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-optima-solutions.webp?v=3" width="100%" alt="Sophistec Optima Solutions building"></a><br><sub><b>Optima Solutions</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://photowalk.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-photo-walk.webp?v=3" width="100%" alt="Sophistec Photo Walk building"></a><br><sub><b>Photo Walk</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://servicehub.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-service-hub.webp?v=3" width="100%" alt="Sophistec Service Hub building"></a><br><sub><b>Service Hub</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://smartrack.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-smart-rack.webp?v=3" width="100%" alt="Sophistec Smart Rack building"></a><br><sub><b>Smart Rack</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="bottom" width="16%"><a href="https://vendix.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-vendix.webp?v=3" width="100%" alt="Sophistec Vendix building"></a><br><sub><b>Vendix</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://wanderlens.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-wander-lens.webp?v=3" width="100%" alt="Sophistec Wander Lens building"></a><br><sub><b>Wander Lens</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://founderscape.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-founder-scape.webp?v=3" width="100%" alt="Founder Scape building"></a><br><sub><b>Founder Scape</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://ddwalk.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-dd-walk.webp?v=3" width="100%" alt="DD Walk building"></a><br><sub><b>DD Walk</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://chillmama.ca/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-chill-mama.webp?v=3" width="100%" alt="Chill Mama building"></a><br><sub><b>Chill Mama</b></sub></td>
+  </tr>
+</table>
+
+## <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> Satu Ekosistem, Dukungan End-to-End
+
+<img src="../assets/mascots/sophistec-global-stand.webp?v=3" align="right" height="120" alt="Vin, the Sophistec Global mascot">
 
 Sophistec menyatukan strategi bisnis, teknologi, kreativitas, pertumbuhan, pendidikan, dan komunitas dalam satu ekosistem yang saling terhubung.
 
@@ -97,9 +329,9 @@ Baik Anda sedang memasuki pasar Indonesia, membangun kehadiran lokal, mengembang
 
 <div align="center">
 
-### Perjalanan End-to-End Kami
+### <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> Perjalanan End-to-End Kami
 
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=18&pause=650&color=0B5FFF&center=true&vCenter=true&width=900&lines=Discover+%E2%86%92+Strategy+%E2%86%92+Design+%E2%86%92+Build;Build+%E2%86%92+Integrate+%E2%86%92+Automate+%E2%86%92+Deploy;Deploy+%E2%86%92+Measure+%E2%86%92+Learn+%E2%86%92+Scale;Enter+a+Market+%E2%86%92+Establish+%E2%86%92+Build+%E2%86%92+Launch+%E2%86%92+Grow" alt="Sophistec animated end-to-end workflow">
+<img src="../assets/svg/motion/end-to-end.id.svg" width="667" alt="Sophistec animated end-to-end workflow">
 
 </div>
 
@@ -111,9 +343,75 @@ Baik Anda sedang memasuki pasar Indonesia, membangun kehadiran lokal, mengembang
 
 
 
-## Engineering Unggulan
+## <img src="../assets/mascots/sophistec-dev-house-badge.webp?v=3" height="56" align="absmiddle" alt=""> Engineering Unggulan
 
-### Sophistec Optima Solutions
+### <img src="../assets/logos/main_sophistec_global_01.png" width="28" height="28" alt=""> Sophistec Global
+
+<img src="../assets/mascots/sophistec-global-stand.webp?v=3" align="right" height="100" alt="Vin, the Sophistec Global mascot">
+
+`Masuk Pasar` `Pendirian Perusahaan` `EOR` `Lintas Negara`
+
+Konsultasi masuk pasar Indonesia, pendirian perusahaan, Employer of Record (EOR), dukungan perekrutan lokal, fasilitasi investasi, dan ekspansi bisnis lintas negara.
+
+### <img src="../assets/logos/main_dev_house_01.png" width="28" height="28" alt=""> Sophistec Dev House
+
+<img src="../assets/mascots/sophistec-dev-house-stand.webp?v=3" align="right" height="100" alt="Dex, the Sophistec Dev House mascot">
+
+`Software Kustom` `Aplikasi Mobile` `AI & Otomasi` `Cloud`
+
+Pengembangan perangkat lunak kustom, aplikasi mobile, integrasi API, AI, otomasi, cloud, data, UI/UX, dan tim teknologi.
+
+### <img src="../assets/logos/main_academy_01.png" width="28" height="28" alt=""> Sophistec Academy
+
+<img src="../assets/mascots/sophistec-academy-stand.webp?v=3" align="right" height="100" alt="Sage, the Sophistec Academy mascot">
+
+`Studi ke Luar Negeri` `Kursus Bahasa` `Pelatihan` `Beasiswa`
+
+Program pembelajaran, pelatihan eksekutif, edukasi founder, dan berbagi pengetahuan.
+
+### <img src="../assets/logos/main_studio_01.png" width="28" height="28" alt=""> Sophistec Studio
+
+<img src="../assets/mascots/sophistec-studio-stand.webp?v=3" align="right" height="100" alt="Lenz, the Sophistec Studio mascot">
+
+`Fotografi` `Produksi Video` `Podcast` `Acara`
+
+Teknologi kreatif, fotografi, videografi, dokumentasi acara, dan pengalaman brand.
+
+### <img src="../assets/logos/main_growth_hub_01.png" width="28" height="28" alt=""> Sophistec Growth Hub
+
+<img src="../assets/mascots/sophistec-growth-hub-stand.webp?v=3" align="right" height="100" alt="Nova, the Sophistec Growth Hub mascot">
+
+`Pemasaran` `Branding` `Media Sosial` `SEO`
+
+Pemasaran strategis, hubungan masyarakat, media sosial, pertumbuhan brand, dan keterlibatan komunitas.
+
+### <img src="../assets/logos/main_founder_scape_01.png" width="28" height="28" alt=""> Founder Scape
+
+<img src="../assets/mascots/sophistec-founder-scape-stand.webp?v=3" align="right" height="100" alt="Echo, the Founder Scape mascot">
+
+`Podcast` `Founder` `Kepemimpinan` `Inovasi`
+
+Platform dan podcast yang membahas bisnis, inovasi, kepemimpinan, dan dampak.
+
+### <img src="../assets/logos/main_dd_walk_01.png" width="28" height="28" alt=""> DD Walk
+
+<img src="../assets/mascots/sophistec-dd-walk-stand.webp?v=3" align="right" height="100" alt="Dash, the DD Walk mascot">
+
+`Gaya Hidup` `Jalan Kaki` `Hidup Hijau` `Eksplorasi`
+
+Platform yang berfokus pada gaya hidup dan eksplorasi di bawah ekosistem Sophistec.
+
+### <img src="../assets/logos/main_chill_mama_01.png" width="28" height="28" alt=""> Chill Mama
+
+<img src="../assets/mascots/sophistec-chill-mama-stand.webp?v=3" align="right" height="100" alt="Nana, the Chill Mama mascot">
+
+`Bantuan Rumah Tangga` `Ibu Bekerja` `Gaya Hidup` `Komunitas`
+
+Brand gaya hidup yang berfokus pada komunitas.
+
+### <img src="../assets/logos/main_optima_solutions_01.png" width="28" height="28" alt=""> Sophistec Optima Solutions
+
+<img src="../assets/mascots/sophistec-optima-solutions-stand.webp?v=3" align="right" height="100" alt="Oliver, the Sophistec Optima Solutions mascot">
 
 `Business Optimization` `Digital Solutions` `Workflow` `Automation`
 
@@ -121,20 +419,34 @@ Kapabilitas optimasi bisnis dan solusi digital yang menghubungkan
 kebutuhan operasional dengan perangkat lunak praktis, peningkatan proses, dan
 hasil yang dapat diukur.
 
-### Sophistec Aivora
+### <img src="../assets/logos/main_aivora_01.png" width="28" height="28" alt=""> Sophistec Aivora
+
+<img src="../assets/mascots/sophistec-aivora-stand.webp?v=3" align="right" height="100" alt="Ivo, the Sophistec Aivora mascot">
 
 `Agen AI` `Orkestrasi Alur Kerja` `Integrasi Tool` `Otomasi`
 
 Platform agen AI untuk bantuan cerdas, alur kerja yang terhubung dengan tool, otomasi terkontrol, dan orkestrasi operasional lintas sistem bisnis.
 
-### Sophistec Data Craft
+### <img src="../assets/logos/main_aureon_01.png" width="28" height="28" alt=""> Sophistec Aureon
+
+<img src="../assets/mascots/sophistec-aureon-stand.webp?v=3" align="right" height="100" alt="Auro, the Sophistec Aureon mascot">
+
+`Token AI` `Routing Model` `Anggaran Penggunaan` `API Gateway`
+
+Platform token AI premium dengan satu API key untuk banyak model AI, dompet kredit bersama, routing dan pergantian model, serta anggaran, pelacakan penggunaan, dan kontrol akses per agen, tim, dan proyek.
+
+### <img src="../assets/logos/main_data_craft_01.png" width="28" height="28" alt=""> Sophistec Data Craft
+
+<img src="../assets/mascots/sophistec-data-craft-stand.webp?v=3" align="right" height="100" alt="Dara, the Sophistec Data Craft mascot">
 
 `Data` `Analytics` `Intelligence` `Integrasi`
 
 Sistem berorientasi data untuk analitik, kecerdasan terhubung, dan
 dukungan pengambilan keputusan.
 
-### Sophistec C4C
+### <img src="../assets/logos/main_c4c_01.png" width="28" height="28" alt=""> Sophistec C4C
+
+<img src="../assets/mascots/sophistec-c4c-stand.webp?v=3" align="right" height="100" alt="Cleo, the Sophistec C4C mascot">
 
 `Connected Ecosystem` `Platform` `Komunitas` `Integrasi`
 
@@ -142,7 +454,9 @@ Platform ekosistem terhubung yang dirancang untuk menyatukan organisasi,
 layanan, komunitas, dan pengalaman digital melalui
 kapabilitas platform bersama.
 
-### Sophistec Omnichannel
+### <img src="../assets/logos/main_omnichannel_01.png" width="28" height="28" alt=""> Sophistec Omnichannel
+
+<img src="../assets/mascots/sophistec-omnichannel-stand.webp?v=3" align="right" height="100" alt="Link, the Sophistec Omnichannel mascot">
 
 `Commerce` `Marketplace APIs` `Logistics` `Payments` `Automation`
 
@@ -150,34 +464,52 @@ Operasional perdagangan terpadu yang menghubungkan kanal penjualan, marketplace,
 alur kerja, inventaris, pesanan, logistik, pembayaran, dan integrasi
 operasional.
 
-### Sophistec Market Craft
+### <img src="../assets/logos/main_travier_01.png" width="28" height="28" alt=""> Sophistec Travier
+
+<img src="../assets/mascots/sophistec-travier-stand.webp?v=3" align="right" height="100" alt="Tavi, the Sophistec Travier mascot">
+
+`Channel Manager` `Sinkronisasi OTA` `Reservasi` `Manajemen Harga`
+
+Channel manager untuk hotel, villa, dan operator multi-properti yang menjaga ketersediaan, harga, dan booking tetap sinkron di setiap OTA dari satu kalender, sehingga malam yang sama tidak pernah terjual dua kali.
+
+### <img src="../assets/logos/main_market_craft_01.png" width="28" height="28" alt=""> Sophistec Market Craft
+
+<img src="../assets/mascots/sophistec-market-craft-stand.webp?v=3" align="right" height="100" alt="Clara, the Sophistec Market Craft mascot">
 
 `Marketing` `Growth` `Campaigns` `Market Intelligence`
 
 Teknologi yang berfokus pada kebutuhan pasar untuk pertumbuhan brand, operasional kampanye,
 keterlibatan audiens, dan alur pemasaran berbasis data.
 
-### Sophistec Vendix
+### <img src="../assets/logos/main_vendix_01.png" width="28" height="28" alt=""> Sophistec Vendix
+
+<img src="../assets/mascots/sophistec-vendix-stand.webp?v=3" align="right" height="100" alt="Vico, the Sophistec Vendix mascot">
 
 `Mesin Penjual Otomatis` `Inventaris` `Pembayaran` `Telemetri`
 
 Platform mesin penjual otomatis terhubung untuk visibilitas inventaris, pembayaran digital, telemetri perangkat, alur pengisian ulang, dan pengelolaan operasional.
 
-### Sophistec Smart Rack
+### <img src="../assets/logos/main_smart_rack_01.png" width="28" height="28" alt=""> Sophistec Smart Rack
+
+<img src="../assets/mascots/sophistec-smart-rack-stand.webp?v=3" align="right" height="100" alt="Rafi, the Sophistec Smart Rack mascot">
 
 `Smart Operations` `Asset Management` `Inventory` `Monitoring`
 
 Kapabilitas smart-rack dan manajemen operasional untuk melacak aset,
 inventaris, ketersediaan, dan aktivitas operasional dunia nyata.
 
-### Sophistec Service Hub
+### <img src="../assets/logos/main_service_hub_01.png" width="28" height="28" alt=""> Sophistec Service Hub
+
+<img src="../assets/mascots/sophistec-service-hub-stand.webp?v=3" align="right" height="100" alt="Sam, the Sophistec Service Hub mascot">
 
 `Support` `Ticketing` `Customer Accounts` `Workflow`
 
 Infrastruktur dukungan dan manajemen layanan terpusat untuk interaksi pelanggan,
 alur layanan, dan dukungan produk.
 
-### Sophistec Medicore
+### <img src="../assets/logos/main_medicore_01.png" width="28" height="28" alt=""> Sophistec Medicore
+
+<img src="../assets/mascots/sophistec-medicore-stand.webp?v=3" align="right" height="100" alt="Marco, the Sophistec Medicore mascot">
 
 `Healthcare SaaS` `EMR` `SATUSEHAT` `BPJS` `API Integrasi`
 
@@ -186,7 +518,9 @@ laboratorium, dan radiologi, mencakup alur pasien, registrasi,
 janji temu, billing, apotek, laboratorium/radiologi, inventaris,
 pelaporan, dan integrasi layanan kesehatan.
 
-### Sophistec Denticon
+### <img src="../assets/logos/main_denticon_01.png" width="28" height="28" alt=""> Sophistec Denticon
+
+<img src="../assets/mascots/sophistec-denticon-stand.webp?v=3" align="right" height="100" alt="Dena, the Sophistec Denticon mascot">
 
 `Dental Operations` `Patient Workflow` `Appointments` `Healthcare`
 
@@ -194,21 +528,35 @@ Operasional digital untuk praktik kedokteran gigi, mendukung perjalanan pasien,
 janji temu, administrasi klinis, alur layanan, dan
 manajemen praktik yang terhubung.
 
-### Sophistec Key Trust
+### <img src="../assets/logos/main_key_trust_01.png" width="28" height="28" alt=""> Sophistec Key Trust
+
+<img src="../assets/mascots/sophistec-key-trust-stand.webp?v=3" align="right" height="100" alt="Kai, the Sophistec Key Trust mascot">
 
 `PUF` `FIDO2` `Device Identitas` `Authentication`
 
 Identitas dan autentikasi perangkat berbasis hardware yang dirancang untuk
 memperkuat kepercayaan pada lapisan identitas.
 
-### Sophistec Lumora
+### <img src="../assets/logos/main_lumora_01.png" width="28" height="28" alt=""> Sophistec Lumora
+
+<img src="../assets/mascots/sophistec-lumora-stand.webp?v=3" align="right" height="100" alt="Lumi, the Sophistec Lumora mascot">
 
 `Photobooth` `Creative Experience` `Events` `Media`
 
 Pengalaman photobooth modern dan media kreatif untuk acara, kampanye,
 komunitas, dan keterlibatan audiens yang berkesan.
 
-### Sophistec Career Hub
+### <img src="../assets/logos/main_nexus_01.png" width="28" height="28" alt=""> Sophistec Nexus
+
+<img src="../assets/mascots/sophistec-nexus-stand.webp?v=3" align="right" height="100" alt="Neo &amp; Nia, the Sophistec Nexus mascot">
+
+`Digital Twin` `Kantor Virtual` `Peta Organisasi` `Operasional Langsung`
+
+Kembaran digital organisasi yang hidup, dengan kantor dan cabang virtual, peta tim, peran, dan jalur pelaporan, kepemilikan proses, pengetahuan perusahaan, serta tampilan langsung tim, pekerjaan, dan data.
+
+### <img src="../assets/logos/main_career_hub_01.png" width="28" height="28" alt=""> Sophistec Career Hub
+
+<img src="../assets/mascots/sophistec-career-hub-stand.webp?v=3" align="right" height="100" alt="Cara, the Sophistec Career Hub mascot">
 
 `Career Platform` `Talent` `Development` `Komunitas`
 
@@ -216,21 +564,43 @@ Platform pengembangan karier dan talenta yang menghubungkan orang dengan
 pembelajaran, peluang profesional, komunitas, dan jalur untuk
 bertumbuh.
 
-### Sophistec Edu Pro
+### <img src="../assets/logos/main_edu_pro_01.png" width="28" height="28" alt=""> Sophistec Edu Pro
+
+<img src="../assets/mascots/sophistec-edu-pro-stand.webp?v=3" align="right" height="100" alt="Sofi, the Sophistec Edu Pro mascot">
 
 `Professional Learning` `Education` `Courses` `Skills`
 
 Solusi pembelajaran profesional yang dirancang untuk mendukung pengembangan keterampilan
 yang terstruktur, pendidikan praktis, dan kemajuan karier berkelanjutan.
 
-### Sophistec Edu Plus
+### <img src="../assets/logos/main_edu_plus_01.png" width="28" height="28" alt=""> Sophistec Edu Plus
+
+<img src="../assets/mascots/sophistec-edu-plus-stand.webp?v=3" align="right" height="100" alt="Edo, the Sophistec Edu Plus mascot">
 
 `Komunitas Education` `Accessible Learning` `Knowledge` `Development`
 
 Pengalaman pendidikan komunitas yang mudah diakses dan memperluas akses terhadap
 pengetahuan, pembelajaran praktis, dan pengembangan diri.
 
-## Arsitektur Platform & Ekosistem
+### <img src="../assets/logos/main_wander_lens_01.png" width="28" height="28" alt=""> Sophistec Wander Lens
+
+<img src="../assets/mascots/sophistec-wander-lens-stand.webp?v=3" align="right" height="100" alt="Mira, the Sophistec Wander Lens mascot">
+
+`Visual Storytelling` `Perjalanan` `Fotografi` `Komunitas`
+
+Komunitas bagi orang-orang yang menjelajah, mendokumentasikan, dan mengalami dunia melalui visual storytelling.
+
+### <img src="../assets/logos/main_photo_walk_01.png" width="28" height="28" alt=""> Sophistec Photo Walk
+
+<img src="../assets/mascots/sophistec-photo-walk-stand.webp?v=3" align="right" height="100" alt="Pace, the Sophistec Photo Walk mascot">
+
+`Fotografi` `Photo Walk` `Belajar` `Komunitas`
+
+Komunitas fotografi yang menciptakan peluang untuk belajar, terhubung, dan menjelajah bersama.
+
+## <img src="../assets/mascots/sophistec-nexus-badge.webp?v=3" height="56" align="absmiddle" alt=""> Arsitektur Platform & Ekosistem
+
+<img src="../assets/mascots/sophistec-nexus-stand.webp?v=3" align="right" height="120" alt="Neo &amp; Nia, the Sophistec Nexus mascot">
 
 Arah platform Sophistec menghubungkan identitas, organisasi,
 billing, akses produk, intelligence, integrasi, dan infrastruktur
@@ -240,18 +610,20 @@ sekaligus memungkinkan setiap produk berkembang secara independen.
 <img src="../assets/svg/platform-ecosystem.svg?v=12" width="100%" alt="Sophistec connected platform architecture">
 </p>
 
-### Peta Domain Engineering
+### <img src="../assets/mascots/sophistec-dev-house-badge.webp?v=3" height="56" align="absmiddle" alt=""> Peta Domain Engineering
 
 ``` text
 Sophistec Engineering
-├── Produks        → Optima Solutions · Aivora · Data Craft · C4C · Omnichannel · Market Craft · Vendix · Smart Rack · Service Hub · Medicore · Denticon · Key Trust · Lumora · Career Hub · Edu Pro · Edu Plus
+├── Produks        → Optima Solutions · Aivora · Aureon · Data Craft · C4C · Omnichannel · Travier · Market Craft · Vendix · Smart Rack · Service Hub · Medicore · Denticon · Key Trust · Lumora · Nexus · Career Hub · Edu Pro · Edu Plus
 ├── Platform        → Identitas · Organization · Billing · Entitlements · Support
 ├── Kecerdasan      → Agen · RAG · Otomasi · Data / ML
 ├── Shared Services → APIs · Integrasis · Components · Common Services
 └── Infrastructure  → CI/CD · Deployment · Observability · Keamanan
 ```
 
-## Lapisan Intelligence Sophistec
+## <img src="../assets/mascots/sophistec-aivora-badge.webp?v=3" height="56" align="absmiddle" alt=""> Lapisan Intelligence Sophistec
+
+<img src="../assets/mascots/sophistec-aivora-stand.webp?v=3" align="right" height="120" alt="Ivo, the Sophistec Aivora mascot">
 
 AI diperlakukan sebagai lapisan intelligence yang terhubung dengan produk dan
 operasional bukan sekadar fitur chatbot.
@@ -263,13 +635,13 @@ LLM, agent, RAG, memory, tools, MCP, API, permission, dan business
 logic dapat bekerja bersama untuk mengambil konteks tepercaya dan mendukung
 aksi dunia nyata yang terkontrol.
 
-## Alur Engineering Animasi
+## <img src="../assets/mascots/sophistec-optima-solutions-badge.webp?v=3" height="56" align="absmiddle" alt=""> Alur Engineering Animasi
 
 <p align="center">
 <img src="../assets/svg/engineering-journey.svg?v=12" width="100%" alt="Sophistec animated engineering workflow">
 </p>
 
-## Peta Kapabilitas Produk × Engineering
+## <img src="../assets/mascots/sophistec-data-craft-badge.webp?v=3" height="56" align="absmiddle" alt=""> Peta Kapabilitas Produk × Engineering
 
 <table width="1200" cellspacing="0" cellpadding="6">
   <caption><img src="../assets/svg/table-width-spacer.svg?v=12" width="1200" height="1" alt=""></caption>
@@ -277,17 +649,20 @@ aksi dunia nyata yang terkontrol.
   <tbody>
     <tr><td><strong>Sophistec Optima Solutions</strong></td><td align="center">●</td><td align="center">●</td><td align="center">◐</td><td align="center">●</td><td align="center">●</td></tr>
     <tr><td><strong>Sophistec Aivora</strong></td><td align="center">●</td><td align="center">●</td><td align="center">●</td><td align="center">●</td><td align="center">●</td></tr>
+    <tr><td><strong>Sophistec Aureon</strong></td><td align="center">●</td><td align="center">●</td><td align="center">●</td><td align="center">◐</td><td align="center">●</td></tr>
     <tr><td><strong>Sophistec C4C</strong></td><td align="center">●</td><td align="center">◐</td><td align="center">◐</td><td align="center">◐</td><td align="center">●</td></tr>
     <tr><td><strong>Sophistec Market Craft</strong></td><td align="center">●</td><td align="center">●</td><td align="center">●</td><td align="center">●</td><td align="center">◐</td></tr>
     <tr><td><strong>Sophistec Data Craft</strong></td><td align="center">●</td><td align="center">●</td><td align="center">●</td><td align="center">●</td><td align="center">●</td></tr>
     <tr><td><strong>Sophistec Medicore</strong></td><td align="center">●</td><td align="center">●</td><td align="center">◐</td><td align="center">●</td><td align="center">●</td></tr>
     <tr><td><strong>Sophistec Denticon</strong></td><td align="center">●</td><td align="center">●</td><td align="center">◐</td><td align="center">●</td><td align="center">●</td></tr>
     <tr><td><strong>Sophistec Omnichannel</strong></td><td align="center">●</td><td align="center">●</td><td align="center">◐</td><td align="center">●</td><td align="center">●</td></tr>
+    <tr><td><strong>Sophistec Travier</strong></td><td align="center">●</td><td align="center">●</td><td align="center">◐</td><td align="center">●</td><td align="center">●</td></tr>
     <tr><td><strong>Sophistec Vendix</strong></td><td align="center">●</td><td align="center">●</td><td align="center">◐</td><td align="center">●</td><td align="center">●</td></tr>
     <tr><td><strong>Sophistec Smart Rack</strong></td><td align="center">●</td><td align="center">●</td><td align="center">◐</td><td align="center">●</td><td align="center">●</td></tr>
     <tr><td><strong>Sophistec Service Hub</strong></td><td align="center">●</td><td align="center">●</td><td align="center">◐</td><td align="center">●</td><td align="center">●</td></tr>
     <tr><td><strong>Sophistec Key Trust</strong></td><td align="center">◐</td><td align="center">●</td><td align="center">—</td><td align="center">●</td><td align="center">●</td></tr>
     <tr><td><strong>Sophistec Lumora</strong></td><td align="center">●</td><td align="center">●</td><td align="center">◐</td><td align="center">●</td><td align="center">◐</td></tr>
+    <tr><td><strong>Sophistec Nexus</strong></td><td align="center">●</td><td align="center">●</td><td align="center">◐</td><td align="center">●</td><td align="center">●</td></tr>
     <tr><td><strong>Sophistec Career Hub</strong></td><td align="center">●</td><td align="center">◐</td><td align="center">◐</td><td align="center">●</td><td align="center">●</td></tr>
     <tr><td><strong>Sophistec Edu Pro</strong></td><td align="center">●</td><td align="center">◐</td><td align="center">◐</td><td align="center">◐</td><td align="center">●</td></tr>
     <tr><td><strong>Sophistec Edu Plus</strong></td><td align="center">●</td><td align="center">◐</td><td align="center">◐</td><td align="center">◐</td><td align="center">●</td></tr>
@@ -296,81 +671,85 @@ aksi dunia nyata yang terkontrol.
 
 <sub>● kapabilitas inti/relevan · ◐ penggunaan selektif atau arah kapabilitas · bukan fokus utama produk. Perbarui peta ini seiring berkembangnya implementasi.</sub>
 
-## Standar Engineering
+## <img src="../assets/mascots/sophistec-key-trust-badge.webp?v=3" height="56" align="absmiddle" alt=""> Standar Engineering
 
 <p align="center"><img src="../assets/svg/engineering-standards-table.svg?v=1" width="100%" alt="Standar Engineering table covering Build, Operate, Protect, and Evolve"></p>
 
-## Sistem Visual Sophistec
+## <img src="../assets/mascots/sophistec-studio-badge.webp?v=3" height="56" align="absmiddle" alt=""> Sistem Visual Sophistec
 
 <p align="center">
   <img src="../assets/svg/hero-technology-network.svg?v=12" width="100%" alt="Sophistec Technology Ecosystem">
 </p>
 
-### Konstelasi Produk
+### <img src="../assets/mascots/sophistec-academy-badge.webp?v=3" height="56" align="absmiddle" alt=""> Konstelasi Produk
 <p align="center"><img src="../assets/svg/product-constellation.svg?v=14" width="100%" alt="Sophistec Konstelasi Produk"></p>
 
-### Kolaborasi Lintas Negara
+### <img src="../assets/mascots/sophistec-studio-badge.webp?v=3" height="56" align="absmiddle" alt=""> Kolaborasi Lintas Negara
 <p align="center"><img src="../assets/svg/global-collaboration.svg?v=12" width="100%" alt="Sophistec Kolaborasi Lintas Negara"></p>
 
-### Siklus Permintaan
-<p align="center"><img src="../assets/svg/request-lifecycle.svg?v=12" width="100%" alt="Request to Produkion Lifecycle"></p>
+### <img src="../assets/mascots/sophistec-growth-hub-badge.webp?v=3" height="56" align="absmiddle" alt=""> Siklus Permintaan
+<p align="center"><img src="../assets/svg/request-lifecycle.svg?v=13" width="100%" alt="Request to Produkion Lifecycle"></p>
 
-### Eksekusi Agentic
+### <img src="../assets/mascots/sophistec-aivora-badge.webp?v=3" height="56" align="absmiddle" alt=""> Eksekusi Agentic
 <p align="center"><img src="../assets/svg/agentic-execution-loop.svg?v=12" width="100%" alt="Eksekusi Agentic Loop"></p>
 
-### Data menjadi Intelligence
+### <img src="../assets/mascots/sophistec-aureon-badge.webp?v=3" height="56" align="absmiddle" alt=""> Data menjadi Intelligence
 <p align="center"><img src="../assets/svg/data-intelligence-lifecycle.svg?v=12" width="100%" alt="Data Intelligence Lifecycle"></p>
 
-### Prinsip Engineering
+### <img src="../assets/mascots/sophistec-c4c-badge.webp?v=3" height="56" align="absmiddle" alt=""> Prinsip Engineering
 <p align="center"><img src="../assets/svg/engineering-principles.svg?v=12" width="100%" alt="Prinsip Engineering"></p>
 
-### Sistem Kapabilitas
+### <img src="../assets/mascots/sophistec-career-hub-badge.webp?v=3" height="56" align="absmiddle" alt=""> Sistem Kapabilitas
 <p align="center"><img src="../assets/svg/capability-system.svg?v=12" width="100%" alt="Engineering Sistem Kapabilitas"></p>
 
-## Visual Engineering Premium
+## <img src="../assets/mascots/sophistec-lumora-badge.webp?v=3" height="56" align="absmiddle" alt=""> Visual Engineering Premium
+
+<img src="../assets/mascots/sophistec-lumora-stand.webp?v=3" align="right" height="120" alt="Lumi, the Sophistec Lumora mascot">
 
 Diagram-diagram ini merangkum pendekatan Sophistec terhadap product engineering sebagai sistem yang saling terhubung, bukan sekadar teknologi yang berdiri sendiri.
 
 <p align="center"><img src="../assets/svg/engineering-journey.svg?v=12" width="100%" alt="Engineering Journey"></p>
 
-### Platform Terhubung
+### <img src="../assets/mascots/sophistec-data-craft-badge.webp?v=3" height="56" align="absmiddle" alt=""> Platform Terhubung
 <p align="center"><img src="../assets/svg/platform-ecosystem.svg?v=12" width="100%" alt="Platform Terhubung Arsitektur"></p>
 
-### Microservices & Sistem Terdistribusi
+### <img src="../assets/mascots/sophistec-denticon-badge.webp?v=3" height="56" align="absmiddle" alt=""> Microservices & Sistem Terdistribusi
 <p align="center"><img src="../assets/svg/microservices-architecture.svg?v=12" width="100%" alt="Microservices Arsitektur"></p>
 
-### Intelligence AI-Native
+### <img src="../assets/mascots/sophistec-edu-plus-badge.webp?v=3" height="56" align="absmiddle" alt=""> Intelligence AI-Native
 <p align="center"><img src="../assets/svg/ai-intelligence-layer.svg?v=12" width="100%" alt="AI Intelligence Layer"></p>
 
-### RAG Enterprise
+### <img src="../assets/mascots/sophistec-edu-pro-badge.webp?v=3" height="56" align="absmiddle" alt=""> RAG Enterprise
 <p align="center"><img src="../assets/svg/rag-pipeline.svg?v=12" width="100%" alt="RAG Enterprise Pipeline"></p>
 
-### CI/CD & Delivery ke Produksi
+### <img src="../assets/mascots/sophistec-key-trust-badge.webp?v=3" height="56" align="absmiddle" alt=""> CI/CD & Delivery ke Produksi
 <p align="center"><img src="../assets/svg/cicd-pipeline.svg?v=12" width="100%" alt="CI CD Pipeline"></p>
 
-### Integrasi Enterprise
+### <img src="../assets/mascots/sophistec-lumora-badge.webp?v=3" height="56" align="absmiddle" alt=""> Integrasi Enterprise
 <p align="center"><img src="../assets/svg/integration-ecosystem.svg?v=12" width="100%" alt="Integrasi Ecosystem"></p>
 
-### Identitas SaaS & Entitlement
+### <img src="../assets/mascots/sophistec-market-craft-badge.webp?v=3" height="56" align="absmiddle" alt=""> Identitas SaaS & Entitlement
 <p align="center"><img src="../assets/svg/saas-identity-flow.svg?v=12" width="100%" alt="SaaS Identitas Flow"></p>
 
-### Observabilitas & Keandalan
+### <img src="../assets/mascots/sophistec-medicore-badge.webp?v=3" height="56" align="absmiddle" alt=""> Observabilitas & Keandalan
 <p align="center"><img src="../assets/svg/observability-loop.svg?v=12" width="100%" alt="Observability Loop"></p>
 
-### Keamanan by Design
+### <img src="../assets/mascots/sophistec-nexus-badge.webp?v=3" height="56" align="absmiddle" alt=""> Keamanan by Design
 <p align="center"><img src="../assets/svg/security-by-design.svg?v=12" width="100%" alt="Keamanan by Design"></p>
 
-## Kapabilitas Teknologi & Engineering
+## <img src="../assets/mascots/sophistec-dev-house-badge.webp?v=3" height="56" align="absmiddle" alt=""> Kapabilitas Teknologi & Engineering
+
+<img src="../assets/mascots/sophistec-dev-house-stand.webp?v=3" align="right" height="120" alt="Dex, the Sophistec Dev House mascot">
 
 Sophistec menggabungkan product thinking, software engineering, artificial
 intelligence, data, infrastruktur, dan integrasi sistem untuk membangun
 produk digital praktis secara end-to-end.
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&size=17&pause=900&color=0B5FFF&center=true&vCenter=true&width=850&lines=Frontend+%E2%86%92+Backend+%E2%86%92+Data+%E2%86%92+AI+%E2%86%92+Infrastructure;Design+%E2%86%92+Build+%E2%86%92+Integrate+%E2%86%92+Automate+%E2%86%92+Scale" alt="Sophistec technology workflow">
+<img src="../assets/svg/motion/technology.id.svg" width="640" alt="Sophistec technology workflow">
 </p>
 
-### Pengembangan Frontend
+### <img src="../assets/mascots/sophistec-omnichannel-badge.webp?v=3" height="56" align="absmiddle" alt=""> Pengembangan Frontend
 
 <p>
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
@@ -388,7 +767,7 @@ produk digital praktis secara end-to-end.
 
 Kami membangun pengalaman SPA, SSR, dan SSG untuk aplikasi web responsif, antarmuka SaaS, dashboard manajemen, admin panel, dan portal pelanggan. Pekerjaan frontend kami mencakup arsitektur komponen reusable, state management, design system, alur autentikasi, integrasi API-first dan real-time, aksesibilitas, serta optimasi performa.
 
-### Engineering Backend & API
+### <img src="../assets/mascots/sophistec-optima-solutions-badge.webp?v=3" height="56" align="absmiddle" alt=""> Engineering Backend & API
 
 <p>
   <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
@@ -407,7 +786,7 @@ Kami membangun pengalaman SPA, SSR, dan SSG untuk aplikasi web responsif, antarm
 
 Pekerjaan backend kami mencakup layanan Go, REST, GraphQL, gRPC, WebSockets, autentikasi dan otorisasi menggunakan OAuth 2.0, JWT, serta RBAC/ABAC, ditambah business logic, API gateway, komunikasi service-to-service, background job, queue, worker, scheduled task, event processing, webhook, notifikasi, audit trail, versioning, idempotency, rate limiting, caching, dan integrasi pihak ketiga.
 
-### AI, LLM & Sistem Cerdas
+### <img src="../assets/mascots/sophistec-service-hub-badge.webp?v=3" height="56" align="absmiddle" alt=""> AI, LLM & Sistem Cerdas
 
 <p>
 <img src="https://img.shields.io/badge/Generative_AI-412991?style=flat-square&logo=openai&logoColor=white" alt="Generative AI">
@@ -442,7 +821,7 @@ knowledge privat dan tool operasional:
 
 <p align="center"><img src="../assets/svg/intelligent-application-architecture.svg?v=13" width="100%" alt="Intelligent application architecture connecting an AI agent with private knowledge and operational tools"></p>
 
-### RAG & Sistem Knowledge Enterprise
+### <img src="../assets/mascots/sophistec-smart-rack-badge.webp?v=3" height="56" align="absmiddle" alt=""> RAG & Sistem Knowledge Enterprise
 
 Arsitektur berbasis RAG kami dapat mencakup:
 
@@ -453,7 +832,7 @@ embeddings, vector database, semantic retrieval, hybrid search,
 re-ranking, penyusunan konteks, grounded generation, sitasi, dan
 integrasi knowledge enterprise.
 
-### Machine Learning & Data
+### <img src="../assets/mascots/sophistec-travier-badge.webp?v=3" height="56" align="absmiddle" alt=""> Machine Learning & Data
 
 <p>
 <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
@@ -467,7 +846,7 @@ analisis, visualisasi, feature engineering, klasifikasi,
 regresi, clustering, workflow prediktif, pipeline ML, evaluasi model,
 serta aplikasi yang berorientasi computer vision.
 
-### Database, Cache, Search & Infrastruktur Data
+### <img src="../assets/mascots/sophistec-vendix-badge.webp?v=3" height="56" align="absmiddle" alt=""> Database, Cache, Search & Infrastruktur Data
 
 <p>
 <img src="https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white">
@@ -479,7 +858,7 @@ transaksi · migrasi · optimasi query · caching · full-text
 search · search index · penyimpanan vector · semantic retrieval ·
 strategi backup/recovery · integritas data.
 
-### Database & Infrastruktur Data
+### <img src="../assets/mascots/sophistec-wander-lens-badge.webp?v=3" height="56" align="absmiddle" alt=""> Database & Infrastruktur Data
 
 <p>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
@@ -493,7 +872,7 @@ Kami bekerja dengan pemodelan data relasional, desain schema, indexing, query
 optimization, caching, transaksi, integritas data, migrasi, vector
 storage, dan infrastruktur semantic retrieval.
 
-### Microservices, Sistem Terdistribusi & Arsitektur Event-Driven
+### <img src="../assets/mascots/sophistec-photo-walk-badge.webp?v=3" height="56" align="absmiddle" alt=""> Microservices, Sistem Terdistribusi & Arsitektur Event-Driven
 
 <p>
 <img src="https://img.shields.io/badge/Microservices-Arsitektur-0B5FFF?style=flat-square">
@@ -522,7 +901,7 @@ kebutuhan operasional, termasuk:
 
 <p align="center"><img src="../assets/svg/microservices-architecture.svg?v=12" width="100%" alt="Microservices architecture from clients through API gateway, domain services, events, workers, automation, and data processing"></p>
 
-### Messaging, Queue & Event Processing
+### <img src="../assets/mascots/sophistec-founder-scape-badge.webp?v=3" height="56" align="absmiddle" alt=""> Messaging, Queue & Event Processing
 
 <p>
 <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white">
@@ -533,7 +912,7 @@ Message queue · publish/subscribe · background worker · asynchronous
 jobs · event consumer · strategi retry/dead-letter · notification
 pipelines · pemrosesan terjadwal · sinkronisasi data.
 
-### Arsitektur SaaS & Perangkat Lunak
+### <img src="../assets/mascots/sophistec-dd-walk-badge.webp?v=3" height="56" align="absmiddle" alt=""> Arsitektur SaaS & Perangkat Lunak
 
 Pendekatan engineering kami mencakup arsitektur yang melampaui
 aplikasi individual:
@@ -556,7 +935,7 @@ aplikasi individual:
   <img src="../assets/svg/saas-organization-architecture.svg?v=14" width="100%" alt="SaaS organization architecture connecting users, identity, tenants, permissions, entitlements, billing, usage, audit and products">
 </p>
 
-### Engineering Integrasi
+### <img src="../assets/mascots/sophistec-chill-mama-badge.webp?v=3" height="56" align="absmiddle" alt=""> Engineering Integrasi
 
 Sophistec membangun perangkat lunak yang terhubung dengan ekosistem digital yang lebih luas.
 
@@ -577,7 +956,7 @@ Area integrasi dapat mencakup:
 
 <p align="center"><img src="../assets/svg/integration-ecosystem.svg?v=12" width="100%" alt="Enterprise integration architecture connecting applications to internal services, external APIs, payments, marketplaces, logistics, government and healthcare systems, Provider AI, and third-party SaaS"></p>
 
-### DevOps, Cloud, Container & Infrastruktur
+### <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> DevOps, Cloud, Container & Infrastruktur
 
 <p>
 <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white">
@@ -589,7 +968,7 @@ orkestrasi · reverse proxy · load balancing · otomasi deployment ·
 manajemen environment · horizontal scaling · backup · health check ·
 monitoring produksi.
 
-### DevOps, Cloud & Infrastruktur
+### <img src="../assets/mascots/sophistec-dev-house-badge.webp?v=3" height="56" align="absmiddle" alt=""> DevOps, Cloud & Infrastruktur
 
 <p>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
@@ -606,7 +985,7 @@ produksi.
 
 ---
 
-### Kapabilitas Engineering Modern Tambahan
+### <img src="../assets/mascots/sophistec-academy-badge.webp?v=3" height="56" align="absmiddle" alt=""> Kapabilitas Engineering Modern Tambahan
 
 Untuk melengkapi core stack di atas, peta kapabilitas engineering Sophistec juga mencakup beberapa area penting dalam sistem produksi:
 
@@ -632,34 +1011,34 @@ Untuk melengkapi core stack di atas, peta kapabilitas engineering Sophistec juga
 - **Fondasi Tata Kelola Data:** data lifecycle, retensi, access boundary, audit trail, backup, recovery, dan desain sistem yang mempertimbangkan privasi.
 - **Praktik Developer Platform:** shared service reusable, common component, API internal, template, automation, dokumentasi, dan delivery workflow yang terstandarisasi.
 
-### Engineering Observability & Reliability
+### <img src="../assets/mascots/sophistec-studio-badge.webp?v=3" height="56" align="absmiddle" alt=""> Engineering Observability & Reliability
 
 Logging · metrics · monitoring · health check · alerting · tracing ·
 distributed tracing · pelacakan error · pemantauan uptime · profiling
 performa · penanganan insiden · graceful failure · strategi retry ·
 pola resilience.
 
-### Keamanan Engineering
+### <img src="../assets/mascots/sophistec-growth-hub-badge.webp?v=3" height="56" align="absmiddle" alt=""> Keamanan Engineering
 
 Autentikasi · otorisasi · OAuth 2.0 · JWT · RBAC · ABAC · kunci API ·
 manajemen secret · TLS · enkripsi saat transit · enkripsi saat tersimpan ·
 audit logging · rate limiting · validasi input · least privilege · desain
 API yang aman · keamanan sesi · security header.
 
-### Testing & Kualitas Engineering
+### <img src="../assets/mascots/sophistec-aivora-badge.webp?v=3" height="56" align="absmiddle" alt=""> Testing & Kualitas Engineering
 
 Pengujian unit · pengujian integrasi · pengujian API · pengujian end-to-end ·
 pengujian regresi · validasi CI otomatis · linting · analisis statis ·
 code review · lingkungan staging · pengujian performa · dokumentasi ·
 arsitektur yang mudah dipelihara.
 
-### Platform Engineering
+### <img src="../assets/mascots/sophistec-aureon-badge.webp?v=3" height="56" align="absmiddle" alt=""> Platform Engineering
 
 Identitas terpusat · organisasi · tenant · tim · peran · izin · SSO ·
 hak akses produk · paket langganan · billing · pelacakan penggunaan ·
 kuota · kunci API · provisioning · jejak audit · akses akun multiproduk.
 
-### Cakupan Engineering Tambahan
+### <img src="../assets/mascots/sophistec-c4c-badge.webp?v=3" height="56" align="absmiddle" alt=""> Cakupan Engineering Tambahan
 
 <table width="1260">
   <caption><img src="../assets/svg/table-width-spacer.svg?v=12" width="1260" height="1" alt=""></caption>
@@ -684,7 +1063,7 @@ kuota · kunci API · provisioning · jejak audit · akses akun multiproduk.
   </tbody>
 </table>
 
-## Area Fokus Engineering
+## <img src="../assets/mascots/sophistec-data-craft-badge.webp?v=3" height="56" align="absmiddle" alt=""> Area Fokus Engineering
 
 <table width="1260">
   <caption><img src="../assets/svg/table-width-spacer.svg?v=12" width="1260" height="1" alt=""></caption>
@@ -702,7 +1081,9 @@ kuota · kunci API · provisioning · jejak audit · akses akun multiproduk.
   </tbody>
 </table>
 
-## Dari Ide Produk ke Produksi
+## <img src="../assets/mascots/sophistec-growth-hub-badge.webp?v=3" height="56" align="absmiddle" alt=""> Dari Ide Produk ke Produksi
+
+<img src="../assets/mascots/sophistec-growth-hub-stand.webp?v=3" align="right" height="120" alt="Nova, the Sophistec Growth Hub mascot">
 
 Pekerjaan teknologi Sophistec dirancang berdasarkan lifecycle lengkap
 sebuah produk digital:
@@ -714,7 +1095,9 @@ sebuah produk digital:
 Hal ini memungkinkan kami memandang teknologi bukan sebagai kode yang berdiri sendiri, tetapi sebagai
 produk, operasional, dan sistem bisnis yang saling terhubung.
 
-## Filosofi Teknologi Kami
+## <img src="../assets/mascots/sophistec-academy-badge.webp?v=3" height="56" align="absmiddle" alt=""> Filosofi Teknologi Kami
+
+<img src="../assets/mascots/sophistec-academy-stand.webp?v=3" align="right" height="120" alt="Sage, the Sophistec Academy mascot">
 
 > **Kecerdikan manusia. Akselerasi AI. Dampak nyata.**
 
@@ -739,10 +1122,10 @@ bertanggung jawab, dan dirancang untuk terus berkembang**.
 
 ---
 
-## Siklus Engineering Sophistec
+## <img src="../assets/mascots/sophistec-omnichannel-badge.webp?v=3" height="56" align="absmiddle" alt=""> Siklus Engineering Sophistec
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=18&pause=700&color=00A99D&center=true&vCenter=true&width=920&lines=%F0%9F%94%8E+Discover+the+Problem;%F0%9F%A7%AD+Define+the+Strategy;%F0%9F%8F%97%EF%B8%8F+Architect+the+System;%F0%9F%92%BB+Build+the+Produk;%F0%9F%94%97+Integrate+the+Ecosystem;%F0%9F%A4%96+Automate+with+AI;%F0%9F%9A%80+Deploy+to+Produkion;%F0%9F%93%88+Observe%2C+Learn+%26+Scale" alt="Sophistec engineering loop animation">
+<img src="../assets/svg/motion/engineering-loop.id.svg" width="745" alt="Sophistec engineering loop animation">
 </p>
 <div align="center">
 `DISCOVER` → `STRATEGY` → `ARCHITECT` → `BUILD` → `INTEGRATE` →
@@ -754,19 +1137,21 @@ peningkatan yang berkelanjutan.</sub>
 
 ---
 
-## Dari Interface ke Intelligence
+## <img src="../assets/mascots/sophistec-aureon-badge.webp?v=3" height="56" align="absmiddle" alt=""> Dari Interface ke Intelligence
+
+<img src="../assets/mascots/sophistec-aureon-stand.webp?v=3" align="right" height="120" alt="Auro, the Sophistec Aureon mascot">
 
 Sophistec dirancang untuk bekerja di seluruh technology stack
 tanpa memperlakukan frontend, backend, infrastruktur, data, dan AI sebagai
 disiplin yang terpisah.
 
 <p align="center">
-  <img src="../assets/svg/interface-to-intelligence.svg?v=12" width="100%" alt="Six connected layers from user experience through applications, intelligence, data, cloud platform and integrations">
+  <img src="../assets/svg/interface-to-intelligence.svg?v=13" width="100%" alt="Six connected layers from user experience through applications, intelligence, data, cloud platform and integrations">
 </p>
 
 ---
 
-## Prinsip Arsitektur
+## <img src="../assets/mascots/sophistec-edu-pro-badge.webp?v=3" height="56" align="absmiddle" alt=""> Prinsip Arsitektur
 
 | Prinsip | Cara Kami Menerapkannya |
 | --- | --- |
@@ -781,10 +1166,10 @@ disiplin yang terpisah.
 
 ---
 
-## Arsitektur Produk AI-Native
+## <img src="../assets/mascots/sophistec-aivora-badge.webp?v=3" height="56" align="absmiddle" alt=""> Arsitektur Produk AI-Native
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&size=17&pause=800&color=6D28D9&center=true&vCenter=true&width=900&lines=User+%E2%86%92+Agent+%E2%86%92+Knowledge+%E2%86%92+Tools+%E2%86%92+Action;LLM+%2B+RAG+%2B+Memory+%2B+APIs+%2B+Business+Logic;From+AI+Chat+to+AI-Powered+Operations" alt="Sophistec AI-native architecture animation">
+<img src="../assets/svg/motion/ai-native.id.svg" width="635" alt="Sophistec AI-native architecture animation">
 </p>
 <p align="center"><img src="../assets/svg/intelligent-application-architecture.svg?v=13" width="100%" alt="Intelligent application architecture connecting an AI agent with private knowledge, data, APIs, and business tools"></p>
 
@@ -794,7 +1179,7 @@ dengan perangkat lunak, serta mendukung workflow operasional nyata.
 
 ---
 
-## Lifecycle Delivery
+## <img src="../assets/mascots/sophistec-smart-rack-badge.webp?v=3" height="56" align="absmiddle" alt=""> Lifecycle Delivery
 
 <p align="center">
   <img src="../assets/svg/delivery-lifecycle.svg?v=15" width="100%" alt="Eight-stage delivery lifecycle from discovery through strategy, architecture, build, validation, deployment, observation and scale">
@@ -807,7 +1192,9 @@ perilaku di produksi → **tingkatkan dan skalakan**.
 
 ---
 
-## Dibangun untuk Sistem Dunia Nyata
+## <img src="../assets/mascots/sophistec-vendix-badge.webp?v=3" height="56" align="absmiddle" alt=""> Dibangun untuk Sistem Dunia Nyata
+
+<img src="../assets/mascots/sophistec-vendix-stand.webp?v=3" align="right" height="120" alt="Vico, the Sophistec Vendix mascot">
 
 Kapabilitas engineering kami sangat relevan untuk platform yang
 membutuhkan banyak domain untuk bekerja bersama:
@@ -826,7 +1213,9 @@ ekosistem platform yang lebih luas.
 
 ---
 
-## Kematangan Engineering
+## <img src="../assets/mascots/sophistec-edu-plus-badge.webp?v=3" height="56" align="absmiddle" alt=""> Kematangan Engineering
+
+<img src="../assets/mascots/sophistec-edu-plus-stand.webp?v=3" align="right" height="120" alt="Edo, the Sophistec Edu Plus mascot">
 
 Produk premium tidak hanya ditentukan oleh framework yang digunakan. Kami mempertimbangkan
 karakteristik operasional yang menentukan apakah perangkat lunak siap
@@ -843,7 +1232,9 @@ menjadi infrastruktur bagi sebuah bisnis.
 
 ---
 
-## Cara Kami Bekerja
+## <img src="../assets/mascots/sophistec-service-hub-badge.webp?v=3" height="56" align="absmiddle" alt=""> Cara Kami Bekerja
+
+<img src="../assets/mascots/sophistec-service-hub-stand.webp?v=3" align="right" height="120" alt="Sam, the Sophistec Service Hub mascot">
 
 > Kami membuat ide ambisius menjadi dapat digunakan.
 
@@ -860,31 +1251,33 @@ desain yang jelas, lalu berakhir pada solusi yang dapat menciptakan nilai prakti
 -   **Lebih kuat bersama**: menciptakan bersama klien, partner, developer,
     creator, dan komunitas.
 
-## Tata Kelola Engineering & Kematangan Operasional
+## <img src="../assets/mascots/sophistec-medicore-badge.webp?v=3" height="56" align="absmiddle" alt=""> Tata Kelola Engineering & Kematangan Operasional
+
+<img src="../assets/mascots/sophistec-medicore-stand.webp?v=3" align="right" height="120" alt="Marco, the Sophistec Medicore mascot">
 
 Ketika sistem menjadi business-critical, kualitas engineering bergantung pada lebih dari sekadar implementasi. Sophistec juga mempertimbangkan bagaimana sistem diubah, dirilis, didukung, didokumentasikan, dan terus ditingkatkan.
 
-### Lifecycle API & Developer Experience
+### <img src="../assets/mascots/sophistec-career-hub-badge.webp?v=3" height="56" align="absmiddle" alt=""> Lifecycle API & Developer Experience
 <p align="center"><img src="../assets/svg/api-lifecycle.svg?v=12" width="100%" alt="API Lifecycle"></p>
 
 Desain contract-first · OpenAPI / Swagger · versioning · autentikasi dan error yang konsisten · contract testing · observability API · dokumentasi developer.
 
-### Siklus Pembelajaran Produk
+### <img src="../assets/mascots/sophistec-data-craft-badge.webp?v=3" height="56" align="absmiddle" alt=""> Siklus Pembelajaran Produk
 <p align="center"><img src="../assets/svg/product-feedback-loop.svg?v=12" width="100%" alt="Siklus Pembelajaran Produk"></p>
 
 Delivery engineering terhubung kembali pada pengguna dan hasil: memahami masalah, memvalidasi asumsi, melakukan release secara iteratif, mengamati penggunaan nyata, dan menggunakan evidence untuk mengarahkan peningkatan.
 
-### Respons Insiden & Keandalan
+### <img src="../assets/mascots/sophistec-denticon-badge.webp?v=3" height="56" align="absmiddle" alt=""> Respons Insiden & Keandalan
 <p align="center"><img src="../assets/svg/incident-response-loop.svg?v=12" width="100%" alt="Incident Response Loop"></p>
 
 Kematangan produksi mencakup deteksi, triage, containment, diagnosis, recovery, review, dan peningkatan preventif.
 
-### Tata Kelola Data & Lifecycle
+### <img src="../assets/mascots/sophistec-edu-plus-badge.webp?v=3" height="56" align="absmiddle" alt=""> Tata Kelola Data & Lifecycle
 <p align="center"><img src="../assets/svg/data-governance-lifecycle.svg?v=12" width="100%" alt="Data Governance Lifecycle"></p>
 
 Arsitektur mempertimbangkan tujuan data, klasifikasi, batas akses, retensi, auditability, backup/recovery, pemrosesan yang memperhatikan privasi, dan pembuangan data secara aman.
 
-## Dokumentasi sebagai Bagian dari Engineering
+## <img src="../assets/mascots/sophistec-career-hub-badge.webp?v=3" height="56" align="absmiddle" alt=""> Dokumentasi sebagai Bagian dari Engineering
 
 <table width="1200">
   <caption><img src="../assets/svg/table-width-spacer.svg?v=12" width="1200" height="1" alt=""></caption>
@@ -907,7 +1300,7 @@ Arsitektur mempertimbangkan tujuan data, klasifikasi, batas akses, retensi, audi
   </tbody>
 </table>
 
-## Standar Repository
+## <img src="../assets/mascots/sophistec-dev-house-badge.webp?v=3" height="56" align="absmiddle" alt=""> Standar Repository
 
 ```text
 repository/
@@ -932,28 +1325,34 @@ repository/
 
 `README` · `Arsitektur` · `API Docs` · `Tests` · `CI/CD` · `Keamanan Policy` · `Contributing Guide` · `Changelog`
 
-## Open Source & Kolaborasi
+## <img src="../assets/mascots/sophistec-photo-walk-badge.webp?v=3" height="56" align="absmiddle" alt=""> Open Source & Kolaborasi
+
+<img src="../assets/mascots/sophistec-photo-walk-stand.webp?v=3" align="right" height="120" alt="Pace, the Sophistec Photo Walk mascot">
 
 Jika sesuai, Sophistec dapat menggunakan GitHub sebagai permukaan engineering publik untuk library dan SDK reusable, contoh API, developer tooling, reference architecture terpilih, dokumentasi teknis, kontribusi komunitas, dan riset engineering.
 
 > **Bangun secara terbuka ketika menciptakan nilai. Lindungi apa yang harus tetap privat. Dokumentasikan keduanya secara terarah.**
 
-## Kepercayaan dalam Engineering
+## <img src="../assets/mascots/sophistec-key-trust-badge.webp?v=3" height="56" align="absmiddle" alt=""> Kepercayaan dalam Engineering
+
+<img src="../assets/mascots/sophistec-key-trust-stand.webp?v=3" align="right" height="120" alt="Kai, the Sophistec Key Trust mascot">
 
 Kredibilitas teknis seharusnya berasal dari evidence, bukan buzzword: produk yang benar-benar bekerja, arsitektur yang jelas, repository yang terpelihara, release yang bermakna, automated testing, API terdokumentasi, praktik keamanan, sistem yang observable, deployment yang dapat direproduksi, dan keputusan engineering yang matang.
 
 **Technology stack menjelaskan apa yang dapat kami gunakan. Produk dan praktik engineering menunjukkan bagaimana kami membangun.**
 
-## Arah Enterprise Engineering & Platform
+## <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> Arah Enterprise Engineering & Platform
+
+<img src="../assets/mascots/sophistec-global-stand.webp?v=3" align="right" height="120" alt="Vin, the Sophistec Global mascot">
 
 Tahap berikutnya bagi engineering Sophistec adalah berkembang dari kumpulan produk dan teknologi menjadi **platform yang koheren, framework arsitektur, ekosistem developer, dan model operasional**. Bagian di bawah menjelaskan arah tersebut. Kapabilitas roadmap seperti SDK dan CLI tooling hanya boleh disebut tersedia secara umum setelah benar-benar diimplementasikan dan didukung.
 
-### Framework Engineering Sophistec
+### <img src="../assets/mascots/sophistec-edu-pro-badge.webp?v=3" height="56" align="absmiddle" alt=""> Framework Engineering Sophistec
 <p align="center"><img src="../assets/svg/engineering-framework.svg?v=12" width="100%" alt="Framework Engineering Sophistec"></p>
 
 Framework kami menggunakan delapan pilar: **Nilai Produk, Arsitektur, Keamanan & Kepercayaan, Reliability, Performance, Keunggulan Operasional, Efisiensi Biaya, dan Keberlanjutan & Evolusi**.
 
-### Platform Enterprise Sophistec
+### <img src="../assets/mascots/sophistec-key-trust-badge.webp?v=3" height="56" align="absmiddle" alt=""> Platform Enterprise Sophistec
 <p align="center"><img src="../assets/svg/enterprise-platform.svg?v=12" width="100%" alt="Platform Enterprise Sophistec"></p>
 
 ```text
@@ -969,47 +1368,47 @@ Platform Sophistec
 
 Kapabilitas bersama mendukung domain produk sekaligus memungkinkan setiap produk berkembang secara independen.
 
-### Framework Extension & Connector
+### <img src="../assets/mascots/sophistec-lumora-badge.webp?v=3" height="56" align="absmiddle" alt=""> Framework Extension & Connector
 <p align="center"><img src="../assets/svg/extension-framework.svg?v=12" width="100%" alt="Extension Framework"></p>
 
 Model extension modular dapat memisahkan **product core, module, extension, connector, webhook, dan custom workflow**, sehingga kustomisasi enterprise menjadi lebih terkontrol dan mudah dipelihara.
 
-### Platform Developer
+### <img src="../assets/mascots/sophistec-market-craft-badge.webp?v=3" height="56" align="absmiddle" alt=""> Platform Developer
 <p align="center"><img src="../assets/svg/developer-platform.svg?v=12" width="100%" alt="Developer Platform"></p>
 
 Arah developer platform mencakup **dokumentasi, referensi API, SDK, CLI tooling, sandbox environment, contoh, starter kit, changelog, informasi status, dan panduan integrasi**.
 
-### Roadmap Developer Tooling
+### <img src="../assets/mascots/sophistec-medicore-badge.webp?v=3" height="56" align="absmiddle" alt=""> Roadmap Developer Tooling
 <p align="center"><img src="../assets/svg/developer-tooling-roadmap.svg?v=12" width="100%" alt="Roadmap Developer Tooling"></p>
 
 Tooling yang berpotensi didukung mencakup SDK JavaScript, Python, Go, dan PHP serta Sophistec CLI. Semua ini merupakan **konsep roadmap**, bukan klaim bahwa saat ini sudah tersedia secara umum kecuali dipublikasikan secara terpisah.
 
-## Keandalan, Kontinuitas & SRE
+## <img src="../assets/mascots/sophistec-denticon-badge.webp?v=3" height="56" align="absmiddle" alt=""> Keandalan, Kontinuitas & SRE
 <p align="center"><img src="../assets/svg/reliability-sre-model.svg?v=12" width="100%" alt="Reliability and SRE Model"></p>
 
 Operasional enterprise mempertimbangkan **SLI, SLO, SLA, availability, latency, error rate, RTO, RPO, disaster recovery, verifikasi backup, failover, incident response, dan business continuity**.
 
-## Engineering Biaya & Kapasitas
+## <img src="../assets/mascots/sophistec-aureon-badge.webp?v=3" height="56" align="absmiddle" alt=""> Engineering Biaya & Kapasitas
 <p align="center"><img src="../assets/svg/finops-lifecycle.svg?v=12" width="100%" alt="Cost and Capacity Engineering"></p>
 
 Engineering berorientasi FinOps menghubungkan **traffic, usage metering, capacity planning, cost allocation, biaya per tenant/produk, right-sizing, forecasting, dan optimasi**.
 
-## Engineering Berkelanjutan
+## <img src="../assets/mascots/sophistec-dd-walk-badge.webp?v=3" height="56" align="absmiddle" alt=""> Engineering Berkelanjutan
 <p align="center"><img src="../assets/svg/sustainability-engineering.svg?v=12" width="100%" alt="Sustainable Engineering"></p>
 
 Keberlanjutan engineering mencakup efisiensi resource, right-sizing, penjadwalan workload, retensi data yang wajar, storage yang efisien, pengurangan compute yang tidak perlu, dan umur panjang arsitektur.
 
-## Arsitektur Proses Bisnis
+## <img src="../assets/mascots/sophistec-optima-solutions-badge.webp?v=3" height="56" align="absmiddle" alt=""> Arsitektur Proses Bisnis
 <p align="center"><img src="../assets/svg/business-process-architecture.svg?v=12" width="100%" alt="Arsitektur Proses Bisnis"></p>
 
 Sophistec menghubungkan teknologi dengan proses bisnis di area **finance, operations, sales, customer service, healthcare, commerce, data, dan intelligent automation**.
 
-## Peta Solusi Industri
+## <img src="../assets/mascots/sophistec-market-craft-badge.webp?v=3" height="56" align="absmiddle" alt=""> Peta Solusi Industri
 <p align="center"><img src="../assets/svg/industry-solutions.svg?v=12" width="100%" alt="Peta Solusi Industri"></p>
 
 Konteks solusi saat ini dan yang berdekatan mencakup **healthcare, commerce & retail, professional services, education, enterprise operations, data & analytics, dan bisnis digital lintas negara**.
 
-## Sophistec Arsitektur Center
+## <img src="../assets/mascots/sophistec-nexus-badge.webp?v=3" height="56" align="absmiddle" alt=""> Sophistec Arsitektur Center
 <p align="center"><img src="../assets/svg/architecture-center.svg?v=12" width="100%" alt="Sophistec Arsitektur Center"></p>
 
 Arsitektur Center adalah model knowledge untuk mengorganisasi panduan engineering yang dapat digunakan kembali:
@@ -1032,12 +1431,12 @@ architecture/
 └── runbooks/
 ```
 
-## Framework Review Arsitektur
+## <img src="../assets/mascots/sophistec-edu-pro-badge.webp?v=3" height="56" align="absmiddle" alt=""> Framework Review Arsitektur
 <p align="center"><img src="../assets/svg/architecture-review.svg?v=12" width="100%" alt="Framework Review Arsitektur"></p>
 
 Sistem besar dapat direview berdasarkan **nilai produk, arsitektur, scalability, keamanan, reliability, performa, observability, data, integrasi, kontrol AI, biaya, maintainability, disaster recovery, dan dokumentasi**. Keputusan penting sebaiknya dicatat melalui Arsitektur Decision Records (ADR).
 
-## Checklist Arsitektur Enterprise
+## <img src="../assets/mascots/sophistec-c4c-badge.webp?v=3" height="56" align="absmiddle" alt=""> Checklist Arsitektur Enterprise
 
 <table width="1200">
   <caption><img src="../assets/svg/table-width-spacer.svg?v=12" width="1200" height="1" alt=""></caption>
@@ -1065,13 +1464,15 @@ Sistem besar dapat direview berdasarkan **nilai produk, arsitektur, scalability,
 </table>
 
 
-## Kepercayaan & Assurance Enterprise
+## <img src="../assets/mascots/sophistec-key-trust-badge.webp?v=3" height="56" align="absmiddle" alt=""> Kepercayaan & Assurance Enterprise
+
+<img src="../assets/mascots/sophistec-key-trust-stand.webp?v=3" align="right" height="120" alt="Kai, the Sophistec Key Trust mascot">
 
 Teknologi enterprise membutuhkan lebih dari sekadar banyak fitur. Trust model Sophistec menyatukan keamanan, privasi, reliability, governance, evidence compliance, dan transparansi.
 
 <p align="center"><img src="../assets/svg/enterprise-trust-model.svg?v=12" width="100%" alt="Enterprise Trust Model"></p>
 
-### Arah Trust Center
+### <img src="../assets/mascots/sophistec-nexus-badge.webp?v=3" height="56" align="absmiddle" alt=""> Arah Trust Center
 
 <p align="center"><img src="../assets/svg/trust-center-model.svg?v=12" width="100%" alt="Trust Center Information Model"></p>
 
@@ -1088,7 +1489,7 @@ Sophistec Trust Center di masa depan dapat memusatkan informasi seperti:
 
 > Sophistec harus membedakan antara **compliance-aware architecture**, **compliance readiness**, dan **sertifikasi** yang diverifikasi secara independen. Sertifikasi tidak boleh diklaim sebelum benar-benar diperoleh.
 
-## Framework Responsible AI
+## <img src="../assets/mascots/sophistec-aivora-badge.webp?v=3" height="56" align="absmiddle" alt=""> Framework Responsible AI
 
 <p align="center"><img src="../assets/svg/responsible-ai-lifecycle.svg?v=12" width="100%" alt="Responsible AI Lifecycle"></p>
 
@@ -1105,7 +1506,7 @@ Arah AI Sophistec seharusnya diatur berdasarkan:
 - **Failure handling** untuk tool yang tidak tersedia, konteks yang tidak pasti, dan tindakan yang tidak aman.
 - **Responsible automation** agar AI mempercepat pekerjaan manusia tanpa diam-diam melewati kontrol.
 
-## Model Kematangan Produk
+## <img src="../assets/mascots/sophistec-growth-hub-badge.webp?v=3" height="56" align="absmiddle" alt=""> Model Kematangan Produk
 
 <p align="center"><img src="../assets/svg/product-maturity-lifecycle.svg?v=12" width="100%" alt="Produk Maturity Lifecycle"></p>
 
@@ -1131,7 +1532,7 @@ Arah AI Sophistec seharusnya diatur berdasarkan:
 
 Repository produk harus mengkomunikasikan tingkat kematangan dengan jelas, bukan membuat setiap proyek terlihat sama-sama production-ready.
 
-## Versioning & Deprecation API
+## <img src="../assets/mascots/sophistec-omnichannel-badge.webp?v=3" height="56" align="absmiddle" alt=""> Versioning & Deprecation API
 
 <p align="center"><img src="../assets/svg/api-version-lifecycle.svg?v=12" width="100%" alt="API Version Lifecycle"></p>
 
@@ -1147,7 +1548,7 @@ Prinsip yang direkomendasikan:
 - pertahankan compatibility bila wajar,
 - monitor usage sebelum menghentikan API.
 
-## Model Deployment
+## <img src="../assets/mascots/sophistec-smart-rack-badge.webp?v=3" height="56" align="absmiddle" alt=""> Model Deployment
 
 <p align="center"><img src="../assets/svg/deployment-models.svg?v=12" width="100%" alt="Model Deployment"></p>
 
@@ -1162,13 +1563,13 @@ Bergantung pada produk dan kebutuhan pelanggan, arsitektur dapat mendukung pola 
 
 Ketersediaan model deployment harus dinyatakan per produk, bukan diasumsikan berlaku secara global.
 
-## Lifecycle Release, Maintenance & Support
+## <img src="../assets/mascots/sophistec-service-hub-badge.webp?v=3" height="56" align="absmiddle" alt=""> Lifecycle Release, Maintenance & Support
 
 <p align="center"><img src="../assets/svg/release-support-lifecycle.svg?v=12" width="100%" alt="Release and Support Lifecycle"></p>
 
 Proses release yang matang menghubungkan development dengan testing, preview channel, general availability, observasi produksi, maintenance, patching, dan bila sesuai long-term support.
 
-## Katalog Integrasi
+## <img src="../assets/mascots/sophistec-c4c-badge.webp?v=3" height="56" align="absmiddle" alt=""> Katalog Integrasi
 
 <p align="center"><img src="../assets/svg/integration-catalog.svg?v=12" width="100%" alt="Katalog Integrasi"></p>
 
@@ -1191,11 +1592,13 @@ Ekosistem integrasi Sophistec dapat diorganisasi sebagai katalog reusable, bukan
 
 Setiap connector produksi pada akhirnya harus memiliki ownership, versioning, autentikasi, observability, error handling, perilaku retry, dokumentasi, dan ekspektasi support yang jelas.
 
-## Mengapa Sophistec Engineering
+## <img src="../assets/mascots/sophistec-founder-scape-badge.webp?v=3" height="56" align="absmiddle" alt=""> Mengapa Sophistec Engineering
+
+<img src="../assets/mascots/sophistec-founder-scape-stand.webp?v=3" align="right" height="120" alt="Echo, the Founder Scape mascot">
 
 Kami menghubungkan **strategi, product thinking, engineering, data, AI, infrastruktur, dan integrasi** agar produk digital dirancang sebagai operating system yang lengkap, bukan aplikasi yang berdiri sendiri.
 
-### Yang Kami Optimalkan
+### <img src="../assets/mascots/sophistec-omnichannel-badge.webp?v=3" height="56" align="absmiddle" alt=""> Yang Kami Optimalkan
 
 - **Clarity**: arsitektur dan ownership harus mudah dipahami.
 - **Interoperability**: produk harus terhubung melalui interface yang didefinisikan dengan baik.
@@ -1205,13 +1608,15 @@ Kami menghubungkan **strategi, product thinking, engineering, data, AI, infrastr
 - **Intelligence**: AI harus memiliki konteks tepercaya, tool yang terkontrol, dan tujuan yang dapat diukur.
 - **Evolution**: sistem harus mendukung perubahan tanpa rewrite yang tidak perlu.
 
-## Bangun Bersama Kami
+## <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> Bangun Bersama Kami
+
+<img src="../assets/mascots/sophistec-global-stand.webp?v=3" align="right" height="120" alt="Vin, the Sophistec Global mascot">
 
 Sophistec terbuka untuk kolaborasi di bidang **SaaS, enterprise software, healthcare technology, omnichannel system, AI agent, RAG, automation, data platform, integrasi, dan produk digital lintas negara**.
 
 Untuk diskusi mengenai produk, engineering, partnership, atau ekosistem, gunakan kanal kontak di bawah ini.
 
-## Terhubung dengan Kami
+## <img src="../assets/mascots/sophistec-chill-mama-badge.webp?v=3" height="56" align="absmiddle" alt=""> Terhubung dengan Kami
 
 <div align="center">
 
@@ -1249,9 +1654,42 @@ Untuk diskusi mengenai produk, engineering, partnership, atau ekosistem, gunakan
 
 ---
 
+<p align="center">
+  <img src="../assets/mascots/sophistec-global-stand.webp?v=3" height="72" alt="Vin">
+  <img src="../assets/mascots/sophistec-dev-house-stand.webp?v=3" height="72" alt="Dex">
+  <img src="../assets/mascots/sophistec-academy-stand.webp?v=3" height="72" alt="Sage">
+  <img src="../assets/mascots/sophistec-studio-stand.webp?v=3" height="72" alt="Lenz">
+  <img src="../assets/mascots/sophistec-growth-hub-stand.webp?v=3" height="72" alt="Nova">
+  <img src="../assets/mascots/sophistec-aivora-stand.webp?v=3" height="72" alt="Ivo">
+  <img src="../assets/mascots/sophistec-aureon-stand.webp?v=3" height="72" alt="Auro">
+  <img src="../assets/mascots/sophistec-c4c-stand.webp?v=3" height="72" alt="Cleo">
+  <img src="../assets/mascots/sophistec-career-hub-stand.webp?v=3" height="72" alt="Cara">
+  <img src="../assets/mascots/sophistec-data-craft-stand.webp?v=3" height="72" alt="Dara">
+  <img src="../assets/mascots/sophistec-denticon-stand.webp?v=3" height="72" alt="Dena">
+  <img src="../assets/mascots/sophistec-edu-plus-stand.webp?v=3" height="72" alt="Edo">
+  <img src="../assets/mascots/sophistec-edu-pro-stand.webp?v=3" height="72" alt="Sofi">
+  <img src="../assets/mascots/sophistec-key-trust-stand.webp?v=3" height="72" alt="Kai">
+  <img src="../assets/mascots/sophistec-lumora-stand.webp?v=3" height="72" alt="Lumi">
+  <img src="../assets/mascots/sophistec-market-craft-stand.webp?v=3" height="72" alt="Clara">
+  <img src="../assets/mascots/sophistec-medicore-stand.webp?v=3" height="72" alt="Marco">
+  <img src="../assets/mascots/sophistec-nexus-stand.webp?v=3" height="72" alt="Neo &amp; Nia">
+  <img src="../assets/mascots/sophistec-omnichannel-stand.webp?v=3" height="72" alt="Link">
+  <img src="../assets/mascots/sophistec-travier-stand.webp?v=3" height="72" alt="Tavi">
+  <img src="../assets/mascots/sophistec-optima-solutions-stand.webp?v=3" height="72" alt="Oliver">
+  <img src="../assets/mascots/sophistec-photo-walk-stand.webp?v=3" height="72" alt="Pace">
+  <img src="../assets/mascots/sophistec-service-hub-stand.webp?v=3" height="72" alt="Sam">
+  <img src="../assets/mascots/sophistec-smart-rack-stand.webp?v=3" height="72" alt="Rafi">
+  <img src="../assets/mascots/sophistec-vendix-stand.webp?v=3" height="72" alt="Vico">
+  <img src="../assets/mascots/sophistec-wander-lens-stand.webp?v=3" height="72" alt="Mira">
+  <img src="../assets/mascots/sophistec-founder-scape-stand.webp?v=3" height="72" alt="Echo">
+  <img src="../assets/mascots/sophistec-dd-walk-stand.webp?v=3" height="72" alt="Dash">
+  <img src="../assets/mascots/sophistec-chill-mama-stand.webp?v=3" height="72" alt="Nana">
+  <br><sub>The Sophistec Global Assistants</sub>
+</p>
+
 <div align="center">
 
-### "Membangun Masa Depan, Satu Langkah Pada Satu Waktu." 🚀
+### <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> "Membangun Masa Depan, Satu Langkah Pada Satu Waktu." <img src="../assets/mascots/sophistec-dev-house-badge.webp?v=3" height="56" align="absmiddle" alt="">
 
 <br>
 

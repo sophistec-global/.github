@@ -12,10 +12,10 @@
     @media(prefers-color-scheme:dark){.bg{fill:#0B1120}.heading,.label{fill:#F8FAFC}.sub,.copy{fill:#94A3B8}.card{fill:#111827}.route{stroke:#475569}}
     @media(prefers-reduced-motion:reduce){.motion-layer{display:none}}
   </style>
-  <rect width="1200" height="650" rx="26" class="bg"/>
-  <text x="600" y="34" text-anchor="middle" class="eyebrow">CONNECTED TECHNOLOGY STACK</text>
-  <text x="600" y="64" text-anchor="middle" class="heading">From Interface to Intelligence</text>
-  <text x="600" y="86" text-anchor="middle" class="sub">Every layer is designed as part of one observable, secure and evolvable system.</text>
+  <rect width="1200" height="650" rx="26" class="bg"/><g transform="translate(30 0)">
+  <text x="570" y="34" text-anchor="middle" class="eyebrow">CONNECTED TECHNOLOGY STACK</text>
+  <text x="570" y="64" text-anchor="middle" class="heading">From Interface to Intelligence</text>
+  <text x="570" y="86" text-anchor="middle" class="sub">Every layer is designed as part of one observable, secure and evolvable system.</text>
 
   <!-- Connectors terminate at card boundaries and remain beneath the cards. -->
   <path d="M600 170V184 M600 258V272 M600 346V360 M600 434V448 M600 522V536" class="route"/>
@@ -44,4 +44,4 @@
   <circle cx="267" cy="573" r="20" fill="#fff" opacity=".18"/><text x="267" y="577" text-anchor="middle" class="num">06<animate data-ball-text-impact="true" attributeName="fill" values="#fff;#FFFFFF;#FFFFFF;#fff;#fff" keyTimes="0;0.0185;0.1111;0.1296;1" dur="21.60s" begin="20.04s" repeatCount="indefinite"/></text><path d="M297 574h8l5-7 6 12 5-7h7m-26-9a8 8 0 1 1 0 16m26-16a8 8 0 1 0 0 16" class="icon" stroke="#fff"><animate data-ball-icon-impact="true" attributeName="stroke" values="#fff;#FFFFFF;#FFFFFF;#fff;#fff" keyTimes="0;0.0185;0.1111;0.1296;1" dur="21.60s" begin="20.04s" repeatCount="indefinite"/></path><text x="345" y="567" style="font:750 14px Inter,Segoe UI,Arial,sans-serif;fill:#fff;letter-spacing:.4px">INTEGRATION ECOSYSTEM<animate data-ball-text-impact="true" attributeName="fill" values="#fff;#FFFFFF;#FFFFFF;#fff;#fff" keyTimes="0;0.0185;0.1111;0.1296;1" dur="21.60s" begin="20.04s" repeatCount="indefinite"/></text><text x="345" y="589" style="font:11px Inter,Segoe UI,Arial,sans-serif;fill:#EDE9FE">Payments · Government · Healthcare · Logistics · SaaS · APIs<animate data-ball-text-impact="true" attributeName="fill" values="#EDE9FE;#FFFFFF;#FFFFFF;#EDE9FE;#EDE9FE" keyTimes="0;0.0185;0.1111;0.1296;1" dur="21.60s" begin="20.04s" repeatCount="indefinite"/></text><text x="936" y="578" text-anchor="end" style="font:11px Inter,Segoe UI,Arial,sans-serif;fill:#EDE9FE">CONNECT<animate data-ball-text-impact="true" attributeName="fill" values="#EDE9FE;#FFFFFF;#FFFFFF;#EDE9FE;#EDE9FE" keyTimes="0;0.0185;0.1111;0.1296;1" dur="21.60s" begin="20.04s" repeatCount="indefinite"/></text>
 
   <circle cx="174" cy="133" r="6" fill="#0B5FFF"/><circle cx="174" cy="221" r="6" fill="#00A99D"/><circle cx="174" cy="309" r="6" fill="#6D28D9"/><circle cx="174" cy="397" r="6" fill="#1D3557"/><circle cx="174" cy="485" r="6" fill="#0B5FFF"/><circle cx="174" cy="573" r="6" fill="#00A99D"/>
-</svg>
+</g></svg>

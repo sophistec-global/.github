@@ -5,6 +5,14 @@
 </p>
 
 <p align="center">
+  <img src="../assets/mascots/sophistec-dev-house-hi.webp" width="108" alt="Dex says hi">
+  <img src="../assets/mascots/sophistec-academy-hi.webp" width="108" alt="Sage says hi">
+  <img src="../assets/mascots/sophistec-global-hi.webp" width="150" alt="Vin says hi">
+  <img src="../assets/mascots/sophistec-studio-hi.webp" width="108" alt="Lenz says hi">
+  <img src="../assets/mascots/sophistec-growth-hub-hi.webp" width="108" alt="Nova says hi">
+</p>
+
+<p align="center">
   <strong>Choose your language</strong><br>
   <a href="./README.md" title="English"><img src="https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7-English-1D3557?style=for-the-badge" alt="English"></a>
   <a href="./README.id.md" title="Indonesia"><img src="https://img.shields.io/badge/%F0%9F%87%AE%F0%9F%87%A9-Indonesia-1D3557?style=for-the-badge" alt="Indonesia"></a>
@@ -19,7 +27,7 @@
   <a href="./README.pt-br.md" title="Português"><img src="https://img.shields.io/badge/%F0%9F%87%A7%F0%9F%87%B7-Português-1D3557?style=for-the-badge" alt="Português"></a>
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&amp;weight=600&amp;size=20&amp;pause=1200&amp;color=0B5FFF&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=%E6%88%A6%E7%95%A5+%C2%B7+%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC+%C2%B7+%E6%95%99%E8%82%B2+%C2%B7+%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%86%E3%82%A3%E3%83%93%E3%83%86%E3%82%A3+%C2%B7+%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3;%E5%B8%82%E5%A0%B4%E5%8F%82%E5%85%A5%E3%81%8B%E3%82%89%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%88%90%E9%95%B7%E3%81%BE%E3%81%A7" alt="Sophistec Global アニメーション紹介">
+<img src="../assets/svg/motion/intro.ja.svg" width="747" alt="Sophistec Global アニメーション紹介">
 
 <sub>戦略 · ソフトウェア · SaaS · クリエイティブテクノロジー · 教育 · コミュニティ</sub>
 
@@ -37,59 +45,283 @@
 
 ---
 
-## 人とビジネスの前進を支えるものを、私たちはつくります。
+## <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> 人とビジネスの前進を支えるものを、私たちはつくります。
+
+<img src="../assets/mascots/sophistec-global-stand.webp?v=3" align="right" height="120" alt="Vin, the Sophistec Global mascot">
 
 **Sophistec Global** は、ビジネス戦略、ソフトウェア開発、SaaS プロダクト、クリエイティブメディア、教育、コミュニティを結びつける、分野横断型のエコシステムです。
 
 私たちは、創業者、組織、コミュニティがアイデアを実用的なソリューションへ変えることを支援します。デジタルプロダクトや統合型業務システムから、意義あるストーリー、学習プラットフォーム、協働プログラムまで幅広く対応します。
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&amp;size=18&amp;pause=850&amp;color=00A99D&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=%E6%88%A6%E7%95%A5+%E2%86%92+%E8%A8%AD%E8%A8%88+%E2%86%92+%E6%A7%8B%E7%AF%89+%E2%86%92+%E3%83%AD%E3%83%BC%E3%83%B3%E3%83%81+%E2%86%92+%E6%88%90%E9%95%B7" alt="戦略から成長までのワークフロー">
+  <img src="../assets/svg/motion/strategy-to-growth.ja.svg" width="552" alt="戦略から成長までのワークフロー">
 </p>
 
-## 企業・ブランド
+## <img src="../assets/mascots/sophistec-dev-house-badge.webp?v=3" height="56" align="absmiddle" alt=""> 企業・ブランド
 
-| ロゴ | ブランド | 主な提供内容 | 詳細 |
-| :---: | --- | --- | --- |
-| <img src="../assets/logos/main_sophistec_global_01.png" width="52" alt="Sophistec Global ロゴ"> | **Sophistec Global** | インドネシア市場参入コンサルティング、会社設立、Employer of Record（EOR）、現地採用支援、投資支援、越境ビジネス展開。 | <a href="https://sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
-| <img src="../assets/logos/main_dev_house_01.png" width="52" alt="Sophistec Dev House ロゴ"> | **Sophistec Dev House** | カスタムソフトウェア開発、モバイルアプリ、API 統合、AI、自動化、クラウド、データ、UI/UX、技術チーム。 | <a href="https://devhouse.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
-| <img src="../assets/logos/main_academy_01.png" width="52" alt="Sophistec Academy ロゴ"> | **Sophistec Academy** | 学習、エグゼクティブ研修、創業者向け教育、ナレッジ共有プログラム。 | <a href="https://academy.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
-| <img src="../assets/logos/main_studio_01.png" width="52" alt="Sophistec Studio ロゴ"> | **Sophistec Studio** | クリエイティブテクノロジー、写真、映像制作、イベント記録、ブランド体験。 | <a href="https://studio.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
-| <img src="../assets/logos/main_growth_hub_01.png" width="52" alt="Sophistec Growth Hub ロゴ"> | **Sophistec Growth Hub** | 戦略的マーケティング、広報、ソーシャルメディア、ブランド成長、コミュニティエンゲージメント。 | <a href="https://growthhub.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
-| <img src="../assets/logos/main_founder_scape_01.png" width="52" alt="Founder Scape ロゴ"> | **Founder Scape** | ビジネス、イノベーション、リーダーシップ、インパクトを探究するプラットフォーム兼ポッドキャスト。 | <a href="https://founderscape.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
-| <img src="../assets/logos/main_dd_walk_01.png" width="52" alt="DD Walk ロゴ"> | **DD Walk** | Sophistec エコシステム内の、ライフスタイルと発見にフォーカスしたプラットフォーム。 | <a href="https://ddwalk.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
-| <img src="../assets/logos/main_chill_mama_01.png" width="52" alt="Chill Mama ロゴ"> | **Chill Mama** | コミュニティを中心としたライフスタイルブランド。 | <a href="https://chillmama.ca/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
+| ロゴ | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;マスコット&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | ブランド | 主な提供内容 | 詳細 |
+| :---: | :---: | --- | --- | --- |
+| <img src="../assets/logos/main_sophistec_global_01.png" width="52" alt="Sophistec Global logo"> | <img src="../assets/mascots/sophistec-global-stand.webp?v=3" height="64" alt="Vin, the Sophistec Global mascot"><br><sub>Vin</sub> | **Sophistec Global** | インドネシア市場参入コンサルティング、会社設立、Employer of Record（EOR）、現地採用支援、投資支援、越境ビジネス展開。 | <a href="https://sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
+| <img src="../assets/logos/main_dev_house_01.png" width="52" alt="Sophistec Dev House logo"> | <img src="../assets/mascots/sophistec-dev-house-stand.webp?v=3" height="64" alt="Dex, the Sophistec Dev House mascot"><br><sub>Dex</sub> | **Sophistec Dev House** | カスタムソフトウェア開発、モバイルアプリ、API 統合、AI、自動化、クラウド、データ、UI/UX、技術チーム。 | <a href="https://devhouse.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
+| <img src="../assets/logos/main_academy_01.png" width="52" alt="Sophistec Academy logo"> | <img src="../assets/mascots/sophistec-academy-stand.webp?v=3" height="64" alt="Sage, the Sophistec Academy mascot"><br><sub>Sage</sub> | **Sophistec Academy** | 学習、エグゼクティブ研修、創業者向け教育、ナレッジ共有プログラム。 | <a href="https://academy.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
+| <img src="../assets/logos/main_studio_01.png" width="52" alt="Sophistec Studio logo"> | <img src="../assets/mascots/sophistec-studio-stand.webp?v=3" height="64" alt="Lenz, the Sophistec Studio mascot"><br><sub>Lenz</sub> | **Sophistec Studio** | クリエイティブテクノロジー、写真、映像制作、イベント記録、ブランド体験。 | <a href="https://studio.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
+| <img src="../assets/logos/main_growth_hub_01.png" width="52" alt="Sophistec Growth Hub logo"> | <img src="../assets/mascots/sophistec-growth-hub-stand.webp?v=3" height="64" alt="Nova, the Sophistec Growth Hub mascot"><br><sub>Nova</sub> | **Sophistec Growth Hub** | 戦略的マーケティング、広報、ソーシャルメディア、ブランド成長、コミュニティエンゲージメント。 | <a href="https://growthhub.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
+| <img src="../assets/logos/main_founder_scape_01.png" width="52" alt="Founder Scape logo"> | <img src="../assets/mascots/sophistec-founder-scape-stand.webp?v=3" height="64" alt="Echo, the Founder Scape mascot"><br><sub>Echo</sub> | **Founder Scape** | ビジネス、イノベーション、リーダーシップ、インパクトを探究するプラットフォーム兼ポッドキャスト。 | <a href="https://founderscape.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
+| <img src="../assets/logos/main_dd_walk_01.png" width="52" alt="DD Walk logo"> | <img src="../assets/mascots/sophistec-dd-walk-stand.webp?v=3" height="64" alt="Dash, the DD Walk mascot"><br><sub>Dash</sub> | **DD Walk** | Sophistec エコシステム内の、ライフスタイルと発見にフォーカスしたプラットフォーム。 | <a href="https://ddwalk.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
+| <img src="../assets/logos/main_chill_mama_01.png" width="52" alt="Chill Mama logo"> | <img src="../assets/mascots/sophistec-chill-mama-stand.webp?v=3" height="64" alt="Nana, the Chill Mama mascot"><br><sub>Nana</sub> | **Chill Mama** | コミュニティを中心としたライフスタイルブランド。 | <a href="https://chillmama.ca/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
 
-## デジタルプロダクト
+## <img src="../assets/mascots/sophistec-optima-solutions-badge.webp?v=3" height="56" align="absmiddle" alt=""> デジタルプロダクト
 
-| ロゴ | プロダクト | フォーカス | 詳細 |
-| :---: | --- | --- | --- |
-| <img src="../assets/logos/main_optima_solutions_01.png" width="52" alt="Sophistec Optima Solutions ロゴ"> | **Sophistec Optima Solutions** | 組織向けの業務最適化とデジタルソリューション。 | <a href="https://optimasolutions.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
-| <img src="../assets/logos/main_sophistec_global_01.png" width="52" alt="Sophistec Aivora logo"> | **Sophistec Aivora** | インテリジェント支援、ワークフローのオーケストレーション、業務自動化のための AI エージェントプラットフォーム。 | <a href="https://aivora.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
-| <img src="../assets/logos/main_data_craft_01.png" width="52" alt="Sophistec Data Craft ロゴ"> | **Sophistec Data Craft** | データ指向のソリューション、アナリティクス、デジタルインテリジェンス。 | <a href="https://datacraft.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
-| <img src="../assets/logos/main_c4c_01.png" width="52" alt="Sophistec C4C ロゴ"> | **Sophistec C4C** | Sophistec エコシステム内の専用プラットフォーム。 | <a href="https://c4c.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
-| <img src="../assets/logos/main_omnichannel_01.png" width="52" alt="Sophistec Omnichannel ロゴ"> | **Sophistec Omnichannel** | マーケットプレイス、物流、決済、販売チャネルを統合する統一コマース運用。 | <a href="https://omnichannel.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
-| <img src="../assets/logos/main_market_craft_01.png" width="52" alt="Sophistec Market Craft ロゴ"> | **Sophistec Market Craft** | デジタル成長、マーケティング、市場接点に向けたソリューション。 | <a href="https://marketcraft.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
-| <img src="../assets/logos/main_sophistec_global_01.png" width="52" alt="Sophistec Vendix logo"> | **Sophistec Vendix** | 在庫、決済、テレメトリ、運用管理に対応するコネクテッド自動販売機プラットフォーム。 | <a href="https://vendix.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
-| <img src="../assets/logos/main_smart_rack_01.png" width="52" alt="Sophistec Smart Rack ロゴ"> | **Sophistec Smart Rack** | スマートな業務運用およびラック管理ソリューション。 | <a href="https://smartrack.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
-| <img src="../assets/logos/main_service_hub_01.png" width="52" alt="Sophistec Service Hub ロゴ"> | **Sophistec Service Hub** | 集中型のサポートおよびサービス管理ソリューション。 | <a href="https://servicehub.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
-| <img src="../assets/logos/main_medicore_01.png" width="52" alt="Sophistec Medicore ロゴ"> | **Sophistec Medicore** | 病院、クリニック、薬局、検査室、放射線部門をつなぐ医療管理。 | <a href="https://medicore.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
-| <img src="../assets/logos/main_denticon_01.png" width="52" alt="Sophistec Denticon ロゴ"> | **Sophistec Denticon** | 歯科診療所および口腔医療業務向けのデジタルソリューション。 | <a href="https://denticon.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
-| <img src="../assets/logos/main_sophistec_global_01.png" width="52" alt="Sophistec Key Trust ロゴ"> | **Sophistec Key Trust** | **Physical Unclonable Function（PUF）** 技術と **FIDO2** 認証を用いたハードウェアルートのデバイスID・セキュリティにより、IDを根本から保護します。 | <a href="https://keytrust.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
-| <img src="../assets/logos/main_sophistec_global_01.png" width="52" alt="Sophistec Lumora ロゴ"> | **Sophistec Lumora** | 会場での撮影体験、ローミング／ミングル撮影、ブランド入りイベントフレーム、即時共有、バーチャルメッセージに対応するモダンなフォトブースプラットフォーム。 | <a href="https://lumora.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
-| <img src="../assets/logos/main_career_hub_01.png" width="52" alt="Sophistec Career Hub ロゴ"> | **Sophistec Career Hub** | キャリアおよび人材育成プラットフォーム。 | <a href="https://careerhub.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
-| <img src="../assets/logos/main_edu_pro_01.png" width="52" alt="Sophistec Edu Pro ロゴ"> | **Sophistec Edu Pro** | プロフェッショナル向け教育・学習ソリューション。 | <a href="https://edupro.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
-| <img src="../assets/logos/main_edu_plus_01.png" width="52" alt="Sophistec Edu Plus ロゴ"> | **Sophistec Edu Plus** | より幅広いコミュニティに向けた、アクセスしやすい教育・学習ソリューション。 | <a href="https://eduplus.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
+| ロゴ | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;マスコット&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | プロダクト | フォーカス | 詳細 |
+| :---: | :---: | --- | --- | --- |
+| <img src="../assets/logos/main_optima_solutions_01.png" width="52" alt="Sophistec Optima Solutions logo"> | <img src="../assets/mascots/sophistec-optima-solutions-stand.webp?v=3" height="64" alt="Oliver, the Sophistec Optima Solutions mascot"><br><sub>Oliver</sub> | **Sophistec Optima Solutions** | 組織向けの業務最適化とデジタルソリューション。 | <a href="https://optimasolutions.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
+| <img src="../assets/logos/main_aivora_01.png" width="52" alt="Sophistec Aivora logo"> | <img src="../assets/mascots/sophistec-aivora-stand.webp?v=3" height="64" alt="Ivo, the Sophistec Aivora mascot"><br><sub>Ivo</sub> | **Sophistec Aivora** | インテリジェント支援、ワークフローのオーケストレーション、業務自動化のための AI エージェントプラットフォーム。 | <a href="https://aivora.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
+| <img src="../assets/logos/main_aureon_01.png" width="52" alt="Sophistec Aureon logo"> | <img src="../assets/mascots/sophistec-aureon-stand.webp?v=3" height="64" alt="Auro, the Sophistec Aureon mascot"><br><sub>Auro</sub> | **Sophistec Aureon** | 必要なときに使えるプレミアム AI トークン。1つの API キーで多数の AI モデルに接続し、共有クレジットウォレット、モデルルーティング、予算・利用状況の管理を提供します。 | <a href="https://aureon.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
+| <img src="../assets/logos/main_data_craft_01.png" width="52" alt="Sophistec Data Craft logo"> | <img src="../assets/mascots/sophistec-data-craft-stand.webp?v=3" height="64" alt="Dara, the Sophistec Data Craft mascot"><br><sub>Dara</sub> | **Sophistec Data Craft** | データ指向のソリューション、アナリティクス、デジタルインテリジェンス。 | <a href="https://datacraft.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
+| <img src="../assets/logos/main_c4c_01.png" width="52" alt="Sophistec C4C logo"> | <img src="../assets/mascots/sophistec-c4c-stand.webp?v=3" height="64" alt="Cleo, the Sophistec C4C mascot"><br><sub>Cleo</sub> | **Sophistec C4C** | Sophistec エコシステム内の専用プラットフォーム。 | <a href="https://c4c.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
+| <img src="../assets/logos/main_omnichannel_01.png" width="52" alt="Sophistec Omnichannel logo"> | <img src="../assets/mascots/sophistec-omnichannel-stand.webp?v=3" height="64" alt="Link, the Sophistec Omnichannel mascot"><br><sub>Link</sub> | **Sophistec Omnichannel** | マーケットプレイス、物流、決済、販売チャネルを統合する統一コマース運用。 | <a href="https://omnichannel.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
+| <img src="../assets/logos/main_travier_01.png" width="52" alt="Sophistec Travier logo"> | <img src="../assets/mascots/sophistec-travier-stand.webp?v=3" height="64" alt="Tavi, the Sophistec Travier mascot"><br><sub>Tavi</sub> | **Sophistec Travier** | ホテル、ヴィラ、複数施設の運営者向けの OTA チャネルマネージャー。1つのカレンダーで全チャネルの空室、料金、予約を同期します。 | <a href="https://devhouse.sophistec.global/products/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
+| <img src="../assets/logos/main_market_craft_01.png" width="52" alt="Sophistec Market Craft logo"> | <img src="../assets/mascots/sophistec-market-craft-stand.webp?v=3" height="64" alt="Clara, the Sophistec Market Craft mascot"><br><sub>Clara</sub> | **Sophistec Market Craft** | デジタル成長、マーケティング、市場接点に向けたソリューション。 | <a href="https://marketcraft.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
+| <img src="../assets/logos/main_vendix_01.png" width="52" alt="Sophistec Vendix logo"> | <img src="../assets/mascots/sophistec-vendix-stand.webp?v=3" height="64" alt="Vico, the Sophistec Vendix mascot"><br><sub>Vico</sub> | **Sophistec Vendix** | 在庫、決済、テレメトリ、運用管理に対応するコネクテッド自動販売機プラットフォーム。 | <a href="https://vendix.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
+| <img src="../assets/logos/main_smart_rack_01.png" width="52" alt="Sophistec Smart Rack logo"> | <img src="../assets/mascots/sophistec-smart-rack-stand.webp?v=3" height="64" alt="Rafi, the Sophistec Smart Rack mascot"><br><sub>Rafi</sub> | **Sophistec Smart Rack** | スマートな業務運用およびラック管理ソリューション。 | <a href="https://smartrack.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
+| <img src="../assets/logos/main_service_hub_01.png" width="52" alt="Sophistec Service Hub logo"> | <img src="../assets/mascots/sophistec-service-hub-stand.webp?v=3" height="64" alt="Sam, the Sophistec Service Hub mascot"><br><sub>Sam</sub> | **Sophistec Service Hub** | 集中型のサポートおよびサービス管理ソリューション。 | <a href="https://servicehub.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
+| <img src="../assets/logos/main_medicore_01.png" width="52" alt="Sophistec Medicore logo"> | <img src="../assets/mascots/sophistec-medicore-stand.webp?v=3" height="64" alt="Marco, the Sophistec Medicore mascot"><br><sub>Marco</sub> | **Sophistec Medicore** | 病院、クリニック、薬局、検査室、放射線部門をつなぐ医療管理。 | <a href="https://medicore.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
+| <img src="../assets/logos/main_denticon_01.png" width="52" alt="Sophistec Denticon logo"> | <img src="../assets/mascots/sophistec-denticon-stand.webp?v=3" height="64" alt="Dena, the Sophistec Denticon mascot"><br><sub>Dena</sub> | **Sophistec Denticon** | 歯科診療所および口腔医療業務向けのデジタルソリューション。 | <a href="https://denticon.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
+| <img src="../assets/logos/main_key_trust_01.png" width="52" alt="Sophistec Key Trust logo"> | <img src="../assets/mascots/sophistec-key-trust-stand.webp?v=3" height="64" alt="Kai, the Sophistec Key Trust mascot"><br><sub>Kai</sub> | **Sophistec Key Trust** | **Physical Unclonable Function（PUF）** 技術と **FIDO2** 認証を用いたハードウェアルートのデバイスID・セキュリティにより、IDを根本から保護します。 | <a href="https://keytrust.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
+| <img src="../assets/logos/main_lumora_01.png" width="52" alt="Sophistec Lumora logo"> | <img src="../assets/mascots/sophistec-lumora-stand.webp?v=3" height="64" alt="Lumi, the Sophistec Lumora mascot"><br><sub>Lumi</sub> | **Sophistec Lumora** | 会場での撮影体験、ローミング／ミングル撮影、ブランド入りイベントフレーム、即時共有、バーチャルメッセージに対応するモダンなフォトブースプラットフォーム。 | <a href="https://lumora.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
+| <img src="../assets/logos/main_nexus_01.png" width="52" alt="Sophistec Nexus logo"> | <img src="../assets/mascots/sophistec-nexus-stand.webp?v=3" height="64" alt="Neo &amp; Nia, the Sophistec Nexus mascot"><br><sub>Neo &amp; Nia</sub> | **Sophistec Nexus** | 組織をデジタル上に生き生きと再現するデジタルツイン。仮想オフィスと拠点、チームと役割のマップ、プロセスのオーナーシップ、業務とデータのリアルタイム表示を提供します。 | <a href="https://nexus.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
+| <img src="../assets/logos/main_career_hub_01.png" width="52" alt="Sophistec Career Hub logo"> | <img src="../assets/mascots/sophistec-career-hub-stand.webp?v=3" height="64" alt="Cara, the Sophistec Career Hub mascot"><br><sub>Cara</sub> | **Sophistec Career Hub** | キャリアおよび人材育成プラットフォーム。 | <a href="https://careerhub.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
+| <img src="../assets/logos/main_edu_pro_01.png" width="52" alt="Sophistec Edu Pro logo"> | <img src="../assets/mascots/sophistec-edu-pro-stand.webp?v=3" height="64" alt="Sofi, the Sophistec Edu Pro mascot"><br><sub>Sofi</sub> | **Sophistec Edu Pro** | プロフェッショナル向け教育・学習ソリューション。 | <a href="https://edupro.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
+| <img src="../assets/logos/main_edu_plus_01.png" width="52" alt="Sophistec Edu Plus logo"> | <img src="../assets/mascots/sophistec-edu-plus-stand.webp?v=3" height="64" alt="Edo, the Sophistec Edu Plus mascot"><br><sub>Edo</sub> | **Sophistec Edu Plus** | より幅広いコミュニティに向けた、アクセスしやすい教育・学習ソリューション。 | <a href="https://eduplus.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
 
-## コミュニティ
+## <img src="../assets/mascots/sophistec-wander-lens-badge.webp?v=3" height="56" align="absmiddle" alt=""> コミュニティ
 
-| ロゴ | コミュニティ | 目的 | 詳細 |
-| :---: | --- | --- | --- |
-| <img src="../assets/logos/main_wander_lens_01.png" width="52" alt="Sophistec Wander Lens ロゴ"> | **Sophistec Wander Lens** | ビジュアルストーリーテリングを通じて世界を探索し、記録し、体験する人々のためのコミュニティ。 | <a href="https://wanderlens.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
-| <img src="../assets/logos/main_photo_walk_01.png" width="52" alt="Sophistec Photo Walk ロゴ"> | **Sophistec Photo Walk** | 共に学び、つながり、探索する機会を生み出す写真コミュニティ。 | <a href="https://photowalk.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
-| <img src="../assets/logos/main_sophistec_global_01.png" width="52" alt="Sophistec Global ロゴ"> | **NASA Space Apps Challenge Indonesia** | オープンデータを活用して現実の課題を解決する人々をつなぐ、グローバルなイノベーションコミュニティと地域プログラム。 | <a href="https://nasaspaceappsindonesia.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
+| ロゴ | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;マスコット&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | コミュニティ | 目的 | 詳細 |
+| :---: | :---: | --- | --- | --- |
+| <img src="../assets/logos/main_wander_lens_01.png" width="52" alt="Sophistec Wander Lens logo"> | <img src="../assets/mascots/sophistec-wander-lens-stand.webp?v=3" height="64" alt="Mira, the Sophistec Wander Lens mascot"><br><sub>Mira</sub> | **Sophistec Wander Lens** | ビジュアルストーリーテリングを通じて世界を探索し、記録し、体験する人々のためのコミュニティ。 | <a href="https://wanderlens.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
+| <img src="../assets/logos/main_photo_walk_01.png" width="52" alt="Sophistec Photo Walk logo"> | <img src="../assets/mascots/sophistec-photo-walk-stand.webp?v=3" height="64" alt="Pace, the Sophistec Photo Walk mascot"><br><sub>Pace</sub> | **Sophistec Photo Walk** | 共に学び、つながり、探索する機会を生み出す写真コミュニティ。 | <a href="https://photowalk.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
+| <img src="../assets/logos/main_nasa_space_apps_01.png" width="52" alt="NASA Space Apps Challenge logo"> | <img src="../assets/mascots/sophistec-global-stand.webp?v=3" height="64" alt="Vin, the Sophistec Global mascot"><br><sub>Vin</sub> | **NASA Space Apps Challenge Indonesia** | オープンデータを活用して現実の課題を解決する人々をつなぐ、グローバルなイノベーションコミュニティと地域プログラム。 | <a href="https://nasaspaceappsindonesia.sophistec.global/" target="_blank" rel="noopener noreferrer">詳しく見る</a> |
 
-## 1つのエコシステムで、エンドツーエンドの支援
+## <img src="../assets/mascots/sophistec-nexus-badge.webp?v=3" height="56" align="absmiddle" alt=""> Sophistec Global Assistants のご紹介
+
+<p align="center">
+  <img src="../assets/mascots/sophistec-global-wave.webp" width="64" alt="Vin" title="Vin · Sophistec Global">
+  <img src="../assets/mascots/sophistec-dev-house-wave.webp" width="64" alt="Dex" title="Dex · Sophistec Dev House">
+  <img src="../assets/mascots/sophistec-academy-wave.webp" width="64" alt="Sage" title="Sage · Sophistec Academy">
+  <img src="../assets/mascots/sophistec-studio-wave.webp" width="64" alt="Lenz" title="Lenz · Sophistec Studio">
+  <img src="../assets/mascots/sophistec-growth-hub-wave.webp" width="64" alt="Nova" title="Nova · Sophistec Growth Hub">
+  <img src="../assets/mascots/sophistec-aivora-wave.webp" width="64" alt="Ivo" title="Ivo · Sophistec Aivora">
+  <img src="../assets/mascots/sophistec-aureon-wave.webp" width="64" alt="Auro" title="Auro · Sophistec Aureon">
+  <img src="../assets/mascots/sophistec-c4c-wave.webp" width="64" alt="Cleo" title="Cleo · Sophistec C4C">
+  <img src="../assets/mascots/sophistec-career-hub-wave.webp" width="64" alt="Cara" title="Cara · Sophistec Career Hub">
+  <img src="../assets/mascots/sophistec-data-craft-wave.webp" width="64" alt="Dara" title="Dara · Sophistec Data Craft">
+  <img src="../assets/mascots/sophistec-denticon-wave.webp" width="64" alt="Dena" title="Dena · Sophistec Denticon">
+  <img src="../assets/mascots/sophistec-edu-plus-wave.webp" width="64" alt="Edo" title="Edo · Sophistec Edu Plus">
+  <img src="../assets/mascots/sophistec-edu-pro-wave.webp" width="64" alt="Sofi" title="Sofi · Sophistec Edu Pro">
+  <img src="../assets/mascots/sophistec-key-trust-wave.webp" width="64" alt="Kai" title="Kai · Sophistec Key Trust">
+  <img src="../assets/mascots/sophistec-lumora-wave.webp" width="64" alt="Lumi" title="Lumi · Sophistec Lumora">
+  <img src="../assets/mascots/sophistec-market-craft-wave.webp" width="64" alt="Clara" title="Clara · Sophistec Market Craft">
+  <img src="../assets/mascots/sophistec-medicore-wave.webp" width="64" alt="Marco" title="Marco · Sophistec Medicore">
+  <img src="../assets/mascots/sophistec-nexus-wave.webp" width="64" alt="Neo &amp; Nia" title="Neo &amp; Nia · Sophistec Nexus">
+  <img src="../assets/mascots/sophistec-omnichannel-wave.webp" width="64" alt="Link" title="Link · Sophistec Omnichannel">
+  <img src="../assets/mascots/sophistec-travier-wave.webp" width="64" alt="Tavi" title="Tavi · Sophistec Travier">
+  <img src="../assets/mascots/sophistec-optima-solutions-wave.webp" width="64" alt="Oliver" title="Oliver · Sophistec Optima Solutions">
+  <img src="../assets/mascots/sophistec-photo-walk-wave.webp" width="64" alt="Pace" title="Pace · Sophistec Photo Walk">
+  <img src="../assets/mascots/sophistec-service-hub-wave.webp" width="64" alt="Sam" title="Sam · Sophistec Service Hub">
+  <img src="../assets/mascots/sophistec-smart-rack-wave.webp" width="64" alt="Rafi" title="Rafi · Sophistec Smart Rack">
+  <img src="../assets/mascots/sophistec-vendix-wave.webp" width="64" alt="Vico" title="Vico · Sophistec Vendix">
+  <img src="../assets/mascots/sophistec-wander-lens-wave.webp" width="64" alt="Mira" title="Mira · Sophistec Wander Lens">
+  <img src="../assets/mascots/sophistec-founder-scape-wave.webp" width="64" alt="Echo" title="Echo · Founder Scape">
+  <img src="../assets/mascots/sophistec-dd-walk-wave.webp" width="64" alt="Dash" title="Dash · DD Walk">
+  <img src="../assets/mascots/sophistec-chill-mama-wave.webp" width="64" alt="Nana" title="Nana · Chill Mama">
+</p>
+
+Sophistec の各ブランドには、それぞれのマスコットがいます。動画をクリックすると、約1分で紹介します（英語・字幕付き）。
+
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=NDHo6Sean6w" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-global.webp" width="100%" alt="Meet Vin: Sophistec Global in 60 Seconds"></a><br>
+      <b>▶ Vin のご紹介</b><br><sub>Sophistec Global · 1:01</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=LmNgG6qMxEE" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-dev-house.webp" width="100%" alt="Meet Dex: Sophistec Dev House in 60 Seconds"></a><br>
+      <b>▶ Dex のご紹介</b><br><sub>Sophistec Dev House · 1:01</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=Z_F-X7_er8M" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-academy.webp" width="100%" alt="Meet Sage: Sophistec Academy in 60 Seconds"></a><br>
+      <b>▶ Sage のご紹介</b><br><sub>Sophistec Academy · 1:03</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=b3I0143V1IQ" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-studio.webp" width="100%" alt="Meet Lenz: Sophistec Studio in 60 Seconds"></a><br>
+      <b>▶ Lenz のご紹介</b><br><sub>Sophistec Studio · 1:06</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=rAStpY_vmgg" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-growth-hub.webp" width="100%" alt="Meet Nova: Sophistec Growth Hub in 60 Seconds"></a><br>
+      <b>▶ Nova のご紹介</b><br><sub>Sophistec Growth Hub · 1:09</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=RotrstJsb54" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-aivora.webp" width="100%" alt="Meet Ivo: Sophistec Aivora in 60 Seconds"></a><br>
+      <b>▶ Ivo のご紹介</b><br><sub>Sophistec Aivora · 1:05</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=7XXC1zmLogk" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-aureon.webp" width="100%" alt="Meet Auro: Sophistec Aureon in 60 Seconds"></a><br>
+      <b>▶ Auro のご紹介</b><br><sub>Sophistec Aureon · 1:02</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=lLkqL3AgoPg" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-c4c.webp" width="100%" alt="Meet Cleo: Sophistec C4C in 60 Seconds"></a><br>
+      <b>▶ Cleo のご紹介</b><br><sub>Sophistec C4C · 1:06</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=Bpeeiq0u9bk" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-career-hub.webp" width="100%" alt="Meet Cara: Sophistec Career Hub in 60 Seconds"></a><br>
+      <b>▶ Cara のご紹介</b><br><sub>Sophistec Career Hub · 1:11</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=ModrzRi2qdU" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-data-craft.webp" width="100%" alt="Meet Dara: Sophistec Data Craft in 60 Seconds"></a><br>
+      <b>▶ Dara のご紹介</b><br><sub>Sophistec Data Craft · 0:56</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=LupD-2EGCRk" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-denticon.webp" width="100%" alt="Meet Dena: Sophistec Denticon in 60 Seconds"></a><br>
+      <b>▶ Dena のご紹介</b><br><sub>Sophistec Denticon · 1:10</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=YEbZdkD9og4" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-edu-plus.webp" width="100%" alt="Meet Edo: Sophistec Edu Plus in 60 Seconds"></a><br>
+      <b>▶ Edo のご紹介</b><br><sub>Sophistec Edu Plus · 1:05</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=Qe_-Xo4WQMs" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-edu-pro.webp" width="100%" alt="Meet Sofi: Sophistec Edu Pro in 60 Seconds"></a><br>
+      <b>▶ Sofi のご紹介</b><br><sub>Sophistec Edu Pro · 0:58</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=_xL_35EdgwU" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-key-trust.webp" width="100%" alt="Meet Kai: Sophistec Key Trust in 60 Seconds"></a><br>
+      <b>▶ Kai のご紹介</b><br><sub>Sophistec Key Trust · 1:04</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=tBirMxKyVGY" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-lumora.webp" width="100%" alt="Meet Lumi: Sophistec Lumora in 60 Seconds"></a><br>
+      <b>▶ Lumi のご紹介</b><br><sub>Sophistec Lumora · 1:00</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=qNGFbWroxIA" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-market-craft.webp" width="100%" alt="Meet Clara: Sophistec Market Craft in 60 Seconds"></a><br>
+      <b>▶ Clara のご紹介</b><br><sub>Sophistec Market Craft · 1:04</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=BiF7XVzWqLg" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-medicore.webp" width="100%" alt="Meet Marco: Sophistec Medicore in 60 Seconds"></a><br>
+      <b>▶ Marco のご紹介</b><br><sub>Sophistec Medicore · 1:03</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=oiJTAkwdixQ" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-nexus.webp" width="100%" alt="Meet Neo &amp; Nia: Sophistec Nexus in 60 Seconds"></a><br>
+      <b>▶ Neo &amp; Nia のご紹介</b><br><sub>Sophistec Nexus · 1:00</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=c5dWYo2s9Ic" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-omnichannel.webp" width="100%" alt="Meet Link: Sophistec Omnichannel in 60 Seconds"></a><br>
+      <b>▶ Link のご紹介</b><br><sub>Sophistec Omnichannel · 1:04</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=cMAB3o0q96o" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-optima-solutions.webp" width="100%" alt="Meet Oliver: Sophistec Optima Solutions in 60 Seconds"></a><br>
+      <b>▶ Oliver のご紹介</b><br><sub>Sophistec Optima Solutions · 1:07</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=Ui-hJt4kvus" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-service-hub.webp" width="100%" alt="Meet Sam: Sophistec Service Hub in 60 Seconds"></a><br>
+      <b>▶ Sam のご紹介</b><br><sub>Sophistec Service Hub · 1:00</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=rMj4zGhUeco" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-smart-rack.webp" width="100%" alt="Meet Rafi: Sophistec Smart Rack in 60 Seconds"></a><br>
+      <b>▶ Rafi のご紹介</b><br><sub>Sophistec Smart Rack · 0:59</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=QSiLE8GHA78" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-vendix.webp" width="100%" alt="Meet Vico: Sophistec Vendix in 60 Seconds"></a><br>
+      <b>▶ Vico のご紹介</b><br><sub>Sophistec Vendix · 1:10</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=5-uRFZEa13s" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-travier.webp" width="100%" alt="Meet Tavi: Sophistec Travier in 60 Seconds"></a><br>
+      <b>▶ Tavi のご紹介</b><br><sub>Sophistec Travier · 0:59</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=70UdoOM6AgY" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-wander-lens.webp" width="100%" alt="Meet Mira: Sophistec Wander Lens in 60 Seconds"></a><br>
+      <b>▶ Mira のご紹介</b><br><sub>Sophistec Wander Lens · 1:06</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=hNsIC7k6iy0" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-photo-walk.webp" width="100%" alt="Meet Pace: Sophistec Photo Walk in 60 Seconds"></a><br>
+      <b>▶ Pace のご紹介</b><br><sub>Sophistec Photo Walk · 0:56</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=ZLngH4aocqc" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-founder-scape.webp" width="100%" alt="Meet Echo: Sophistec Founder Scape in 60 Seconds"></a><br>
+      <b>▶ Echo のご紹介</b><br><sub>Founder Scape · 1:04</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=VhEcX_Zq3p4" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-dd-walk.webp" width="100%" alt="Meet Dash: Sophistec DD Walk in 60 Seconds"></a><br>
+      <b>▶ Dash のご紹介</b><br><sub>DD Walk · 1:03</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://www.youtube.com/watch?v=lIAUNXHgxxw" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-chill-mama.webp" width="100%" alt="Meet Nana: Sophistec Chill Mama in 60 Seconds"></a><br>
+      <b>▶ Nana のご紹介</b><br><sub>Chill Mama · 0:56</sub>
+    </td>
+  </tr>
+</table>
+
+## <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> Sophistec City へようこそ
+
+各ブランドは、私たちの街にそれぞれのビルを持っています。ビルをクリックして訪れてみてください。
+
+<table>
+  <tr>
+    <td align="center" valign="bottom" width="16%"><a href="https://sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-global.webp?v=3" width="100%" alt="Sophistec Global building"></a><br><sub><b>Global</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://devhouse.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-dev-house.webp?v=3" width="100%" alt="Sophistec Dev House building"></a><br><sub><b>Dev House</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://academy.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-academy.webp?v=3" width="100%" alt="Sophistec Academy building"></a><br><sub><b>Academy</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://studio.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-studio.webp?v=3" width="100%" alt="Sophistec Studio building"></a><br><sub><b>Studio</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://growthhub.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-growth-hub.webp?v=3" width="100%" alt="Sophistec Growth Hub building"></a><br><sub><b>Growth Hub</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://aivora.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-aivora.webp?v=3" width="100%" alt="Sophistec Aivora building"></a><br><sub><b>Aivora</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="bottom" width="16%"><a href="https://aureon.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-aureon.webp?v=3" width="100%" alt="Sophistec Aureon building"></a><br><sub><b>Aureon</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://c4c.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-c4c.webp?v=3" width="100%" alt="Sophistec C4C building"></a><br><sub><b>C4C</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://careerhub.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-career-hub.webp?v=3" width="100%" alt="Sophistec Career Hub building"></a><br><sub><b>Career Hub</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://datacraft.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-data-craft.webp?v=3" width="100%" alt="Sophistec Data Craft building"></a><br><sub><b>Data Craft</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://denticon.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-denticon.webp?v=3" width="100%" alt="Sophistec Denticon building"></a><br><sub><b>Denticon</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://eduplus.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-edu-plus.webp?v=3" width="100%" alt="Sophistec Edu Plus building"></a><br><sub><b>Edu Plus</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="bottom" width="16%"><a href="https://edupro.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-edu-pro.webp?v=3" width="100%" alt="Sophistec Edu Pro building"></a><br><sub><b>Edu Pro</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://keytrust.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-key-trust.webp?v=3" width="100%" alt="Sophistec Key Trust building"></a><br><sub><b>Key Trust</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://lumora.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-lumora.webp?v=3" width="100%" alt="Sophistec Lumora building"></a><br><sub><b>Lumora</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://marketcraft.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-market-craft.webp?v=3" width="100%" alt="Sophistec Market Craft building"></a><br><sub><b>Market Craft</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://medicore.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-medicore.webp?v=3" width="100%" alt="Sophistec Medicore building"></a><br><sub><b>Medicore</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://nexus.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-nexus.webp?v=3" width="100%" alt="Sophistec Nexus building"></a><br><sub><b>Nexus</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="bottom" width="16%"><a href="https://omnichannel.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-omnichannel.webp?v=3" width="100%" alt="Sophistec Omnichannel building"></a><br><sub><b>Omnichannel</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://devhouse.sophistec.global/products/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-travier.webp?v=3" width="100%" alt="Sophistec Travier building"></a><br><sub><b>Travier</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://optimasolutions.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-optima-solutions.webp?v=3" width="100%" alt="Sophistec Optima Solutions building"></a><br><sub><b>Optima Solutions</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://photowalk.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-photo-walk.webp?v=3" width="100%" alt="Sophistec Photo Walk building"></a><br><sub><b>Photo Walk</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://servicehub.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-service-hub.webp?v=3" width="100%" alt="Sophistec Service Hub building"></a><br><sub><b>Service Hub</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://smartrack.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-smart-rack.webp?v=3" width="100%" alt="Sophistec Smart Rack building"></a><br><sub><b>Smart Rack</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="bottom" width="16%"><a href="https://vendix.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-vendix.webp?v=3" width="100%" alt="Sophistec Vendix building"></a><br><sub><b>Vendix</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://wanderlens.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-wander-lens.webp?v=3" width="100%" alt="Sophistec Wander Lens building"></a><br><sub><b>Wander Lens</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://founderscape.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-founder-scape.webp?v=3" width="100%" alt="Founder Scape building"></a><br><sub><b>Founder Scape</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://ddwalk.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-dd-walk.webp?v=3" width="100%" alt="DD Walk building"></a><br><sub><b>DD Walk</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://chillmama.ca/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-chill-mama.webp?v=3" width="100%" alt="Chill Mama building"></a><br><sub><b>Chill Mama</b></sub></td>
+  </tr>
+</table>
+
+## <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> 1つのエコシステムで、エンドツーエンドの支援
+
+<img src="../assets/mascots/sophistec-global-stand.webp?v=3" align="right" height="120" alt="Vin, the Sophistec Global mascot">
 
 Sophistec は、ビジネス戦略、テクノロジー、クリエイティビティ、成長、教育、コミュニティを、1つのつながったエコシステムに統合します。
 
@@ -97,9 +329,9 @@ Sophistec は、ビジネス戦略、テクノロジー、クリエイティビ�
 
 <div align="center">
 
-### エンドツーエンドのジャーニー
+### <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> エンドツーエンドのジャーニー
 
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=18&pause=650&color=0B5FFF&center=true&vCenter=true&width=900&lines=%E7%99%BA%E8%A6%8B+%E2%86%92+%E6%88%A6%E7%95%A5+%E2%86%92+%E8%A8%AD%E8%A8%88+%E2%86%92+%E6%A7%8B%E7%AF%89;%E6%A7%8B%E7%AF%89+%E2%86%92+%E7%B5%B1%E5%90%88+%E2%86%92+%E8%87%AA%E5%8B%95%E5%8C%96+%E2%86%92+%E3%83%87%E3%83%97%E3%83%AD%E3%82%A4;%E3%83%87%E3%83%97%E3%83%AD%E3%82%A4+%E2%86%92+%E8%A8%88%E6%B8%AC+%E2%86%92+%E5%AD%A6%E7%BF%92+%E2%86%92+%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%AB;%E5%B8%82%E5%A0%B4%E5%8F%82%E5%85%A5+%E2%86%92+%E5%9F%BA%E7%9B%A4%E6%A7%8B%E7%AF%89+%E2%86%92+%E6%A7%8B%E7%AF%89+%E2%86%92+%E3%83%AD%E3%83%BC%E3%83%B3%E3%83%81+%E2%86%92+%E6%88%90%E9%95%B7" alt="Sophistec エンドツーエンドワークフロー">
+<img src="../assets/svg/motion/end-to-end.ja.svg" width="612" alt="Sophistec エンドツーエンドワークフロー">
 
 </div>
 
@@ -111,70 +343,170 @@ Sophistec は、ビジネス戦略、テクノロジー、クリエイティビ�
 
 
 
-## 注目のエンジニアリング
+## <img src="../assets/mascots/sophistec-dev-house-badge.webp?v=3" height="56" align="absmiddle" alt=""> 注目のエンジニアリング
 
-### Sophistec Optima Solutions
+### <img src="../assets/logos/main_sophistec_global_01.png" width="28" height="28" alt=""> Sophistec Global
+
+<img src="../assets/mascots/sophistec-global-stand.webp?v=3" align="right" height="100" alt="Vin, the Sophistec Global mascot">
+
+`市場参入` `会社設立` `EOR` `クロスボーダー`
+
+インドネシア市場参入コンサルティング、会社設立、Employer of Record（EOR）、現地採用支援、投資支援、越境ビジネス展開。
+
+### <img src="../assets/logos/main_dev_house_01.png" width="28" height="28" alt=""> Sophistec Dev House
+
+<img src="../assets/mascots/sophistec-dev-house-stand.webp?v=3" align="right" height="100" alt="Dex, the Sophistec Dev House mascot">
+
+`カスタムソフトウェア` `モバイルアプリ` `AI と自動化` `クラウド`
+
+カスタムソフトウェア開発、モバイルアプリ、API 統合、AI、自動化、クラウド、データ、UI/UX、技術チーム。
+
+### <img src="../assets/logos/main_academy_01.png" width="28" height="28" alt=""> Sophistec Academy
+
+<img src="../assets/mascots/sophistec-academy-stand.webp?v=3" align="right" height="100" alt="Sage, the Sophistec Academy mascot">
+
+`海外留学` `語学コース` `研修` `奨学金`
+
+学習、エグゼクティブ研修、創業者向け教育、ナレッジ共有プログラム。
+
+### <img src="../assets/logos/main_studio_01.png" width="28" height="28" alt=""> Sophistec Studio
+
+<img src="../assets/mascots/sophistec-studio-stand.webp?v=3" align="right" height="100" alt="Lenz, the Sophistec Studio mascot">
+
+`写真撮影` `動画制作` `ポッドキャスト` `イベント`
+
+クリエイティブテクノロジー、写真、映像制作、イベント記録、ブランド体験。
+
+### <img src="../assets/logos/main_growth_hub_01.png" width="28" height="28" alt=""> Sophistec Growth Hub
+
+<img src="../assets/mascots/sophistec-growth-hub-stand.webp?v=3" align="right" height="100" alt="Nova, the Sophistec Growth Hub mascot">
+
+`マーケティング` `ブランディング` `ソーシャルメディア` `SEO`
+
+戦略的マーケティング、広報、ソーシャルメディア、ブランド成長、コミュニティエンゲージメント。
+
+### <img src="../assets/logos/main_founder_scape_01.png" width="28" height="28" alt=""> Founder Scape
+
+<img src="../assets/mascots/sophistec-founder-scape-stand.webp?v=3" align="right" height="100" alt="Echo, the Founder Scape mascot">
+
+`ポッドキャスト` `創業者` `リーダーシップ` `イノベーション`
+
+ビジネス、イノベーション、リーダーシップ、インパクトを探究するプラットフォーム兼ポッドキャスト。
+
+### <img src="../assets/logos/main_dd_walk_01.png" width="28" height="28" alt=""> DD Walk
+
+<img src="../assets/mascots/sophistec-dd-walk-stand.webp?v=3" align="right" height="100" alt="Dash, the DD Walk mascot">
+
+`ライフスタイル` `ウォーキング` `グリーンライフ` `発見`
+
+Sophistec エコシステム内の、ライフスタイルと発見にフォーカスしたプラットフォーム。
+
+### <img src="../assets/logos/main_chill_mama_01.png" width="28" height="28" alt=""> Chill Mama
+
+<img src="../assets/mascots/sophistec-chill-mama-stand.webp?v=3" align="right" height="100" alt="Nana, the Chill Mama mascot">
+
+`家事サポート` `働くママ` `ライフスタイル` `コミュニティ`
+
+コミュニティを中心としたライフスタイルブランド。
+
+### <img src="../assets/logos/main_optima_solutions_01.png" width="28" height="28" alt=""> Sophistec Optima Solutions
+
+<img src="../assets/mascots/sophistec-optima-solutions-stand.webp?v=3" align="right" height="100" alt="Oliver, the Sophistec Optima Solutions mascot">
 
 `業務最適化` `デジタルソリューション` `ワークフロー` `自動化`
 
 業務ニーズを実用的なソフトウェア、プロセス改善、
 測定可能な成果へつなぐ、業務最適化・デジタルソリューション機能。
 
-### Sophistec Aivora
+### <img src="../assets/logos/main_aivora_01.png" width="28" height="28" alt=""> Sophistec Aivora
+
+<img src="../assets/mascots/sophistec-aivora-stand.webp?v=3" align="right" height="100" alt="Ivo, the Sophistec Aivora mascot">
 
 `AI エージェント` `ワークフローオーケストレーション` `ツール統合` `自動化`
 
 インテリジェント支援、ツール連携ワークフロー、制御された自動化、業務システム横断の運用オーケストレーションを実現する AI エージェントプラットフォームです。
 
-### Sophistec Data Craft
+### <img src="../assets/logos/main_aureon_01.png" width="28" height="28" alt=""> Sophistec Aureon
+
+<img src="../assets/mascots/sophistec-aureon-stand.webp?v=3" align="right" height="100" alt="Auro, the Sophistec Aureon mascot">
+
+`AI トークン` `モデルルーティング` `利用予算` `API ゲートウェイ`
+
+1つの API キーで多数の AI モデルに接続できるプレミアム AI トークンプラットフォーム。共有クレジットウォレット、モデルのルーティングと切り替え、エージェント・チーム・プロジェクトごとの予算、利用状況の追跡、アクセス管理を提供します。
+
+### <img src="../assets/logos/main_data_craft_01.png" width="28" height="28" alt=""> Sophistec Data Craft
+
+<img src="../assets/mascots/sophistec-data-craft-stand.webp?v=3" align="right" height="100" alt="Dara, the Sophistec Data Craft mascot">
 
 `データ` `分析` `インテリジェンス` `統合`
 
 分析、接続されたインテリジェンス、意思決定支援のための
 データ指向システム。
 
-### Sophistec C4C
+### <img src="../assets/logos/main_c4c_01.png" width="28" height="28" alt=""> Sophistec C4C
+
+<img src="../assets/mascots/sophistec-c4c-stand.webp?v=3" align="right" height="100" alt="Cleo, the Sophistec C4C mascot">
 
 `接続型エコシステム` `プラットフォーム` `コミュニティ` `統合`
 
 組織、サービス、コミュニティ、デジタル体験を、共有プラットフォーム機能で
 結びつけるために設計された接続型エコシステムプラットフォーム。
 
-### Sophistec Omnichannel
+### <img src="../assets/logos/main_omnichannel_01.png" width="28" height="28" alt=""> Sophistec Omnichannel
+
+<img src="../assets/mascots/sophistec-omnichannel-stand.webp?v=3" align="right" height="100" alt="Link, the Sophistec Omnichannel mascot">
 
 `コマース` `マーケットプレイス API` `物流` `決済` `自動化`
 
 販売チャネル、マーケットプレイスのワークフロー、在庫、注文、物流、
 決済、業務連携を接続する統一型コマース運用。
 
-### Sophistec Market Craft
+### <img src="../assets/logos/main_travier_01.png" width="28" height="28" alt=""> Sophistec Travier
+
+<img src="../assets/mascots/sophistec-travier-stand.webp?v=3" align="right" height="100" alt="Tavi, the Sophistec Travier mascot">
+
+`チャネルマネージャー` `OTA 同期` `予約管理` `料金管理`
+
+ホテル、ヴィラ、複数施設の運営者向けのチャネルマネージャー。1つのカレンダーからすべての OTA の空室、料金、予約を同期し、同じ夜が二重に販売されることを防ぎます。
+
+### <img src="../assets/logos/main_market_craft_01.png" width="28" height="28" alt=""> Sophistec Market Craft
+
+<img src="../assets/mascots/sophistec-market-craft-stand.webp?v=3" align="right" height="100" alt="Clara, the Sophistec Market Craft mascot">
 
 `マーケティング` `成長` `キャンペーン` `市場インテリジェンス`
 
 ブランド成長、キャンペーン運用、オーディエンスエンゲージメント、
 データに基づくマーケティングワークフローのための市場接点テクノロジー。
 
-### Sophistec Vendix
+### <img src="../assets/logos/main_vendix_01.png" width="28" height="28" alt=""> Sophistec Vendix
+
+<img src="../assets/mascots/sophistec-vendix-stand.webp?v=3" align="right" height="100" alt="Vico, the Sophistec Vendix mascot">
 
 `自動販売機` `在庫` `決済` `テレメトリ`
 
 在庫の可視化、デジタル決済、デバイステレメトリ、補充ワークフロー、運用管理に対応するコネクテッド自動販売機プラットフォームです。
 
-### Sophistec Smart Rack
+### <img src="../assets/logos/main_smart_rack_01.png" width="28" height="28" alt=""> Sophistec Smart Rack
+
+<img src="../assets/mascots/sophistec-smart-rack-stand.webp?v=3" align="right" height="100" alt="Rafi, the Sophistec Smart Rack mascot">
 
 `スマート運用` `資産管理` `在庫` `モニタリング`
 
 資産、在庫、利用可能性、現場の業務活動を追跡するための
 スマートラック／業務管理機能。
 
-### Sophistec Service Hub
+### <img src="../assets/logos/main_service_hub_01.png" width="28" height="28" alt=""> Sophistec Service Hub
+
+<img src="../assets/mascots/sophistec-service-hub-stand.webp?v=3" align="right" height="100" alt="Sam, the Sophistec Service Hub mascot">
 
 `サポート` `チケット管理` `顧客アカウント` `ワークフロー`
 
 顧客とのやり取り、サービスワークフロー、プロダクトサポートを支える、
 集中型のサポート／サービス管理基盤。
 
-### Sophistec Medicore
+### <img src="../assets/logos/main_medicore_01.png" width="28" height="28" alt=""> Sophistec Medicore
+
+<img src="../assets/mascots/sophistec-medicore-stand.webp?v=3" align="right" height="100" alt="Marco, the Sophistec Medicore mascot">
 
 `ヘルスケア SaaS` `EMR` `SATUSEHAT` `BPJS` `API 統合`
 
@@ -182,49 +514,87 @@ Sophistec は、ビジネス戦略、テクノロジー、クリエイティビ�
 患者ワークフロー、受付、予約、請求、薬局、検査／放射線、在庫、
 レポーティング、医療システム連携まで幅広くカバーします。
 
-### Sophistec Denticon
+### <img src="../assets/logos/main_denticon_01.png" width="28" height="28" alt=""> Sophistec Denticon
+
+<img src="../assets/mascots/sophistec-denticon-stand.webp?v=3" align="right" height="100" alt="Dena, the Sophistec Denticon mascot">
 
 `歯科業務` `患者ワークフロー` `予約` `ヘルスケア`
 
 患者ジャーニー、予約、臨床管理、サービスワークフロー、
 接続型の診療所管理を支える歯科向けデジタル業務。
 
-### Sophistec Key Trust
+### <img src="../assets/logos/main_key_trust_01.png" width="28" height="28" alt=""> Sophistec Key Trust
+
+<img src="../assets/mascots/sophistec-key-trust-stand.webp?v=3" align="right" height="100" alt="Kai, the Sophistec Key Trust mascot">
 
 `PUF` `FIDO2` `デバイスID` `認証`
 
 IDレイヤーの信頼性を高めるために設計された、ハードウェアルートの
 デバイスIDと認証。
 
-### Sophistec Lumora
+### <img src="../assets/logos/main_lumora_01.png" width="28" height="28" alt=""> Sophistec Lumora
+
+<img src="../assets/mascots/sophistec-lumora-stand.webp?v=3" align="right" height="100" alt="Lumi, the Sophistec Lumora mascot">
 
 `フォトブース` `クリエイティブ体験` `イベント` `メディア`
 
 イベント、キャンペーン、コミュニティ、印象に残るオーディエンス体験のための
 モダンなフォトブースとクリエイティブメディア体験。
 
-### Sophistec Career Hub
+### <img src="../assets/logos/main_nexus_01.png" width="28" height="28" alt=""> Sophistec Nexus
+
+<img src="../assets/mascots/sophistec-nexus-stand.webp?v=3" align="right" height="100" alt="Neo &amp; Nia, the Sophistec Nexus mascot">
+
+`デジタルツイン` `仮想オフィス` `組織マップ` `リアルタイム運用`
+
+組織をデジタル上に生き生きと再現するデジタルツイン。仮想オフィスと拠点、チーム・役割・レポートラインのマップ、プロセスのオーナーシップ、社内ナレッジ、チーム・業務・データのリアルタイム表示を提供します。
+
+### <img src="../assets/logos/main_career_hub_01.png" width="28" height="28" alt=""> Sophistec Career Hub
+
+<img src="../assets/mascots/sophistec-career-hub-stand.webp?v=3" align="right" height="100" alt="Cara, the Sophistec Career Hub mascot">
 
 `キャリアプラットフォーム` `人材` `育成` `コミュニティ`
 
 学習、プロフェッショナルな機会、コミュニティ、成長への道筋をつなぐ
 キャリア・人材育成プラットフォーム。
 
-### Sophistec Edu Pro
+### <img src="../assets/logos/main_edu_pro_01.png" width="28" height="28" alt=""> Sophistec Edu Pro
+
+<img src="../assets/mascots/sophistec-edu-pro-stand.webp?v=3" align="right" height="100" alt="Sofi, the Sophistec Edu Pro mascot">
 
 `プロフェッショナル学習` `教育` `コース` `スキル`
 
 体系的なスキル開発、実践的な教育、継続的なキャリア成長を支える
 プロフェッショナル向け学習ソリューション。
 
-### Sophistec Edu Plus
+### <img src="../assets/logos/main_edu_plus_01.png" width="28" height="28" alt=""> Sophistec Edu Plus
+
+<img src="../assets/mascots/sophistec-edu-plus-stand.webp?v=3" align="right" height="100" alt="Edo, the Sophistec Edu Plus mascot">
 
 `コミュニティ教育` `アクセシブルな学習` `知識` `成長`
 
 知識、実践的な学習、個人の成長へのアクセスを広げる
 コミュニティ向けの学習体験。
 
-## プラットフォーム & エコシステムアーキテクチャ
+### <img src="../assets/logos/main_wander_lens_01.png" width="28" height="28" alt=""> Sophistec Wander Lens
+
+<img src="../assets/mascots/sophistec-wander-lens-stand.webp?v=3" align="right" height="100" alt="Mira, the Sophistec Wander Lens mascot">
+
+`ビジュアルストーリーテリング` `旅` `写真` `コミュニティ`
+
+ビジュアルストーリーテリングを通じて世界を探索し、記録し、体験する人々のためのコミュニティ。
+
+### <img src="../assets/logos/main_photo_walk_01.png" width="28" height="28" alt=""> Sophistec Photo Walk
+
+<img src="../assets/mascots/sophistec-photo-walk-stand.webp?v=3" align="right" height="100" alt="Pace, the Sophistec Photo Walk mascot">
+
+`写真` `フォトウォーク` `学び` `コミュニティ`
+
+共に学び、つながり、探索する機会を生み出す写真コミュニティ。
+
+## <img src="../assets/mascots/sophistec-nexus-badge.webp?v=3" height="56" align="absmiddle" alt=""> プラットフォーム & エコシステムアーキテクチャ
+
+<img src="../assets/mascots/sophistec-nexus-stand.webp?v=3" align="right" height="120" alt="Neo &amp; Nia, the Sophistec Nexus mascot">
 
 Sophistec のプラットフォーム方針は、ID、組織、課金、プロダクトアクセス、
 インテリジェンス、統合、インフラストラクチャを接続しながら、
@@ -234,18 +604,20 @@ Sophistec のプラットフォーム方針は、ID、組織、課金、プロ�
 <img src="../assets/svg/platform-ecosystem.svg?v=12" width="100%" alt="Sophistec 接続型プラットフォームアーキテクチャ">
 </p>
 
-### エンジニアリングドメインマップ
+### <img src="../assets/mascots/sophistec-dev-house-badge.webp?v=3" height="56" align="absmiddle" alt=""> エンジニアリングドメインマップ
 
 ``` text
 Sophistec Engineering
-├── プロダクト        → Optima Solutions · Aivora · Data Craft · C4C · Omnichannel · Market Craft · Vendix · Smart Rack · Service Hub · Medicore · Denticon · Key Trust · Lumora · Career Hub · Edu Pro · Edu Plus
+├── プロダクト        → Optima Solutions · Aivora · Aureon · Data Craft · C4C · Omnichannel · Travier · Market Craft · Vendix · Smart Rack · Service Hub · Medicore · Denticon · Key Trust · Lumora · Nexus · Career Hub · Edu Pro · Edu Plus
 ├── プラットフォーム  → ID · 組織 · 課金 · エンタイトルメント · サポート
 ├── インテリジェンス  → エージェント · RAG · 自動化 · データ / ML
 ├── 共通サービス      → API · 統合 · コンポーネント · 共通サービス
 └── インフラ          → CI/CD · デプロイ · 可観測性 · セキュリティ
 ```
 
-## Sophistec インテリジェンスレイヤー
+## <img src="../assets/mascots/sophistec-aivora-badge.webp?v=3" height="56" align="absmiddle" alt=""> Sophistec インテリジェンスレイヤー
+
+<img src="../assets/mascots/sophistec-aivora-stand.webp?v=3" align="right" height="120" alt="Ivo, the Sophistec Aivora mascot">
 
 AI は単なるチャットボット機能ではなく、プロダクトや業務に接続された
 インテリジェンスレイヤーとして扱います。
@@ -257,13 +629,13 @@ LLM、エージェント、RAG、メモリ、ツール、MCP、API、権限、�
 連携させることで、信頼できるコンテキストを取得し、制御された現実世界の
 アクションを支援できます。
 
-## アニメーション付きエンジニアリングワークフロー
+## <img src="../assets/mascots/sophistec-optima-solutions-badge.webp?v=3" height="56" align="absmiddle" alt=""> アニメーション付きエンジニアリングワークフロー
 
 <p align="center">
 <img src="../assets/svg/engineering-journey.svg?v=12" width="100%" alt="Sophistec エンジニアリングワークフロー">
 </p>
 
-## プロダクト × エンジニアリング機能マップ
+## <img src="../assets/mascots/sophistec-data-craft-badge.webp?v=3" height="56" align="absmiddle" alt=""> プロダクト × エンジニアリング機能マップ
 
 <table width="1200" cellspacing="0" cellpadding="6">
   <caption><img src="../assets/svg/table-width-spacer.svg?v=12" width="1200" height="1" alt=""></caption>
@@ -271,17 +643,20 @@ LLM、エージェント、RAG、メモリ、ツール、MCP、API、権限、�
   <tbody>
     <tr><td><strong>Sophistec Optima Solutions</strong></td><td align="center">●</td><td align="center">●</td><td align="center">◐</td><td align="center">●</td><td align="center">●</td></tr>
     <tr><td><strong>Sophistec Aivora</strong></td><td align="center">●</td><td align="center">●</td><td align="center">●</td><td align="center">●</td><td align="center">●</td></tr>
+    <tr><td><strong>Sophistec Aureon</strong></td><td align="center">●</td><td align="center">●</td><td align="center">●</td><td align="center">◐</td><td align="center">●</td></tr>
     <tr><td><strong>Sophistec C4C</strong></td><td align="center">●</td><td align="center">◐</td><td align="center">◐</td><td align="center">◐</td><td align="center">●</td></tr>
     <tr><td><strong>Sophistec Market Craft</strong></td><td align="center">●</td><td align="center">●</td><td align="center">●</td><td align="center">●</td><td align="center">◐</td></tr>
     <tr><td><strong>Sophistec Data Craft</strong></td><td align="center">●</td><td align="center">●</td><td align="center">●</td><td align="center">●</td><td align="center">●</td></tr>
     <tr><td><strong>Sophistec Medicore</strong></td><td align="center">●</td><td align="center">●</td><td align="center">◐</td><td align="center">●</td><td align="center">●</td></tr>
     <tr><td><strong>Sophistec Denticon</strong></td><td align="center">●</td><td align="center">●</td><td align="center">◐</td><td align="center">●</td><td align="center">●</td></tr>
     <tr><td><strong>Sophistec Omnichannel</strong></td><td align="center">●</td><td align="center">●</td><td align="center">◐</td><td align="center">●</td><td align="center">●</td></tr>
+    <tr><td><strong>Sophistec Travier</strong></td><td align="center">●</td><td align="center">●</td><td align="center">◐</td><td align="center">●</td><td align="center">●</td></tr>
     <tr><td><strong>Sophistec Vendix</strong></td><td align="center">●</td><td align="center">●</td><td align="center">◐</td><td align="center">●</td><td align="center">●</td></tr>
     <tr><td><strong>Sophistec Smart Rack</strong></td><td align="center">●</td><td align="center">●</td><td align="center">◐</td><td align="center">●</td><td align="center">●</td></tr>
     <tr><td><strong>Sophistec Service Hub</strong></td><td align="center">●</td><td align="center">●</td><td align="center">◐</td><td align="center">●</td><td align="center">●</td></tr>
     <tr><td><strong>Sophistec Key Trust</strong></td><td align="center">◐</td><td align="center">●</td><td align="center">—</td><td align="center">●</td><td align="center">●</td></tr>
     <tr><td><strong>Sophistec Lumora</strong></td><td align="center">●</td><td align="center">●</td><td align="center">◐</td><td align="center">●</td><td align="center">◐</td></tr>
+    <tr><td><strong>Sophistec Nexus</strong></td><td align="center">●</td><td align="center">●</td><td align="center">◐</td><td align="center">●</td><td align="center">●</td></tr>
     <tr><td><strong>Sophistec Career Hub</strong></td><td align="center">●</td><td align="center">◐</td><td align="center">◐</td><td align="center">●</td><td align="center">●</td></tr>
     <tr><td><strong>Sophistec Edu Pro</strong></td><td align="center">●</td><td align="center">◐</td><td align="center">◐</td><td align="center">◐</td><td align="center">●</td></tr>
     <tr><td><strong>Sophistec Edu Plus</strong></td><td align="center">●</td><td align="center">◐</td><td align="center">◐</td><td align="center">◐</td><td align="center">●</td></tr>
@@ -290,81 +665,85 @@ LLM、エージェント、RAG、メモリ、ツール、MCP、API、権限、�
 
 <sub>● コア／関連機能 · ◐ 選択的利用または今後の機能方向性 · 主なプロダクトフォーカスではない領域。実装の進化に合わせてこのマップを更新します。</sub>
 
-## エンジニアリング標準
+## <img src="../assets/mascots/sophistec-key-trust-badge.webp?v=3" height="56" align="absmiddle" alt=""> エンジニアリング標準
 
 <p align="center"><img src="../assets/svg/engineering-standards-table.svg?v=1" width="100%" alt="構築・運用・保護・進化を扱うエンジニアリング標準表"></p>
 
-## Sophistec ビジュアルシステム
+## <img src="../assets/mascots/sophistec-studio-badge.webp?v=3" height="56" align="absmiddle" alt=""> Sophistec ビジュアルシステム
 
 <p align="center">
   <img src="../assets/svg/hero-technology-network.svg?v=12" width="100%" alt="Sophistec テクノロジーエコシステム">
 </p>
 
-### プロダクト・コンステレーション
+### <img src="../assets/mascots/sophistec-academy-badge.webp?v=3" height="56" align="absmiddle" alt=""> プロダクト・コンステレーション
 <p align="center"><img src="../assets/svg/product-constellation.svg?v=14" width="100%" alt="Sophistec プロダクト・コンステレーション"></p>
 
-### 越境コラボレーション
+### <img src="../assets/mascots/sophistec-studio-badge.webp?v=3" height="56" align="absmiddle" alt=""> 越境コラボレーション
 <p align="center"><img src="../assets/svg/global-collaboration.svg?v=12" width="100%" alt="Sophistec 越境コラボレーション"></p>
 
-### リクエストライフサイクル
-<p align="center"><img src="../assets/svg/request-lifecycle.svg?v=12" width="100%" alt="リクエストから本番までのライフサイクル"></p>
+### <img src="../assets/mascots/sophistec-growth-hub-badge.webp?v=3" height="56" align="absmiddle" alt=""> リクエストライフサイクル
+<p align="center"><img src="../assets/svg/request-lifecycle.svg?v=13" width="100%" alt="リクエストから本番までのライフサイクル"></p>
 
-### エージェント実行
+### <img src="../assets/mascots/sophistec-aivora-badge.webp?v=3" height="56" align="absmiddle" alt=""> エージェント実行
 <p align="center"><img src="../assets/svg/agentic-execution-loop.svg?v=12" width="100%" alt="エージェント実行ループ"></p>
 
-### データからインテリジェンスへ
+### <img src="../assets/mascots/sophistec-aureon-badge.webp?v=3" height="56" align="absmiddle" alt=""> データからインテリジェンスへ
 <p align="center"><img src="../assets/svg/data-intelligence-lifecycle.svg?v=12" width="100%" alt="データ・インテリジェンスライフサイクル"></p>
 
-### エンジニアリング原則
+### <img src="../assets/mascots/sophistec-c4c-badge.webp?v=3" height="56" align="absmiddle" alt=""> エンジニアリング原則
 <p align="center"><img src="../assets/svg/engineering-principles.svg?v=12" width="100%" alt="エンジニアリング原則"></p>
 
-### 機能体系
+### <img src="../assets/mascots/sophistec-career-hub-badge.webp?v=3" height="56" align="absmiddle" alt=""> 機能体系
 <p align="center"><img src="../assets/svg/capability-system.svg?v=12" width="100%" alt="エンジニアリング機能体系"></p>
 
-## プレミアム・エンジニアリングビジュアル
+## <img src="../assets/mascots/sophistec-lumora-badge.webp?v=3" height="56" align="absmiddle" alt=""> プレミアム・エンジニアリングビジュアル
+
+<img src="../assets/mascots/sophistec-lumora-stand.webp?v=3" align="right" height="120" alt="Lumi, the Sophistec Lumora mascot">
 
 これらの図は、Sophistec がプロダクトエンジニアリングを孤立した技術ではなく、接続されたシステムとして捉える方法をまとめたものです。
 
 <p align="center"><img src="../assets/svg/engineering-journey.svg?v=12" width="100%" alt="エンジニアリングジャーニー"></p>
 
-### 接続型プラットフォーム
+### <img src="../assets/mascots/sophistec-data-craft-badge.webp?v=3" height="56" align="absmiddle" alt=""> 接続型プラットフォーム
 <p align="center"><img src="../assets/svg/platform-ecosystem.svg?v=12" width="100%" alt="接続型プラットフォームアーキテクチャ"></p>
 
-### マイクロサービス & 分散システム
+### <img src="../assets/mascots/sophistec-denticon-badge.webp?v=3" height="56" align="absmiddle" alt=""> マイクロサービス & 分散システム
 <p align="center"><img src="../assets/svg/microservices-architecture.svg?v=12" width="100%" alt="マイクロサービスアーキテクチャ"></p>
 
-### AIネイティブ・インテリジェンス
+### <img src="../assets/mascots/sophistec-edu-plus-badge.webp?v=3" height="56" align="absmiddle" alt=""> AIネイティブ・インテリジェンス
 <p align="center"><img src="../assets/svg/ai-intelligence-layer.svg?v=12" width="100%" alt="AI インテリジェンスレイヤー"></p>
 
-### エンタープライズ RAG
+### <img src="../assets/mascots/sophistec-edu-pro-badge.webp?v=3" height="56" align="absmiddle" alt=""> エンタープライズ RAG
 <p align="center"><img src="../assets/svg/rag-pipeline.svg?v=12" width="100%" alt="エンタープライズ RAG パイプライン"></p>
 
-### CI/CD & 本番デリバリー
+### <img src="../assets/mascots/sophistec-key-trust-badge.webp?v=3" height="56" align="absmiddle" alt=""> CI/CD & 本番デリバリー
 <p align="center"><img src="../assets/svg/cicd-pipeline.svg?v=12" width="100%" alt="CI/CD パイプライン"></p>
 
-### エンタープライズ統合
+### <img src="../assets/mascots/sophistec-lumora-badge.webp?v=3" height="56" align="absmiddle" alt=""> エンタープライズ統合
 <p align="center"><img src="../assets/svg/integration-ecosystem.svg?v=12" width="100%" alt="統合エコシステム"></p>
 
-### SaaS ID & エンタイトルメント
+### <img src="../assets/mascots/sophistec-market-craft-badge.webp?v=3" height="56" align="absmiddle" alt=""> SaaS ID & エンタイトルメント
 <p align="center"><img src="../assets/svg/saas-identity-flow.svg?v=12" width="100%" alt="SaaS ID フロー"></p>
 
-### 可観測性 & 信頼性
+### <img src="../assets/mascots/sophistec-medicore-badge.webp?v=3" height="56" align="absmiddle" alt=""> 可観測性 & 信頼性
 <p align="center"><img src="../assets/svg/observability-loop.svg?v=12" width="100%" alt="可観測性ループ"></p>
 
-### セキュリティ・バイ・デザイン
+### <img src="../assets/mascots/sophistec-nexus-badge.webp?v=3" height="56" align="absmiddle" alt=""> セキュリティ・バイ・デザイン
 <p align="center"><img src="../assets/svg/security-by-design.svg?v=12" width="100%" alt="セキュリティ・バイ・デザイン"></p>
 
-## テクノロジー & エンジニアリング機能
+## <img src="../assets/mascots/sophistec-dev-house-badge.webp?v=3" height="56" align="absmiddle" alt=""> テクノロジー & エンジニアリング機能
+
+<img src="../assets/mascots/sophistec-dev-house-stand.webp?v=3" align="right" height="120" alt="Dex, the Sophistec Dev House mascot">
 
 Sophistec は、プロダクト思考、ソフトウェアエンジニアリング、AI、
 データ、インフラストラクチャ、システム統合を組み合わせ、
 実用的なデジタルプロダクトをエンドツーエンドで構築します。
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&size=17&pause=900&color=0B5FFF&center=true&vCenter=true&width=850&lines=%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%E3%82%A8%E3%83%B3%E3%83%89+%E2%86%92+%E3%83%90%E3%83%83%E3%82%AF%E3%82%A8%E3%83%B3%E3%83%89+%E2%86%92+%E3%83%87%E3%83%BC%E3%82%BF+%E2%86%92+AI+%E2%86%92+%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9;%E8%A8%AD%E8%A8%88+%E2%86%92+%E6%A7%8B%E7%AF%89+%E2%86%92+%E7%B5%B1%E5%90%88+%E2%86%92+%E8%87%AA%E5%8B%95%E5%8C%96+%E2%86%92+%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%AB" alt="Sophistec テクノロジーワークフロー">
+<img src="../assets/svg/motion/technology.ja.svg" width="687" alt="Sophistec テクノロジーワークフロー">
 </p>
 
-### フロントエンド開発
+### <img src="../assets/mascots/sophistec-omnichannel-badge.webp?v=3" height="56" align="absmiddle" alt=""> フロントエンド開発
 
 <p>
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
@@ -382,7 +761,7 @@ Sophistec は、プロダクト思考、ソフトウェアエンジニアリン�
 
 レスポンシブWebアプリケーション、SaaS インターフェース、管理ダッシュボード、管理者パネル、顧客ポータル向けに SPA、SSR、SSG の体験を構築します。フロントエンドでは、再利用可能なコンポーネント設計、状態管理、デザインシステム、認証フロー、APIファースト／リアルタイム統合、アクセシビリティ、パフォーマンス最適化を扱います。
 
-### バックエンド & API エンジニアリング
+### <img src="../assets/mascots/sophistec-optima-solutions-badge.webp?v=3" height="56" align="absmiddle" alt=""> バックエンド & API エンジニアリング
 
 <p>
   <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
@@ -401,7 +780,7 @@ Sophistec は、プロダクト思考、ソフトウェアエンジニアリン�
 
 バックエンドでは、Go サービス、REST、GraphQL、gRPC、WebSocket、OAuth 2.0・JWT・RBAC/ABAC による認証／認可、ビジネスロジック、API Gateway、サービス間通信、バックグラウンドジョブ、キュー、ワーカー、スケジュールタスク、イベント処理、Webhook、通知、監査証跡、バージョニング、冪等性、レート制限、キャッシュ、サードパーティ統合などを扱います。
 
-### AI・LLM・インテリジェントシステム
+### <img src="../assets/mascots/sophistec-service-hub-badge.webp?v=3" height="56" align="absmiddle" alt=""> AI・LLM・インテリジェントシステム
 
 <p>
 <img src="https://img.shields.io/badge/Generative_AI-412991?style=flat-square&logo=openai&logoColor=white" alt="Generative AI">
@@ -436,7 +815,7 @@ Sophistec は、プロダクト思考、ソフトウェアエンジニアリン�
 
 <p align="center"><img src="../assets/svg/intelligent-application-architecture.svg?v=13" width="100%" alt="AIエージェントをプライベート知識と業務ツールに接続するインテリジェントアプリケーションアーキテクチャ"></p>
 
-### RAG & エンタープライズナレッジシステム
+### <img src="../assets/mascots/sophistec-smart-rack-badge.webp?v=3" height="56" align="absmiddle" alt=""> RAG & エンタープライズナレッジシステム
 
 RAG 指向のアーキテクチャには、次の要素を含めることができます。
 
@@ -447,7 +826,7 @@ RAG 指向のアーキテクチャには、次の要素を含めることがで�
 コンテキスト構築、根拠付き生成、引用、エンタープライズナレッジ統合が含まれます。
 
 
-### 機械学習 & データ
+### <img src="../assets/mascots/sophistec-travier-badge.webp?v=3" height="56" align="absmiddle" alt=""> 機械学習 & データ
 
 <p>
 <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
@@ -461,7 +840,7 @@ RAG 指向のアーキテクチャには、次の要素を含めることがで�
 モデル評価、コンピュータビジョン関連アプリケーションが含まれます。
 
 
-### データベース・キャッシュ・検索・データ基盤
+### <img src="../assets/mascots/sophistec-vendix-badge.webp?v=3" height="56" align="absmiddle" alt=""> データベース・キャッシュ・検索・データ基盤
 
 <p>
 <img src="https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white">
@@ -473,7 +852,7 @@ RAG 指向のアーキテクチャには、次の要素を含めることがで�
 検索インデックス · ベクトル保存 · セマンティック検索 · バックアップ／復旧戦略 ·
 データ整合性。
 
-### データベース & データ基盤
+### <img src="../assets/mascots/sophistec-wander-lens-badge.webp?v=3" height="56" align="absmiddle" alt=""> データベース & データ基盤
 
 <p>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
@@ -487,7 +866,7 @@ RAG 指向のアーキテクチャには、次の要素を含めることがで�
 キャッシュ、トランザクション、データ整合性、マイグレーション、ベクトル保存、
 セマンティック検索基盤を扱います。
 
-### マイクロサービス・分散システム・イベント駆動アーキテクチャ
+### <img src="../assets/mascots/sophistec-photo-walk-badge.webp?v=3" height="56" align="absmiddle" alt=""> マイクロサービス・分散システム・イベント駆動アーキテクチャ
 
 <p>
 <img src="https://img.shields.io/badge/Microservices-Architecture-0B5FFF?style=flat-square">
@@ -516,7 +895,7 @@ Sophistec は、プロダクト規模と業務要件に応じてアーキテク�
 
 <p align="center"><img src="../assets/svg/microservices-architecture.svg?v=12" width="100%" alt="クライアントから API Gateway、ドメインサービス、イベント、ワーカー、自動化、データ処理へつながるマイクロサービスアーキテクチャ"></p>
 
-### メッセージング・キュー・イベント処理
+### <img src="../assets/mascots/sophistec-founder-scape-badge.webp?v=3" height="56" align="absmiddle" alt=""> メッセージング・キュー・イベント処理
 
 <p>
 <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white">
@@ -527,7 +906,7 @@ Sophistec は、プロダクト規模と業務要件に応じてアーキテク�
 イベントコンシューマー · リトライ／デッドレター戦略 · 通知パイプライン ·
 スケジュール処理 · データ同期。
 
-### SaaS & ソフトウェアアーキテクチャ
+### <img src="../assets/mascots/sophistec-dd-walk-badge.webp?v=3" height="56" align="absmiddle" alt=""> SaaS & ソフトウェアアーキテクチャ
 
 私たちのエンジニアリングアプローチは、個別アプリケーションを超えた
 アーキテクチャ領域も対象とします。
@@ -550,7 +929,7 @@ Sophistec は、プロダクト規模と業務要件に応じてアーキテク�
   <img src="../assets/svg/saas-organization-architecture.svg?v=14" width="100%" alt="ユーザー、ID、テナント、権限、エンタイトルメント、課金、利用量、監査、プロダクトを接続する SaaS 組織アーキテクチャ">
 </p>
 
-### 統合エンジニアリング
+### <img src="../assets/mascots/sophistec-chill-mama-badge.webp?v=3" height="56" align="absmiddle" alt=""> 統合エンジニアリング
 
 Sophistec は、より広いデジタルエコシステムと接続するソフトウェアを構築します。
 
@@ -571,7 +950,7 @@ Sophistec は、より広いデジタルエコシステムと接続するソフ�
 
 <p align="center"><img src="../assets/svg/integration-ecosystem.svg?v=12" width="100%" alt="アプリケーションを社内サービス、外部API、決済、マーケットプレイス、物流、政府・医療システム、AIプロバイダー、外部SaaSへ接続するエンタープライズ統合アーキテクチャ"></p>
 
-### DevOps・クラウド・コンテナ・インフラストラクチャ
+### <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> DevOps・クラウド・コンテナ・インフラストラクチャ
 
 <p>
 <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white">
@@ -583,7 +962,7 @@ Sophistec は、より広いデジタルエコシステムと接続するソフ�
 環境管理 · 水平スケーリング · バックアップ · ヘルスチェック ·
 本番モニタリング。
 
-### DevOps・クラウド & インフラストラクチャ
+### <img src="../assets/mascots/sophistec-dev-house-badge.webp?v=3" height="56" align="absmiddle" alt=""> DevOps・クラウド & インフラストラクチャ
 
 <p>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
@@ -600,7 +979,7 @@ Git ベースのワークフロー、CI/CD、プロセス管理、デプロイ�
 
 ---
 
-### その他のモダンエンジニアリング機能
+### <img src="../assets/mascots/sophistec-academy-badge.webp?v=3" height="56" align="absmiddle" alt=""> その他のモダンエンジニアリング機能
 
 上記のコアスタックを補完するため、Sophistec のエンジニアリング機能マップでは、本番システムに重要な以下の領域も扱います。
 
@@ -626,35 +1005,35 @@ Git ベースのワークフロー、CI/CD、プロセス管理、デプロイ�
 - **データガバナンス基盤:** データライフサイクル、保持、アクセス境界、監査証跡、バックアップ、復旧、プライバシーを考慮したシステム設計。
 - **開発者プラットフォーム実践:** 再利用可能な共通サービス、共通コンポーネント、内部 API、テンプレート、自動化、ドキュメント、標準化されたデリバリーワークフロー。
 
-### 可観測性 & 信頼性エンジニアリング
+### <img src="../assets/mascots/sophistec-studio-badge.webp?v=3" height="56" align="absmiddle" alt=""> 可観測性 & 信頼性エンジニアリング
 
 ログ · メトリクス · モニタリング · ヘルスチェック · アラート · トレーシング ·
 分散トレーシング · エラートラッキング · 稼働監視 · パフォーマンス
 プロファイリング · インシデント対応 · グレースフルフェイル · リトライ戦略 ·
 レジリエンスパターン。
 
-### セキュリティエンジニアリング
+### <img src="../assets/mascots/sophistec-growth-hub-badge.webp?v=3" height="56" align="absmiddle" alt=""> セキュリティエンジニアリング
 
 認証 · 認可 · OAuth 2.0 · JWT · RBAC · ABAC · APIキー ·
 シークレット管理 · TLS · 通信時暗号化 · 保存時暗号化 · 監査ログ ·
 レート制限 · 入力検証 · 最小権限 · セキュア API 設計 · セッションセキュリティ ·
 セキュリティヘッダー。
 
-### テスト & 品質エンジニアリング
+### <img src="../assets/mascots/sophistec-aivora-badge.webp?v=3" height="56" align="absmiddle" alt=""> テスト & 品質エンジニアリング
 
 単体テスト · 統合テスト · API テスト · E2E テスト · 回帰テスト ·
 自動 CI 検証 · Lint · 静的解析 · コードレビュー · ステージング環境 ·
 パフォーマンステスト · ドキュメント · 保守可能なアーキテクチャ。
 
 
-### プラットフォームエンジニアリング
+### <img src="../assets/mascots/sophistec-aureon-badge.webp?v=3" height="56" align="absmiddle" alt=""> プラットフォームエンジニアリング
 
 集中型ID · 組織 · テナント · チーム · ロール · 権限 · SSO ·
 プロダクトエンタイトルメント · サブスクリプションプラン · 課金 · 利用量追跡 ·
 クォータ · APIキー · プロビジョニング · 監査証跡 ·
 複数プロダクトへのアカウントアクセス。
 
-### その他のエンジニアリング領域
+### <img src="../assets/mascots/sophistec-c4c-badge.webp?v=3" height="56" align="absmiddle" alt=""> その他のエンジニアリング領域
 
 <table width="1260">
   <caption><img src="../assets/svg/table-width-spacer.svg?v=12" width="1260" height="1" alt=""></caption>
@@ -679,7 +1058,7 @@ Git ベースのワークフロー、CI/CD、プロセス管理、デプロイ�
   </tbody>
 </table>
 
-## エンジニアリング重点領域
+## <img src="../assets/mascots/sophistec-data-craft-badge.webp?v=3" height="56" align="absmiddle" alt=""> エンジニアリング重点領域
 
 <table width="1260">
   <caption><img src="../assets/svg/table-width-spacer.svg?v=12" width="1260" height="1" alt=""></caption>
@@ -697,7 +1076,9 @@ Git ベースのワークフロー、CI/CD、プロセス管理、デプロイ�
   </tbody>
 </table>
 
-## プロダクトアイデアから本番環境まで
+## <img src="../assets/mascots/sophistec-growth-hub-badge.webp?v=3" height="56" align="absmiddle" alt=""> プロダクトアイデアから本番環境まで
+
+<img src="../assets/mascots/sophistec-growth-hub-stand.webp?v=3" align="right" height="120" alt="Nova, the Sophistec Growth Hub mascot">
 
 Sophistec のテクノロジー開発は、デジタルプロダクトの完全な
 ライフサイクルを中心に設計されています。
@@ -709,7 +1090,9 @@ Sophistec のテクノロジー開発は、デジタルプロダクトの完全�
 これにより、テクノロジーを孤立したコードとしてではなく、
 プロダクト・運用・ビジネスがつながったシステムとして捉えられます。
 
-## 私たちのテクノロジー哲学
+## <img src="../assets/mascots/sophistec-academy-badge.webp?v=3" height="56" align="absmiddle" alt=""> 私たちのテクノロジー哲学
+
+<img src="../assets/mascots/sophistec-academy-stand.webp?v=3" align="right" height="120" alt="Sage, the Sophistec Academy mascot">
 
 > **人の創造力。AI による加速。実践的なインパクト。**
 
@@ -734,10 +1117,10 @@ AI は開発を加速し、反復作業を自動化し、知識へのアクセ�
 
 ---
 
-## Sophistec エンジニアリングループ
+## <img src="../assets/mascots/sophistec-omnichannel-badge.webp?v=3" height="56" align="absmiddle" alt=""> Sophistec エンジニアリングループ
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=18&pause=700&color=00A99D&center=true&vCenter=true&width=920&lines=%F0%9F%94%8E+%E5%95%8F%E9%A1%8C%E3%82%92%E7%99%BA%E8%A6%8B;%F0%9F%A7%AD+%E6%88%A6%E7%95%A5%E3%82%92%E5%AE%9A%E7%BE%A9;%F0%9F%8F%97%EF%B8%8F+%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%82%92%E8%A8%AD%E8%A8%88;%F0%9F%92%BB+%E3%83%97%E3%83%AD%E3%83%80%E3%82%AF%E3%83%88%E3%82%92%E6%A7%8B%E7%AF%89;%F0%9F%94%97+%E3%82%A8%E3%82%B3%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%82%92%E7%B5%B1%E5%90%88;%F0%9F%A4%96+AI%E3%81%A7%E8%87%AA%E5%8B%95%E5%8C%96;%F0%9F%9A%80+%E6%9C%AC%E7%95%AA%E3%81%B8%E3%83%87%E3%83%97%E3%83%AD%E3%82%A4;%F0%9F%93%88+%E8%A6%B3%E6%B8%AC%E3%83%BB%E5%AD%A6%E7%BF%92%E3%83%BB%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%AB" alt="Sophistec エンジニアリングループ">
+<img src="../assets/svg/motion/engineering-loop.ja.svg" width="634" alt="Sophistec エンジニアリングループ">
 </p>
 <div align="center">
 `発見` → `戦略` → `設計` → `構築` → `統合` →
@@ -749,19 +1132,21 @@ AI は開発を加速し、反復作業を自動化し、知識へのアクセ�
 
 ---
 
-## インターフェースからインテリジェンスへ
+## <img src="../assets/mascots/sophistec-aureon-badge.webp?v=3" height="56" align="absmiddle" alt=""> インターフェースからインテリジェンスへ
+
+<img src="../assets/mascots/sophistec-aureon-stand.webp?v=3" align="right" height="120" alt="Auro, the Sophistec Aureon mascot">
 
 Sophistec は、フロントエンド、バックエンド、インフラ、データ、AI を
 孤立した分野として扱うのではなく、テクノロジースタック全体を横断して
 機能するよう設計されています。
 
 <p align="center">
-  <img src="../assets/svg/interface-to-intelligence.svg?v=12" width="100%" alt="ユーザー体験からアプリケーション、インテリジェンス、データ、クラウドプラットフォーム、統合までを結ぶ6つのレイヤー">
+  <img src="../assets/svg/interface-to-intelligence.svg?v=13" width="100%" alt="ユーザー体験からアプリケーション、インテリジェンス、データ、クラウドプラットフォーム、統合までを結ぶ6つのレイヤー">
 </p>
 
 ---
 
-## アーキテクチャ原則
+## <img src="../assets/mascots/sophistec-edu-pro-badge.webp?v=3" height="56" align="absmiddle" alt=""> アーキテクチャ原則
 
 | 原則 | 適用方法 |
 | --- | --- |
@@ -776,10 +1161,10 @@ Sophistec は、フロントエンド、バックエンド、インフラ、デ�
 
 ---
 
-## AIネイティブ・プロダクトアーキテクチャ
+## <img src="../assets/mascots/sophistec-aivora-badge.webp?v=3" height="56" align="absmiddle" alt=""> AIネイティブ・プロダクトアーキテクチャ
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&size=17&pause=800&color=6D28D9&center=true&vCenter=true&width=900&lines=%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC+%E2%86%92+%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88+%E2%86%92+%E7%9F%A5%E8%AD%98+%E2%86%92+%E3%83%84%E3%83%BC%E3%83%AB+%E2%86%92+%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3;LLM+++RAG+++%E3%83%A1%E3%83%A2%E3%83%AA+++API+++%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%AD%E3%82%B8%E3%83%83%E3%82%AF;AI%E3%83%81%E3%83%A3%E3%83%83%E3%83%88%E3%81%8B%E3%82%89+AI+%E6%90%AD%E8%BC%89%E3%82%AA%E3%83%9A%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%B8" alt="Sophistec AIネイティブアーキテクチャ">
+<img src="../assets/svg/motion/ai-native.ja.svg" width="672" alt="Sophistec AIネイティブアーキテクチャ">
 </p>
 <p align="center"><img src="../assets/svg/intelligent-application-architecture.svg?v=13" width="100%" alt="AIエージェントをプライベート知識、データ、API、業務ツールへ接続するインテリジェントアプリケーションアーキテクチャ"></p>
 
@@ -789,7 +1174,7 @@ Sophistec は、フロントエンド、バックエンド、インフラ、デ�
 
 ---
 
-## デリバリーライフサイクル
+## <img src="../assets/mascots/sophistec-smart-rack-badge.webp?v=3" height="56" align="absmiddle" alt=""> デリバリーライフサイクル
 
 <p align="center">
   <img src="../assets/svg/delivery-lifecycle.svg?v=15" width="100%" alt="発見、戦略、アーキテクチャ、構築、検証、デプロイ、観測、スケールの8段階デリバリーライフサイクル">
@@ -802,7 +1187,9 @@ Sophistec は、フロントエンド、バックエンド、インフラ、デ�
 
 ---
 
-## 現実世界のシステムのために
+## <img src="../assets/mascots/sophistec-vendix-badge.webp?v=3" height="56" align="absmiddle" alt=""> 現実世界のシステムのために
+
+<img src="../assets/mascots/sophistec-vendix-stand.webp?v=3" align="right" height="120" alt="Vico, the Sophistec Vendix mascot">
 
 私たちのエンジニアリング機能は、複数のドメインが連携する必要のある
 プラットフォームで特に力を発揮します。
@@ -821,7 +1208,9 @@ Sophistec は、フロントエンド、バックエンド、インフラ、デ�
 
 ---
 
-## エンジニアリング成熟度
+## <img src="../assets/mascots/sophistec-edu-plus-badge.webp?v=3" height="56" align="absmiddle" alt=""> エンジニアリング成熟度
+
+<img src="../assets/mascots/sophistec-edu-plus-stand.webp?v=3" align="right" height="120" alt="Edo, the Sophistec Edu Plus mascot">
 
 プレミアムなプロダクトは、フレームワークだけでは定義されません。
 ソフトウェアがビジネスの基盤として利用できる状態かを判断するため、
@@ -838,7 +1227,9 @@ Sophistec は、フロントエンド、バックエンド、インフラ、デ�
 
 ---
 
-## 私たちの進め方
+## <img src="../assets/mascots/sophistec-service-hub-badge.webp?v=3" height="56" align="absmiddle" alt=""> 私たちの進め方
+
+<img src="../assets/mascots/sophistec-service-hub-stand.webp?v=3" align="right" height="120" alt="Sam, the Sophistec Service Hub mascot">
 
 > 私たちは、野心的なアイデアを「使えるもの」にします。
 
@@ -855,31 +1246,33 @@ Sophistec は、フロントエンド、バックエンド、インフラ、デ�
 -   **共に強くなる**: クライアント、パートナー、開発者、
     クリエイター、コミュニティと共に創ります。
 
-## エンジニアリングガバナンス & 運用成熟度
+## <img src="../assets/mascots/sophistec-medicore-badge.webp?v=3" height="56" align="absmiddle" alt=""> エンジニアリングガバナンス & 運用成熟度
+
+<img src="../assets/mascots/sophistec-medicore-stand.webp?v=3" align="right" height="120" alt="Marco, the Sophistec Medicore mascot">
 
 システムがビジネス上重要になるほど、エンジニアリング品質は実装だけでは決まりません。Sophistec は、システムの変更、リリース、サポート、ドキュメント化、継続的改善の方法も重視します。
 
-### API ライフサイクル & 開発者体験
+### <img src="../assets/mascots/sophistec-career-hub-badge.webp?v=3" height="56" align="absmiddle" alt=""> API ライフサイクル & 開発者体験
 <p align="center"><img src="../assets/svg/api-lifecycle.svg?v=12" width="100%" alt="API ライフサイクル"></p>
 
 契約ファースト設計 · OpenAPI / Swagger · バージョニング · 一貫した認証とエラー · 契約テスト · API 可観測性 · 開発者ドキュメント。
 
-### プロダクト学習ループ
+### <img src="../assets/mascots/sophistec-data-craft-badge.webp?v=3" height="56" align="absmiddle" alt=""> プロダクト学習ループ
 <p align="center"><img src="../assets/svg/product-feedback-loop.svg?v=12" width="100%" alt="プロダクト学習ループ"></p>
 
 エンジニアリングデリバリーをユーザーと成果へ接続します。問題を理解し、仮説を検証し、反復的にリリースし、実際の利用状況を観測し、証拠に基づいて改善します。
 
-### インシデント対応 & 信頼性
+### <img src="../assets/mascots/sophistec-denticon-badge.webp?v=3" height="56" align="absmiddle" alt=""> インシデント対応 & 信頼性
 <p align="center"><img src="../assets/svg/incident-response-loop.svg?v=12" width="100%" alt="インシデント対応ループ"></p>
 
 本番運用の成熟度には、検知、トリアージ、封じ込め、診断、復旧、レビュー、予防的改善が含まれます。
 
-### データガバナンス & ライフサイクル
+### <img src="../assets/mascots/sophistec-edu-plus-badge.webp?v=3" height="56" align="absmiddle" alt=""> データガバナンス & ライフサイクル
 <p align="center"><img src="../assets/svg/data-governance-lifecycle.svg?v=12" width="100%" alt="データガバナンスライフサイクル"></p>
 
 アーキテクチャでは、データの目的、分類、アクセス境界、保持、監査可能性、バックアップ／復旧、プライバシーを考慮した処理、安全な廃棄を扱います。
 
-## エンジニアリングとしてのドキュメント
+## <img src="../assets/mascots/sophistec-career-hub-badge.webp?v=3" height="56" align="absmiddle" alt=""> エンジニアリングとしてのドキュメント
 
 <table width="1200">
   <caption><img src="../assets/svg/table-width-spacer.svg?v=12" width="1200" height="1" alt=""></caption>
@@ -902,7 +1295,7 @@ Sophistec は、フロントエンド、バックエンド、インフラ、デ�
   </tbody>
 </table>
 
-## リポジトリ標準
+## <img src="../assets/mascots/sophistec-dev-house-badge.webp?v=3" height="56" align="absmiddle" alt=""> リポジトリ標準
 
 ```text
 repository/
@@ -927,28 +1320,34 @@ repository/
 
 `README` · `Architecture` · `API Docs` · `Tests` · `CI/CD` · `Security Policy` · `Contributing Guide` · `Changelog`
 
-## オープンソース & コラボレーション
+## <img src="../assets/mascots/sophistec-photo-walk-badge.webp?v=3" height="56" align="absmiddle" alt=""> オープンソース & コラボレーション
+
+<img src="../assets/mascots/sophistec-photo-walk-stand.webp?v=3" align="right" height="120" alt="Pace, the Sophistec Photo Walk mascot">
 
 適切な場合、Sophistec は GitHub を、再利用可能なライブラリや SDK、API サンプル、開発者ツール、選択したリファレンスアーキテクチャ、技術ドキュメント、コミュニティ貢献、エンジニアリング研究のための公開エンジニアリング基盤として活用できます。
 
 > **価値を生むところではオープンに構築する。非公開にすべきものは守る。どちらも意図を持って文書化する。**
 
-## エンジニアリングの信頼性
+## <img src="../assets/mascots/sophistec-key-trust-badge.webp?v=3" height="56" align="absmiddle" alt=""> エンジニアリングの信頼性
+
+<img src="../assets/mascots/sophistec-key-trust-stand.webp?v=3" align="right" height="120" alt="Kai, the Sophistec Key Trust mascot">
 
 技術的な信頼性は、バズワードではなく証拠から生まれるべきです。実際に動くプロダクト、明確なアーキテクチャ、保守されたリポジトリ、意味のあるリリース、自動テスト、文書化された API、セキュリティ実践、可観測なシステム、再現可能なデプロイ、慎重なエンジニアリング判断を重視します。
 
 **テクノロジースタックは「何を使えるか」を示し、プロダクトとエンジニアリング実践は「どのように構築するか」を示します。**
 
-## エンタープライズエンジニアリング & プラットフォーム方針
+## <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> エンタープライズエンジニアリング & プラットフォーム方針
+
+<img src="../assets/mascots/sophistec-global-stand.webp?v=3" align="right" height="120" alt="Vin, the Sophistec Global mascot">
 
 Sophistec エンジニアリングの次の段階は、プロダクトと技術の集合体から、**一貫したプラットフォーム、アーキテクチャフレームワーク、開発者エコシステム、運用モデル**へ進化することです。以下ではその方向性を示します。SDK や CLI などのロードマップ機能は、実装・サポートされた後にのみ一般提供として示すべきです。
 
-### Sophistec エンジニアリングフレームワーク
+### <img src="../assets/mascots/sophistec-edu-pro-badge.webp?v=3" height="56" align="absmiddle" alt=""> Sophistec エンジニアリングフレームワーク
 <p align="center"><img src="../assets/svg/engineering-framework.svg?v=12" width="100%" alt="Sophistec エンジニアリングフレームワーク"></p>
 
 私たちのフレームワークは、**プロダクト価値、アーキテクチャ、セキュリティ & 信頼、信頼性、パフォーマンス、運用卓越性、コスト効率、持続可能性 & 進化** の8つの柱で構成されます。
 
-### Sophistec エンタープライズプラットフォーム
+### <img src="../assets/mascots/sophistec-key-trust-badge.webp?v=3" height="56" align="absmiddle" alt=""> Sophistec エンタープライズプラットフォーム
 <p align="center"><img src="../assets/svg/enterprise-platform.svg?v=12" width="100%" alt="Sophistec エンタープライズプラットフォーム"></p>
 
 ```text
@@ -964,47 +1363,47 @@ Sophistec Platform
 
 共通機能はプロダクトドメインを支えつつ、各プロダクトが独立して進化できるようにします。
 
-### 拡張機能 & コネクターフレームワーク
+### <img src="../assets/mascots/sophistec-lumora-badge.webp?v=3" height="56" align="absmiddle" alt=""> 拡張機能 & コネクターフレームワーク
 <p align="center"><img src="../assets/svg/extension-framework.svg?v=12" width="100%" alt="拡張機能フレームワーク"></p>
 
 モジュール型の拡張モデルでは、**プロダクトコア、モジュール、拡張機能、コネクター、Webhook、カスタムワークフロー**を分離し、エンタープライズ向けカスタマイズをより制御しやすく、保守しやすくできます。
 
-### 開発者プラットフォーム
+### <img src="../assets/mascots/sophistec-market-craft-badge.webp?v=3" height="56" align="absmiddle" alt=""> 開発者プラットフォーム
 <p align="center"><img src="../assets/svg/developer-platform.svg?v=12" width="100%" alt="開発者プラットフォーム"></p>
 
 開発者プラットフォームの方向性には、**ドキュメント、API リファレンス、SDK、CLI ツール、サンドボックス環境、サンプル、スターターキット、Changelog、ステータス情報、統合ガイド**が含まれます。
 
-### 開発者ツール・ロードマップ
+### <img src="../assets/mascots/sophistec-medicore-badge.webp?v=3" height="56" align="absmiddle" alt=""> 開発者ツール・ロードマップ
 <p align="center"><img src="../assets/svg/developer-tooling-roadmap.svg?v=12" width="100%" alt="開発者ツールロードマップ"></p>
 
 将来的な対応候補には、JavaScript、Python、Go、PHP の SDK と Sophistec CLI が含まれます。これらは**ロードマップ上の構想**であり、別途公開・提供されるまでは現在の一般提供を意味しません。
 
-## 信頼性・継続性 & SRE
+## <img src="../assets/mascots/sophistec-denticon-badge.webp?v=3" height="56" align="absmiddle" alt=""> 信頼性・継続性 & SRE
 <p align="center"><img src="../assets/svg/reliability-sre-model.svg?v=12" width="100%" alt="信頼性 & SRE モデル"></p>
 
 エンタープライズ運用では、**SLI、SLO、SLA、可用性、レイテンシ、エラー率、RTO、RPO、災害復旧、バックアップ検証、フェイルオーバー、インシデント対応、事業継続性**を考慮します。
 
-## コスト & キャパシティエンジニアリング
+## <img src="../assets/mascots/sophistec-aureon-badge.webp?v=3" height="56" align="absmiddle" alt=""> コスト & キャパシティエンジニアリング
 <p align="center"><img src="../assets/svg/finops-lifecycle.svg?v=12" width="100%" alt="コスト & キャパシティエンジニアリング"></p>
 
 FinOps 指向のエンジニアリングは、**トラフィック、利用量計測、キャパシティ計画、コスト配賦、テナント／プロダクト単位のコスト、ライトサイジング、予測、最適化**を接続します。
 
-## サステナブルエンジニアリング
+## <img src="../assets/mascots/sophistec-dd-walk-badge.webp?v=3" height="56" align="absmiddle" alt=""> サステナブルエンジニアリング
 <p align="center"><img src="../assets/svg/sustainability-engineering.svg?v=12" width="100%" alt="サステナブルエンジニアリング"></p>
 
 エンジニアリングの持続可能性には、リソース効率、ライトサイジング、ワークロードスケジューリング、適切なデータ保持、効率的なストレージ、不要な計算処理の削減、長寿命なアーキテクチャが含まれます。
 
-## ビジネスプロセスアーキテクチャ
+## <img src="../assets/mascots/sophistec-optima-solutions-badge.webp?v=3" height="56" align="absmiddle" alt=""> ビジネスプロセスアーキテクチャ
 <p align="center"><img src="../assets/svg/business-process-architecture.svg?v=12" width="100%" alt="ビジネスプロセスアーキテクチャ"></p>
 
 Sophistec は、**財務、業務、営業、カスタマーサービス、医療、コマース、データ、インテリジェント自動化**にまたがるビジネスプロセスへテクノロジーを接続します。
 
-## 業界ソリューションマップ
+## <img src="../assets/mascots/sophistec-market-craft-badge.webp?v=3" height="56" align="absmiddle" alt=""> 業界ソリューションマップ
 <p align="center"><img src="../assets/svg/industry-solutions.svg?v=12" width="100%" alt="業界ソリューションマップ"></p>
 
 現在および隣接するソリューション領域には、**医療、コマース & 小売、プロフェッショナルサービス、教育、エンタープライズ運用、データ & 分析、越境デジタルビジネス**が含まれます。
 
-## Sophistec アーキテクチャセンター
+## <img src="../assets/mascots/sophistec-nexus-badge.webp?v=3" height="56" align="absmiddle" alt=""> Sophistec アーキテクチャセンター
 <p align="center"><img src="../assets/svg/architecture-center.svg?v=12" width="100%" alt="Sophistec アーキテクチャセンター"></p>
 
 Architecture Center は、再利用可能なエンジニアリングガイダンスを整理するためのナレッジモデルです。
@@ -1027,12 +1426,12 @@ architecture/
 └── runbooks/
 ```
 
-## アーキテクチャレビューフレームワーク
+## <img src="../assets/mascots/sophistec-edu-pro-badge.webp?v=3" height="56" align="absmiddle" alt=""> アーキテクチャレビューフレームワーク
 <p align="center"><img src="../assets/svg/architecture-review.svg?v=12" width="100%" alt="アーキテクチャレビューフレームワーク"></p>
 
 主要システムは、**プロダクト価値、アーキテクチャ、スケーラビリティ、セキュリティ、信頼性、パフォーマンス、可観測性、データ、統合、AI コントロール、コスト、保守性、災害復旧、ドキュメント**の観点からレビューできます。重要な判断は Architecture Decision Records（ADR）として記録するべきです。
 
-## エンタープライズアーキテクチャ・チェックリスト
+## <img src="../assets/mascots/sophistec-c4c-badge.webp?v=3" height="56" align="absmiddle" alt=""> エンタープライズアーキテクチャ・チェックリスト
 
 <table width="1200">
   <caption><img src="../assets/svg/table-width-spacer.svg?v=12" width="1200" height="1" alt=""></caption>
@@ -1060,13 +1459,15 @@ architecture/
 </table>
 
 
-## エンタープライズの信頼 & 保証
+## <img src="../assets/mascots/sophistec-key-trust-badge.webp?v=3" height="56" align="absmiddle" alt=""> エンタープライズの信頼 & 保証
+
+<img src="../assets/mascots/sophistec-key-trust-stand.webp?v=3" align="right" height="120" alt="Kai, the Sophistec Key Trust mascot">
 
 エンタープライズテクノロジーに必要なのは、機能の多さだけではありません。Sophistec の信頼モデルは、セキュリティ、プライバシー、信頼性、ガバナンス、コンプライアンス証跡、透明性を統合します。
 
 <p align="center"><img src="../assets/svg/enterprise-trust-model.svg?v=12" width="100%" alt="エンタープライズ信頼モデル"></p>
 
-### Trust Center の方向性
+### <img src="../assets/mascots/sophistec-nexus-badge.webp?v=3" height="56" align="absmiddle" alt=""> Trust Center の方向性
 
 <p align="center"><img src="../assets/svg/trust-center-model.svg?v=12" width="100%" alt="Trust Center 情報モデル"></p>
 
@@ -1083,7 +1484,7 @@ architecture/
 
 > Sophistec は、**コンプライアンスを考慮したアーキテクチャ**、**コンプライアンス準備状況**、独立機関によって検証された **認証** を明確に区別すべきです。実際に取得していない認証を主張してはなりません。
 
-## 責任ある AI フレームワーク
+## <img src="../assets/mascots/sophistec-aivora-badge.webp?v=3" height="56" align="absmiddle" alt=""> 責任ある AI フレームワーク
 
 <p align="center"><img src="../assets/svg/responsible-ai-lifecycle.svg?v=12" width="100%" alt="責任ある AI ライフサイクル"></p>
 
@@ -1100,7 +1501,7 @@ Sophistec の AI 方針は、以下の原則でガバナンスされるべきで
 - 利用不能なツール、不確実なコンテキスト、安全でないアクションへの **障害処理**。
 - AI が制御を密かに迂回することなく人を加速できる **責任ある自動化**。
 
-## プロダクト成熟度モデル
+## <img src="../assets/mascots/sophistec-growth-hub-badge.webp?v=3" height="56" align="absmiddle" alt=""> プロダクト成熟度モデル
 
 <p align="center"><img src="../assets/svg/product-maturity-lifecycle.svg?v=12" width="100%" alt="プロダクト成熟度ライフサイクル"></p>
 
@@ -1126,7 +1527,7 @@ Sophistec の AI 方針は、以下の原則でガバナンスされるべきで
 
 プロダクトリポジトリでは、すべてのプロジェクトを同じ本番成熟度に見せるのではなく、成熟度を明確に伝えるべきです。
 
-## API バージョニング & 非推奨化
+## <img src="../assets/mascots/sophistec-omnichannel-badge.webp?v=3" height="56" align="absmiddle" alt=""> API バージョニング & 非推奨化
 
 <p align="center"><img src="../assets/svg/api-version-lifecycle.svg?v=12" width="100%" alt="API バージョンライフサイクル"></p>
 
@@ -1142,7 +1543,7 @@ API の進化には、安定した契約、文書化されたバージョン、�
 - 合理的な範囲で互換性を維持する、
 - API を廃止する前に利用状況を確認する。
 
-## デプロイモデル
+## <img src="../assets/mascots/sophistec-smart-rack-badge.webp?v=3" height="56" align="absmiddle" alt=""> デプロイモデル
 
 <p align="center"><img src="../assets/svg/deployment-models.svg?v=12" width="100%" alt="デプロイモデル"></p>
 
@@ -1156,13 +1557,13 @@ API の進化には、安定した契約、文書化されたバージョン、�
 
 デプロイモデルの提供可否は、全プロダクト共通と仮定せず、プロダクトごとに明示するべきです。
 
-## リリース・保守・サポートライフサイクル
+## <img src="../assets/mascots/sophistec-service-hub-badge.webp?v=3" height="56" align="absmiddle" alt=""> リリース・保守・サポートライフサイクル
 
 <p align="center"><img src="../assets/svg/release-support-lifecycle.svg?v=12" width="100%" alt="リリース & サポートライフサイクル"></p>
 
 成熟したリリースプロセスは、開発、テスト、プレビューチャネル、一般提供、本番観測、保守、パッチ適用、必要に応じた長期サポートをつなぎます。
 
-## 統合カタログ
+## <img src="../assets/mascots/sophistec-c4c-badge.webp?v=3" height="56" align="absmiddle" alt=""> 統合カタログ
 
 <p align="center"><img src="../assets/svg/integration-catalog.svg?v=12" width="100%" alt="統合カタログ"></p>
 
@@ -1185,11 +1586,13 @@ Sophistec の統合エコシステムは、個別接続の寄せ集めではな�
 
 各本番コネクターには最終的に、所有権、バージョニング、認証、可観測性、エラー処理、リトライ動作、ドキュメント、サポート期待値を定義するべきです。
 
-## Sophistec Engineering を選ぶ理由
+## <img src="../assets/mascots/sophistec-founder-scape-badge.webp?v=3" height="56" align="absmiddle" alt=""> Sophistec Engineering を選ぶ理由
+
+<img src="../assets/mascots/sophistec-founder-scape-stand.webp?v=3" align="right" height="120" alt="Echo, the Founder Scape mascot">
 
 **戦略、プロダクト思考、エンジニアリング、データ、AI、インフラ、統合**を接続し、デジタルプロダクトを孤立したアプリケーションではなく、完全な業務システムとして設計します。
 
-### 最適化するもの
+### <img src="../assets/mascots/sophistec-omnichannel-badge.webp?v=3" height="56" align="absmiddle" alt=""> 最適化するもの
 
 - **明確さ**: アーキテクチャと所有権が理解しやすいこと。
 - **相互運用性**: 明確に定義されたインターフェースを通じてプロダクト同士が接続できること。
@@ -1199,13 +1602,15 @@ Sophistec の統合エコシステムは、個別接続の寄せ集めではな�
 - **インテリジェンス**: AI が信頼できるコンテキスト、制御されたツール、測定可能な目的を持つこと。
 - **進化**: 不要な全面書き換えなしに変化へ対応できること。
 
-## 私たちと一緒に構築する
+## <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> 私たちと一緒に構築する
+
+<img src="../assets/mascots/sophistec-global-stand.webp?v=3" align="right" height="120" alt="Vin, the Sophistec Global mascot">
 
 Sophistec は、**SaaS、エンタープライズソフトウェア、ヘルスケアテクノロジー、オムニチャネルシステム、AIエージェント、RAG、自動化、データプラットフォーム、統合、越境デジタルプロダクト**に関するコラボレーションに関心があります。
 
 プロダクト、エンジニアリング、パートナーシップ、エコシステムに関するご相談は、以下の連絡先をご利用ください。
 
-## お問い合わせ
+## <img src="../assets/mascots/sophistec-chill-mama-badge.webp?v=3" height="56" align="absmiddle" alt=""> お問い合わせ
 
 <div align="center">
 
@@ -1243,9 +1648,42 @@ Sophistec は、**SaaS、エンタープライズソフトウェア、ヘルス�
 
 ---
 
+<p align="center">
+  <img src="../assets/mascots/sophistec-global-stand.webp?v=3" height="72" alt="Vin">
+  <img src="../assets/mascots/sophistec-dev-house-stand.webp?v=3" height="72" alt="Dex">
+  <img src="../assets/mascots/sophistec-academy-stand.webp?v=3" height="72" alt="Sage">
+  <img src="../assets/mascots/sophistec-studio-stand.webp?v=3" height="72" alt="Lenz">
+  <img src="../assets/mascots/sophistec-growth-hub-stand.webp?v=3" height="72" alt="Nova">
+  <img src="../assets/mascots/sophistec-aivora-stand.webp?v=3" height="72" alt="Ivo">
+  <img src="../assets/mascots/sophistec-aureon-stand.webp?v=3" height="72" alt="Auro">
+  <img src="../assets/mascots/sophistec-c4c-stand.webp?v=3" height="72" alt="Cleo">
+  <img src="../assets/mascots/sophistec-career-hub-stand.webp?v=3" height="72" alt="Cara">
+  <img src="../assets/mascots/sophistec-data-craft-stand.webp?v=3" height="72" alt="Dara">
+  <img src="../assets/mascots/sophistec-denticon-stand.webp?v=3" height="72" alt="Dena">
+  <img src="../assets/mascots/sophistec-edu-plus-stand.webp?v=3" height="72" alt="Edo">
+  <img src="../assets/mascots/sophistec-edu-pro-stand.webp?v=3" height="72" alt="Sofi">
+  <img src="../assets/mascots/sophistec-key-trust-stand.webp?v=3" height="72" alt="Kai">
+  <img src="../assets/mascots/sophistec-lumora-stand.webp?v=3" height="72" alt="Lumi">
+  <img src="../assets/mascots/sophistec-market-craft-stand.webp?v=3" height="72" alt="Clara">
+  <img src="../assets/mascots/sophistec-medicore-stand.webp?v=3" height="72" alt="Marco">
+  <img src="../assets/mascots/sophistec-nexus-stand.webp?v=3" height="72" alt="Neo &amp; Nia">
+  <img src="../assets/mascots/sophistec-omnichannel-stand.webp?v=3" height="72" alt="Link">
+  <img src="../assets/mascots/sophistec-travier-stand.webp?v=3" height="72" alt="Tavi">
+  <img src="../assets/mascots/sophistec-optima-solutions-stand.webp?v=3" height="72" alt="Oliver">
+  <img src="../assets/mascots/sophistec-photo-walk-stand.webp?v=3" height="72" alt="Pace">
+  <img src="../assets/mascots/sophistec-service-hub-stand.webp?v=3" height="72" alt="Sam">
+  <img src="../assets/mascots/sophistec-smart-rack-stand.webp?v=3" height="72" alt="Rafi">
+  <img src="../assets/mascots/sophistec-vendix-stand.webp?v=3" height="72" alt="Vico">
+  <img src="../assets/mascots/sophistec-wander-lens-stand.webp?v=3" height="72" alt="Mira">
+  <img src="../assets/mascots/sophistec-founder-scape-stand.webp?v=3" height="72" alt="Echo">
+  <img src="../assets/mascots/sophistec-dd-walk-stand.webp?v=3" height="72" alt="Dash">
+  <img src="../assets/mascots/sophistec-chill-mama-stand.webp?v=3" height="72" alt="Nana">
+  <br><sub>The Sophistec Global Assistants</sub>
+</p>
+
 <div align="center">
 
-### 「未来を、一歩ずつ築く。」 🚀
+### <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> 「未来を、一歩ずつ築く。」 <img src="../assets/mascots/sophistec-dev-house-badge.webp?v=3" height="56" align="absmiddle" alt="">
 
 <br>
 
