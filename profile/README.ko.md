@@ -68,8 +68,8 @@
 | <img src="../assets/logos/main_studio_01.png" width="52" alt="Sophistec Studio logo"> | <img src="../assets/mascots/sophistec-studio-stand.webp?v=3" height="64" alt="Lenz, the Sophistec Studio mascot"><br><sub>Lenz</sub> | **Sophistec Studio** | 크리에이티브 기술, 사진, 영상 제작, 이벤트 기록, 브랜드 경험. | <a href="https://studio.sophistec.global/" target="_blank" rel="noopener noreferrer">자세히 보기</a> |
 | <img src="../assets/logos/main_growth_hub_01.png" width="52" alt="Sophistec Growth Hub logo"> | <img src="../assets/mascots/sophistec-growth-hub-stand.webp?v=3" height="64" alt="Nova, the Sophistec Growth Hub mascot"><br><sub>Nova</sub> | **Sophistec Growth Hub** | 전략적 마케팅, 홍보, 소셜 미디어, 브랜드 성장, 커뮤니티 참여. | <a href="https://growthhub.sophistec.global/" target="_blank" rel="noopener noreferrer">자세히 보기</a> |
 | <img src="../assets/logos/main_founder_scape_01.png" width="52" alt="Founder Scape logo"> | <img src="../assets/mascots/sophistec-founder-scape-stand.webp?v=3" height="64" alt="Echo, the Founder Scape mascot"><br><sub>Echo</sub> | **Founder Scape** | 비즈니스, 혁신, 리더십, 임팩트를 탐구하는 플랫폼 및 팟캐스트. | <a href="https://founderscape.sophistec.global/" target="_blank" rel="noopener noreferrer">자세히 보기</a> |
-| <img src="../assets/logos/main_dd_walk_01.png" width="52" alt="DD Walk logo"> | <img src="../assets/mascots/sophistec-dd-walk-stand.webp?v=3" height="64" alt="Dash, the DD Walk mascot"><br><sub>Dash</sub> | **DD Walk** | Sophistec 생태계 내 라이프스타일 및 발견 중심 플랫폼. | <a href="https://ddwalk.sophistec.global/" target="_blank" rel="noopener noreferrer">자세히 보기</a> |
-| <img src="../assets/logos/main_chill_mama_01.png" width="52" alt="Chill Mama logo"> | <img src="../assets/mascots/sophistec-chill-mama-stand.webp?v=3" height="64" alt="Nana, the Chill Mama mascot"><br><sub>Nana</sub> | **Chill Mama** | 커뮤니티 중심의 라이프스타일 브랜드. | <a href="https://chillmama.ca/" target="_blank" rel="noopener noreferrer">자세히 보기</a> |
+| <img src="../assets/logos/main_dd_walk_01.png" width="52" alt="DD Walk logo"> | <img src="../assets/mascots/sophistec-dd-walk-stand.webp?v=3" height="64" alt="Dash, the DD Walk mascot"><br><sub>Dash</sub> | **DD Walk** | 매일의 걸음을 DD Points로 바꿔 쿠폰과 할인으로 교환할 수 있는 iPhone·Android용 무료 걷기 앱. | <a href="https://ddwalk.sophistec.global/" target="_blank" rel="noopener noreferrer">자세히 보기</a> |
+| <img src="../assets/logos/main_chill_mama_01.png" width="52" alt="Chill Mama logo"> | <img src="../assets/mascots/sophistec-chill-mama-stand.webp?v=3" height="64" alt="Nana, the Chill Mama mascot"><br><sub>Nana</sub> | **Chill Mama** | 워킹맘을 위한 가사 지원. | <a href="https://chillmama.ca/" target="_blank" rel="noopener noreferrer">자세히 보기</a> |
 
 ## <img src="../assets/mascots/sophistec-optima-solutions-badge.webp?v=3" height="56" align="absmiddle" alt=""> 디지털 제품
 
@@ -258,18 +258,18 @@ Sophistec의 모든 브랜드에는 고유한 마스코트가 있습니다. 동�
       <b>▶ Pace 만나기</b><br><sub>Sophistec Photo Walk · 0:56</sub>
     </td>
     <td align="center" width="25%">
-      <a href="https://www.youtube.com/watch?v=ZLngH4aocqc" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-founder-scape.webp" width="100%" alt="Meet Echo: Sophistec Founder Scape in 60 Seconds"></a><br>
-      <b>▶ Echo 만나기</b><br><sub>Founder Scape · 1:04</sub>
+      <a href="https://www.youtube.com/watch?v=5d7GNFGB0rI" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-founder-scape.webp?v=2" width="100%" alt="Meet Echo: Founder Scape in 60 Seconds"></a><br>
+      <b>▶ Echo 만나기</b><br><sub>Founder Scape · 1:02</sub>
     </td>
     <td align="center" width="25%">
-      <a href="https://www.youtube.com/watch?v=VhEcX_Zq3p4" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-dd-walk.webp" width="100%" alt="Meet Dash: Sophistec DD Walk in 60 Seconds"></a><br>
-      <b>▶ Dash 만나기</b><br><sub>DD Walk · 1:03</sub>
+      <a href="https://www.youtube.com/watch?v=PA8_ee6yzT8" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-dd-walk.webp?v=2" width="100%" alt="Meet Dash: DD Walk in 60 Seconds"></a><br>
+      <b>▶ Dash 만나기</b><br><sub>DD Walk · 1:08</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="25%">
-      <a href="https://www.youtube.com/watch?v=lIAUNXHgxxw" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-chill-mama.webp" width="100%" alt="Meet Nana: Sophistec Chill Mama in 60 Seconds"></a><br>
-      <b>▶ Nana 만나기</b><br><sub>Chill Mama · 0:56</sub>
+      <a href="https://www.youtube.com/watch?v=QO7WF4nA9ME" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-chill-mama.webp?v=2" width="100%" alt="Meet Nana: Chill Mama in 60 Seconds"></a><br>
+      <b>▶ Nana 만나기</b><br><sub>Chill Mama · 0:53</sub>
     </td>
   </tr>
 </table>
@@ -280,7 +280,7 @@ Sophistec의 모든 브랜드에는 고유한 마스코트가 있습니다. 동�
 
 <table>
   <tr>
-    <td align="center" valign="bottom" width="16%"><a href="https://sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-global.webp?v=3" width="100%" alt="Sophistec Global building"></a><br><sub><b>Global</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-global.webp?v=4" width="100%" alt="Sophistec Global building"></a><br><sub><b>Global</b></sub></td>
     <td align="center" valign="bottom" width="16%"><a href="https://devhouse.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-dev-house.webp?v=3" width="100%" alt="Sophistec Dev House building"></a><br><sub><b>Dev House</b></sub></td>
     <td align="center" valign="bottom" width="16%"><a href="https://academy.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-academy.webp?v=3" width="100%" alt="Sophistec Academy building"></a><br><sub><b>Academy</b></sub></td>
     <td align="center" valign="bottom" width="16%"><a href="https://studio.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-studio.webp?v=3" width="100%" alt="Sophistec Studio building"></a><br><sub><b>Studio</b></sub></td>
@@ -399,9 +399,9 @@ Sophistec는 비즈니스 전략, 기술, 창의성, 성장, 교육, 커뮤니�
 
 <img src="../assets/mascots/sophistec-dd-walk-stand.webp?v=3" align="right" height="100" alt="Dash, the DD Walk mascot">
 
-`라이프스타일` `걷기` `그린 리빙` `탐험`
+`걷기` `피트니스` `리워드` `게이미피케이션`
 
-Sophistec 생태계 내 라이프스타일 및 발견 중심 플랫폼.
+매일의 걸음을 DD Points로 바꿔 쿠폰과 할인으로 교환할 수 있는 iPhone·Android용 무료 걷기 앱.
 
 ### <img src="../assets/logos/main_chill_mama_01.png" width="28" height="28" alt=""> Chill Mama
 
@@ -409,7 +409,7 @@ Sophistec 생태계 내 라이프스타일 및 발견 중심 플랫폼.
 
 `가사 지원` `워킹맘` `라이프스타일` `커뮤니티`
 
-커뮤니티 중심의 라이프스타일 브랜드.
+워킹맘을 위한 가사 지원.
 
 ### <img src="../assets/logos/main_optima_solutions_01.png" width="28" height="28" alt=""> Sophistec Optima Solutions
 

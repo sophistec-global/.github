@@ -68,8 +68,8 @@ We help founders, organizations, and communities turn ideas into practical solut
 | <img src="../assets/logos/main_studio_01.png" width="52" alt="Sophistec Studio logo"> | <img src="../assets/mascots/sophistec-studio-stand.webp?v=3" height="64" alt="Lenz, the Sophistec Studio mascot"><br><sub>Lenz</sub> | **Sophistec Studio** | Creative technology, photography, videography, event documentation, and brand experiences. | <a href="https://studio.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
 | <img src="../assets/logos/main_growth_hub_01.png" width="52" alt="Sophistec Growth Hub logo"> | <img src="../assets/mascots/sophistec-growth-hub-stand.webp?v=3" height="64" alt="Nova, the Sophistec Growth Hub mascot"><br><sub>Nova</sub> | **Sophistec Growth Hub** | Strategic marketing, public relations, social media, brand growth, and community engagement. | <a href="https://growthhub.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
 | <img src="../assets/logos/main_founder_scape_01.png" width="52" alt="Founder Scape logo"> | <img src="../assets/mascots/sophistec-founder-scape-stand.webp?v=3" height="64" alt="Echo, the Founder Scape mascot"><br><sub>Echo</sub> | **Founder Scape** | A platform and podcast exploring business, innovation, leadership, and impact. | <a href="https://founderscape.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
-| <img src="../assets/logos/main_dd_walk_01.png" width="52" alt="DD Walk logo"> | <img src="../assets/mascots/sophistec-dd-walk-stand.webp?v=3" height="64" alt="Dash, the DD Walk mascot"><br><sub>Dash</sub> | **DD Walk** | A lifestyle and discovery-focused platform under the Sophistec ecosystem. | <a href="https://ddwalk.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
-| <img src="../assets/logos/main_chill_mama_01.png" width="52" alt="Chill Mama logo"> | <img src="../assets/mascots/sophistec-chill-mama-stand.webp?v=3" height="64" alt="Nana, the Chill Mama mascot"><br><sub>Nana</sub> | **Chill Mama** | A community-focused lifestyle brand. | <a href="https://chillmama.ca/" target="_blank" rel="noopener noreferrer">Explore</a> |
+| <img src="../assets/logos/main_dd_walk_01.png" width="52" alt="DD Walk logo"> | <img src="../assets/mascots/sophistec-dd-walk-stand.webp?v=3" height="64" alt="Dash, the DD Walk mascot"><br><sub>Dash</sub> | **DD Walk** | A free walking app for iPhone and Android that turns daily steps into DD Points you can swap for vouchers and discounts. | <a href="https://ddwalk.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
+| <img src="../assets/logos/main_chill_mama_01.png" width="52" alt="Chill Mama logo"> | <img src="../assets/mascots/sophistec-chill-mama-stand.webp?v=3" height="64" alt="Nana, the Chill Mama mascot"><br><sub>Nana</sub> | **Chill Mama** | Household support for working moms. | <a href="https://chillmama.ca/" target="_blank" rel="noopener noreferrer">Explore</a> |
 
 ## <img src="../assets/mascots/sophistec-optima-solutions-badge.webp?v=3" height="56" align="absmiddle" alt=""> Our Digital Products
 
@@ -258,18 +258,18 @@ Every Sophistec brand has its own mascot. Click a video to meet them in about a 
       <b>▶ Meet Pace</b><br><sub>Sophistec Photo Walk · 0:56</sub>
     </td>
     <td align="center" width="25%">
-      <a href="https://www.youtube.com/watch?v=ZLngH4aocqc" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-founder-scape.webp" width="100%" alt="Meet Echo: Sophistec Founder Scape in 60 Seconds"></a><br>
-      <b>▶ Meet Echo</b><br><sub>Founder Scape · 1:04</sub>
+      <a href="https://www.youtube.com/watch?v=5d7GNFGB0rI" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-founder-scape.webp?v=2" width="100%" alt="Meet Echo: Founder Scape in 60 Seconds"></a><br>
+      <b>▶ Meet Echo</b><br><sub>Founder Scape · 1:02</sub>
     </td>
     <td align="center" width="25%">
-      <a href="https://www.youtube.com/watch?v=VhEcX_Zq3p4" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-dd-walk.webp" width="100%" alt="Meet Dash: Sophistec DD Walk in 60 Seconds"></a><br>
-      <b>▶ Meet Dash</b><br><sub>DD Walk · 1:03</sub>
+      <a href="https://www.youtube.com/watch?v=PA8_ee6yzT8" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-dd-walk.webp?v=2" width="100%" alt="Meet Dash: DD Walk in 60 Seconds"></a><br>
+      <b>▶ Meet Dash</b><br><sub>DD Walk · 1:08</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="25%">
-      <a href="https://www.youtube.com/watch?v=lIAUNXHgxxw" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-chill-mama.webp" width="100%" alt="Meet Nana: Sophistec Chill Mama in 60 Seconds"></a><br>
-      <b>▶ Meet Nana</b><br><sub>Chill Mama · 0:56</sub>
+      <a href="https://www.youtube.com/watch?v=QO7WF4nA9ME" target="_blank" rel="noopener noreferrer"><img src="../assets/intro/sophistec-chill-mama.webp?v=2" width="100%" alt="Meet Nana: Chill Mama in 60 Seconds"></a><br>
+      <b>▶ Meet Nana</b><br><sub>Chill Mama · 0:53</sub>
     </td>
   </tr>
 </table>
@@ -280,7 +280,7 @@ Every brand has its own building in our city. Click a building to visit it.
 
 <table>
   <tr>
-    <td align="center" valign="bottom" width="16%"><a href="https://sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-global.webp?v=3" width="100%" alt="Sophistec Global building"></a><br><sub><b>Global</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-global.webp?v=4" width="100%" alt="Sophistec Global building"></a><br><sub><b>Global</b></sub></td>
     <td align="center" valign="bottom" width="16%"><a href="https://devhouse.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-dev-house.webp?v=3" width="100%" alt="Sophistec Dev House building"></a><br><sub><b>Dev House</b></sub></td>
     <td align="center" valign="bottom" width="16%"><a href="https://academy.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-academy.webp?v=3" width="100%" alt="Sophistec Academy building"></a><br><sub><b>Academy</b></sub></td>
     <td align="center" valign="bottom" width="16%"><a href="https://studio.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-studio.webp?v=3" width="100%" alt="Sophistec Studio building"></a><br><sub><b>Studio</b></sub></td>
@@ -399,9 +399,9 @@ A platform and podcast exploring business, innovation, leadership, and impact.
 
 <img src="../assets/mascots/sophistec-dd-walk-stand.webp?v=3" align="right" height="100" alt="Dash, the DD Walk mascot">
 
-`Lifestyle` `Walking` `Green Living` `Discovery`
+`Walking` `Fitness` `Rewards` `Gamification`
 
-A lifestyle and discovery-focused platform under the Sophistec ecosystem.
+A free walking app for iPhone and Android that turns daily steps into DD Points you can swap for vouchers and discounts.
 
 ### <img src="../assets/logos/main_chill_mama_01.png" width="28" height="28" alt=""> Chill Mama
 
@@ -409,7 +409,7 @@ A lifestyle and discovery-focused platform under the Sophistec ecosystem.
 
 `Household Support` `Working Moms` `Lifestyle` `Community`
 
-A community-focused lifestyle brand.
+Household support for working moms.
 
 ### <img src="../assets/logos/main_optima_solutions_01.png" width="28" height="28" alt=""> Sophistec Optima Solutions
 
