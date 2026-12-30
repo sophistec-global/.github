@@ -5,11 +5,11 @@
 </p>
 
 <p align="center">
-  <img src="../assets/mascots/sophistec-dev-house-hi.webp" width="108" alt="Dex says hi">
-  <img src="../assets/mascots/sophistec-academy-hi.webp" width="108" alt="Sage says hi">
-  <img src="../assets/mascots/sophistec-global-hi.webp" width="150" alt="Vin says hi">
-  <img src="../assets/mascots/sophistec-studio-hi.webp" width="108" alt="Lenz says hi">
-  <img src="../assets/mascots/sophistec-growth-hub-hi.webp" width="108" alt="Nova says hi">
+  <img src="../assets/mascots/sophistec-dev-house-hi.webp?v=2" width="108" alt="Dex says hi">
+  <img src="../assets/mascots/sophistec-academy-hi.webp?v=2" width="108" alt="Sage says hi">
+  <img src="../assets/mascots/sophistec-global-hi.webp?v=2" width="150" alt="Vin says hi">
+  <img src="../assets/mascots/sophistec-studio-hi.webp?v=2" width="108" alt="Lenz says hi">
+  <img src="../assets/mascots/sophistec-growth-hub-hi.webp?v=2" width="108" alt="Nova says hi">
 </p>
 
 <p align="center">
@@ -45,9 +45,9 @@
 
 ---
 
-## <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> We Build What Helps People and Businesses Move Forward.
+## <img src="../assets/mascots/sophistec-global-badge.webp?v=4" height="56" align="absmiddle" alt=""> We Build What Helps People and Businesses Move Forward.
 
-<img src="../assets/mascots/sophistec-global-stand.webp?v=3" align="right" height="120" alt="Vin, the Sophistec Global mascot">
+<img src="../assets/mascots/sophistec-global-stand.webp?v=4" align="right" height="120" alt="Vin, the Sophistec Global mascot">
 
 **Sophistec Global** is a multi-disciplinary ecosystem that brings together business strategy, software development, SaaS products, creative media, education, and communities.
 
@@ -58,83 +58,83 @@ We help founders, organizations, and communities turn ideas into practical solut
   <img src="../assets/svg/motion/strategy-to-growth.en.svg" width="608" alt="Strategy to growth workflow">
 </p>
 
-## <img src="../assets/mascots/sophistec-dev-house-badge.webp?v=3" height="56" align="absmiddle" alt=""> Our Companies & Brands
+## <img src="../assets/mascots/sophistec-dev-house-badge.webp?v=4" height="56" align="absmiddle" alt=""> Our Companies & Brands
 
 | Logo | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Mascot&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Brand | What It Does | Explore |
 | :---: | :---: | --- | --- | --- |
-| <img src="../assets/logos/main_sophistec_global_01.png" width="52" alt="Sophistec Global logo"> | <img src="../assets/mascots/sophistec-global-stand.webp?v=3" height="64" alt="Vin, the Sophistec Global mascot"><br><sub>Vin</sub> | **Sophistec Global** | Indonesia market-entry consulting, company incorporation, Employer of Record (EOR), local hiring support, investment facilitation, and cross-border business expansion. | <a href="https://sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
-| <img src="../assets/logos/main_dev_house_01.png" width="52" alt="Sophistec Dev House logo"> | <img src="../assets/mascots/sophistec-dev-house-stand.webp?v=3" height="64" alt="Dex, the Sophistec Dev House mascot"><br><sub>Dex</sub> | **Sophistec Dev House** | Custom software development, mobile apps, API integration, AI, automation, cloud, data, UI/UX, and tech teams. | <a href="https://devhouse.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
-| <img src="../assets/logos/main_academy_01.png" width="52" alt="Sophistec Academy logo"> | <img src="../assets/mascots/sophistec-academy-stand.webp?v=3" height="64" alt="Sage, the Sophistec Academy mascot"><br><sub>Sage</sub> | **Sophistec Academy** | Learning, executive training, founder education, and knowledge-sharing programs. | <a href="https://academy.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
-| <img src="../assets/logos/main_studio_01.png" width="52" alt="Sophistec Studio logo"> | <img src="../assets/mascots/sophistec-studio-stand.webp?v=3" height="64" alt="Lenz, the Sophistec Studio mascot"><br><sub>Lenz</sub> | **Sophistec Studio** | Creative technology, photography, videography, event documentation, and brand experiences. | <a href="https://studio.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
-| <img src="../assets/logos/main_growth_hub_01.png" width="52" alt="Sophistec Growth Hub logo"> | <img src="../assets/mascots/sophistec-growth-hub-stand.webp?v=3" height="64" alt="Nova, the Sophistec Growth Hub mascot"><br><sub>Nova</sub> | **Sophistec Growth Hub** | Strategic marketing, public relations, social media, brand growth, and community engagement. | <a href="https://growthhub.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
-| <img src="../assets/logos/main_founder_scape_01.png" width="52" alt="Founder Scape logo"> | <img src="../assets/mascots/sophistec-founder-scape-stand.webp?v=3" height="64" alt="Echo, the Founder Scape mascot"><br><sub>Echo</sub> | **Founder Scape** | A platform and podcast exploring business, innovation, leadership, and impact. | <a href="https://founderscape.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
-| <img src="../assets/logos/main_dd_walk_01.png" width="52" alt="DD Walk logo"> | <img src="../assets/mascots/sophistec-dd-walk-stand.webp?v=3" height="64" alt="Dash, the DD Walk mascot"><br><sub>Dash</sub> | **DD Walk** | A free walking app for iPhone and Android that turns daily steps into DD Points you can swap for vouchers and discounts. | <a href="https://ddwalk.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
-| <img src="../assets/logos/main_chill_mama_01.png" width="52" alt="Chill Mama logo"> | <img src="../assets/mascots/sophistec-chill-mama-stand.webp?v=3" height="64" alt="Nana, the Chill Mama mascot"><br><sub>Nana</sub> | **Chill Mama** | Household support for working moms. | <a href="https://chillmama.ca/" target="_blank" rel="noopener noreferrer">Explore</a> |
+| <img src="../assets/logos/main_sophistec_global_01.png?v=2" width="52" alt="Sophistec Global logo"> | <img src="../assets/mascots/sophistec-global-stand.webp?v=4" height="64" alt="Vin, the Sophistec Global mascot"><br><sub>Vin</sub> | **Sophistec Global** | Indonesia market-entry consulting, company incorporation, Employer of Record (EOR), local hiring support, investment facilitation, and cross-border business expansion. | <a href="https://sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
+| <img src="../assets/logos/main_dev_house_01.png?v=2" width="52" alt="Sophistec Dev House logo"> | <img src="../assets/mascots/sophistec-dev-house-stand.webp?v=4" height="64" alt="Dex, the Sophistec Dev House mascot"><br><sub>Dex</sub> | **Sophistec Dev House** | Custom software development, mobile apps, API integration, AI, automation, cloud, data, UI/UX, and tech teams. | <a href="https://devhouse.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
+| <img src="../assets/logos/main_academy_01.png?v=2" width="52" alt="Sophistec Academy logo"> | <img src="../assets/mascots/sophistec-academy-stand.webp?v=4" height="64" alt="Sage, the Sophistec Academy mascot"><br><sub>Sage</sub> | **Sophistec Academy** | Learning, executive training, founder education, and knowledge-sharing programs. | <a href="https://academy.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
+| <img src="../assets/logos/main_studio_01.png?v=2" width="52" alt="Sophistec Studio logo"> | <img src="../assets/mascots/sophistec-studio-stand.webp?v=4" height="64" alt="Lenz, the Sophistec Studio mascot"><br><sub>Lenz</sub> | **Sophistec Studio** | Creative technology, photography, videography, event documentation, and brand experiences. | <a href="https://studio.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
+| <img src="../assets/logos/main_growth_hub_01.png?v=2" width="52" alt="Sophistec Growth Hub logo"> | <img src="../assets/mascots/sophistec-growth-hub-stand.webp?v=4" height="64" alt="Nova, the Sophistec Growth Hub mascot"><br><sub>Nova</sub> | **Sophistec Growth Hub** | Strategic marketing, public relations, social media, brand growth, and community engagement. | <a href="https://growthhub.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
+| <img src="../assets/logos/main_founder_scape_01.png?v=2" width="52" alt="Founder Scape logo"> | <img src="../assets/mascots/sophistec-founder-scape-stand.webp?v=4" height="64" alt="Echo, the Founder Scape mascot"><br><sub>Echo</sub> | **Founder Scape** | A platform and podcast exploring business, innovation, leadership, and impact. | <a href="https://founderscape.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
+| <img src="../assets/logos/main_dd_walk_01.png?v=2" width="52" alt="DD Walk logo"> | <img src="../assets/mascots/sophistec-dd-walk-stand.webp?v=4" height="64" alt="Dash, the DD Walk mascot"><br><sub>Dash</sub> | **DD Walk** | A free walking app for iPhone and Android that turns daily steps into DD Points you can swap for vouchers and discounts. | <a href="https://ddwalk.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
+| <img src="../assets/logos/main_chill_mama_01.png?v=2" width="52" alt="Chill Mama logo"> | <img src="../assets/mascots/sophistec-chill-mama-stand.webp?v=4" height="64" alt="Nana, the Chill Mama mascot"><br><sub>Nana</sub> | **Chill Mama** | Household support for working moms. | <a href="https://chillmama.ca/" target="_blank" rel="noopener noreferrer">Explore</a> |
 
-## <img src="../assets/mascots/sophistec-optima-solutions-badge.webp?v=3" height="56" align="absmiddle" alt=""> Our Digital Products
+## <img src="../assets/mascots/sophistec-optima-solutions-badge.webp?v=4" height="56" align="absmiddle" alt=""> Our Digital Products
 
 | Logo | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Mascot&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Product | Focus | Explore |
 | :---: | :---: | --- | --- | --- |
-| <img src="../assets/logos/main_optima_solutions_01.png" width="52" alt="Sophistec Optima Solutions logo"> | <img src="../assets/mascots/sophistec-optima-solutions-stand.webp?v=3" height="64" alt="Oliver, the Sophistec Optima Solutions mascot"><br><sub>Oliver</sub> | **Sophistec Optima Solutions** | Business optimization and digital solutions for organizations. | <a href="https://optimasolutions.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
-| <img src="../assets/logos/main_aivora_01.png" width="52" alt="Sophistec Aivora logo"> | <img src="../assets/mascots/sophistec-aivora-stand.webp?v=3" height="64" alt="Ivo, the Sophistec Aivora mascot"><br><sub>Ivo</sub> | **Sophistec Aivora** | AI agent platform for intelligent assistance, workflow orchestration, and business automation. | <a href="https://aivora.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
-| <img src="../assets/logos/main_aureon_01.png" width="52" alt="Sophistec Aureon logo"> | <img src="../assets/mascots/sophistec-aureon-stand.webp?v=3" height="64" alt="Auro, the Sophistec Aureon mascot"><br><sub>Auro</sub> | **Sophistec Aureon** | Premium AI tokens on demand: one API key for many AI models, a shared credit wallet, model routing, and budget and usage controls. | <a href="https://aureon.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
-| <img src="../assets/logos/main_data_craft_01.png" width="52" alt="Sophistec Data Craft logo"> | <img src="../assets/mascots/sophistec-data-craft-stand.webp?v=3" height="64" alt="Dara, the Sophistec Data Craft mascot"><br><sub>Dara</sub> | **Sophistec Data Craft** | Data-oriented solutions, analytics, and digital intelligence. | <a href="https://datacraft.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
-| <img src="../assets/logos/main_c4c_01.png" width="52" alt="Sophistec C4C logo"> | <img src="../assets/mascots/sophistec-c4c-stand.webp?v=3" height="64" alt="Cleo, the Sophistec C4C mascot"><br><sub>Cleo</sub> | **Sophistec C4C** | A dedicated platform within the Sophistec ecosystem. | <a href="https://c4c.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
-| <img src="../assets/logos/main_omnichannel_01.png" width="52" alt="Sophistec Omnichannel logo"> | <img src="../assets/mascots/sophistec-omnichannel-stand.webp?v=3" height="64" alt="Link, the Sophistec Omnichannel mascot"><br><sub>Link</sub> | **Sophistec Omnichannel** | Unified commerce operations with marketplace, logistics, payment, and sales-channel integration. | <a href="https://omnichannel.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
-| <img src="../assets/logos/main_travier_01.png" width="52" alt="Sophistec Travier logo"> | <img src="../assets/mascots/sophistec-travier-stand.webp?v=3" height="64" alt="Tavi, the Sophistec Travier mascot"><br><sub>Tavi</sub> | **Sophistec Travier** | OTA channel manager for hotels, villas, and multi-property operators: one calendar that syncs availability, rates, and bookings across every channel. | <a href="https://devhouse.sophistec.global/products/" target="_blank" rel="noopener noreferrer">Explore</a> |
-| <img src="../assets/logos/main_market_craft_01.png" width="52" alt="Sophistec Market Craft logo"> | <img src="../assets/mascots/sophistec-market-craft-stand.webp?v=3" height="64" alt="Clara, the Sophistec Market Craft mascot"><br><sub>Clara</sub> | **Sophistec Market Craft** | Digital growth, marketing, and market-facing solutions. | <a href="https://marketcraft.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
-| <img src="../assets/logos/main_vendix_01.png" width="52" alt="Sophistec Vendix logo"> | <img src="../assets/mascots/sophistec-vendix-stand.webp?v=3" height="64" alt="Vico, the Sophistec Vendix mascot"><br><sub>Vico</sub> | **Sophistec Vendix** | Connected vending-machine platform for inventory, payments, telemetry, and operational management. | <a href="https://vendix.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
-| <img src="../assets/logos/main_smart_rack_01.png" width="52" alt="Sophistec Smart Rack logo"> | <img src="../assets/mascots/sophistec-smart-rack-stand.webp?v=3" height="64" alt="Rafi, the Sophistec Smart Rack mascot"><br><sub>Rafi</sub> | **Sophistec Smart Rack** | Smart operational and rack-management solutions. | <a href="https://smartrack.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
-| <img src="../assets/logos/main_service_hub_01.png" width="52" alt="Sophistec Service Hub logo"> | <img src="../assets/mascots/sophistec-service-hub-stand.webp?v=3" height="64" alt="Sam, the Sophistec Service Hub mascot"><br><sub>Sam</sub> | **Sophistec Service Hub** | Centralized support and service-management solutions. | <a href="https://servicehub.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
-| <img src="../assets/logos/main_medicore_01.png" width="52" alt="Sophistec Medicore logo"> | <img src="../assets/mascots/sophistec-medicore-stand.webp?v=3" height="64" alt="Marco, the Sophistec Medicore mascot"><br><sub>Marco</sub> | **Sophistec Medicore** | Connected healthcare management for hospitals, clinics, pharmacies, laboratories, and radiology. | <a href="https://medicore.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
-| <img src="../assets/logos/main_denticon_01.png" width="52" alt="Sophistec Denticon logo"> | <img src="../assets/mascots/sophistec-denticon-stand.webp?v=3" height="64" alt="Dena, the Sophistec Denticon mascot"><br><sub>Dena</sub> | **Sophistec Denticon** | Digital solutions for dental practices and oral-health operations. | <a href="https://denticon.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
-| <img src="../assets/logos/main_key_trust_01.png" width="52" alt="Sophistec Key Trust logo"> | <img src="../assets/mascots/sophistec-key-trust-stand.webp?v=3" height="64" alt="Kai, the Sophistec Key Trust mascot"><br><sub>Kai</sub> | **Sophistec Key Trust** | Hardware-rooted device identity and security using **Physical Unclonable Function (PUF)** technology and **FIDO2** authentication, designed to secure every identity at its root. | <a href="https://keytrust.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
-| <img src="../assets/logos/main_lumora_01.png" width="52" alt="Sophistec Lumora logo"> | <img src="../assets/mascots/sophistec-lumora-stand.webp?v=3" height="64" alt="Lumi, the Sophistec Lumora mascot"><br><sub>Lumi</sub> | **Sophistec Lumora** | A modern photobooth platform for on-site photo experiences, roaming or mingle photography, branded event frames, instant sharing, and virtual greetings. | <a href="https://lumora.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
-| <img src="../assets/logos/main_nexus_01.png" width="52" alt="Sophistec Nexus logo"> | <img src="../assets/mascots/sophistec-nexus-stand.webp?v=3" height="64" alt="Neo &amp; Nia, the Sophistec Nexus mascot"><br><sub>Neo &amp; Nia</sub> | **Sophistec Nexus** | A living digital twin of your organization, with virtual offices and branches, team and role maps, process ownership, and a live view of work and data. | <a href="https://nexus.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
-| <img src="../assets/logos/main_career_hub_01.png" width="52" alt="Sophistec Career Hub logo"> | <img src="../assets/mascots/sophistec-career-hub-stand.webp?v=3" height="64" alt="Cara, the Sophistec Career Hub mascot"><br><sub>Cara</sub> | **Sophistec Career Hub** | Career and talent-development platform. | <a href="https://careerhub.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
-| <img src="../assets/logos/main_edu_pro_01.png" width="52" alt="Sophistec Edu Pro logo"> | <img src="../assets/mascots/sophistec-edu-pro-stand.webp?v=3" height="64" alt="Sofi, the Sophistec Edu Pro mascot"><br><sub>Sofi</sub> | **Sophistec Edu Pro** | Professional education and learning solutions. | <a href="https://edupro.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
-| <img src="../assets/logos/main_edu_plus_01.png" width="52" alt="Sophistec Edu Plus logo"> | <img src="../assets/mascots/sophistec-edu-plus-stand.webp?v=3" height="64" alt="Edo, the Sophistec Edu Plus mascot"><br><sub>Edo</sub> | **Sophistec Edu Plus** | Accessible education and learning solutions for wider communities. | <a href="https://eduplus.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
+| <img src="../assets/logos/main_optima_solutions_01.png?v=2" width="52" alt="Sophistec Optima Solutions logo"> | <img src="../assets/mascots/sophistec-optima-solutions-stand.webp?v=4" height="64" alt="Oliver, the Sophistec Optima Solutions mascot"><br><sub>Oliver</sub> | **Sophistec Optima Solutions** | Business optimization and digital solutions for organizations. | <a href="https://optimasolutions.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
+| <img src="../assets/logos/main_aivora_01.png?v=2" width="52" alt="Sophistec Aivora logo"> | <img src="../assets/mascots/sophistec-aivora-stand.webp?v=4" height="64" alt="Ivo, the Sophistec Aivora mascot"><br><sub>Ivo</sub> | **Sophistec Aivora** | AI agent platform for intelligent assistance, workflow orchestration, and business automation. | <a href="https://aivora.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
+| <img src="../assets/logos/main_aureon_01.png?v=2" width="52" alt="Sophistec Aureon logo"> | <img src="../assets/mascots/sophistec-aureon-stand.webp?v=4" height="64" alt="Auro, the Sophistec Aureon mascot"><br><sub>Auro</sub> | **Sophistec Aureon** | Premium AI tokens on demand: one API key for many AI models, a shared credit wallet, model routing, and budget and usage controls. | <a href="https://aureon.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
+| <img src="../assets/logos/main_data_craft_01.png?v=2" width="52" alt="Sophistec Data Craft logo"> | <img src="../assets/mascots/sophistec-data-craft-stand.webp?v=4" height="64" alt="Dara, the Sophistec Data Craft mascot"><br><sub>Dara</sub> | **Sophistec Data Craft** | Data-oriented solutions, analytics, and digital intelligence. | <a href="https://datacraft.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
+| <img src="../assets/logos/main_c4c_01.png?v=2" width="52" alt="Sophistec C4C logo"> | <img src="../assets/mascots/sophistec-c4c-stand.webp?v=4" height="64" alt="Cleo, the Sophistec C4C mascot"><br><sub>Cleo</sub> | **Sophistec C4C** | A dedicated platform within the Sophistec ecosystem. | <a href="https://c4c.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
+| <img src="../assets/logos/main_omnichannel_01.png?v=2" width="52" alt="Sophistec Omnichannel logo"> | <img src="../assets/mascots/sophistec-omnichannel-stand.webp?v=4" height="64" alt="Link, the Sophistec Omnichannel mascot"><br><sub>Link</sub> | **Sophistec Omnichannel** | Unified commerce operations with marketplace, logistics, payment, and sales-channel integration. | <a href="https://omnichannel.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
+| <img src="../assets/logos/main_travier_01.png?v=2" width="52" alt="Sophistec Travier logo"> | <img src="../assets/mascots/sophistec-travier-stand.webp?v=4" height="64" alt="Tavi, the Sophistec Travier mascot"><br><sub>Tavi</sub> | **Sophistec Travier** | OTA channel manager for hotels, villas, and multi-property operators: one calendar that syncs availability, rates, and bookings across every channel. | <a href="https://devhouse.sophistec.global/products/" target="_blank" rel="noopener noreferrer">Explore</a> |
+| <img src="../assets/logos/main_market_craft_01.png?v=2" width="52" alt="Sophistec Market Craft logo"> | <img src="../assets/mascots/sophistec-market-craft-stand.webp?v=4" height="64" alt="Clara, the Sophistec Market Craft mascot"><br><sub>Clara</sub> | **Sophistec Market Craft** | Digital growth, marketing, and market-facing solutions. | <a href="https://marketcraft.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
+| <img src="../assets/logos/main_vendix_01.png?v=2" width="52" alt="Sophistec Vendix logo"> | <img src="../assets/mascots/sophistec-vendix-stand.webp?v=4" height="64" alt="Vico, the Sophistec Vendix mascot"><br><sub>Vico</sub> | **Sophistec Vendix** | Connected vending-machine platform for inventory, payments, telemetry, and operational management. | <a href="https://vendix.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
+| <img src="../assets/logos/main_smart_rack_01.png?v=2" width="52" alt="Sophistec Smart Rack logo"> | <img src="../assets/mascots/sophistec-smart-rack-stand.webp?v=4" height="64" alt="Rafi, the Sophistec Smart Rack mascot"><br><sub>Rafi</sub> | **Sophistec Smart Rack** | Smart operational and rack-management solutions. | <a href="https://smartrack.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
+| <img src="../assets/logos/main_service_hub_01.png?v=2" width="52" alt="Sophistec Service Hub logo"> | <img src="../assets/mascots/sophistec-service-hub-stand.webp?v=4" height="64" alt="Sam, the Sophistec Service Hub mascot"><br><sub>Sam</sub> | **Sophistec Service Hub** | Centralized support and service-management solutions. | <a href="https://servicehub.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
+| <img src="../assets/logos/main_medicore_01.png?v=2" width="52" alt="Sophistec Medicore logo"> | <img src="../assets/mascots/sophistec-medicore-stand.webp?v=4" height="64" alt="Marco, the Sophistec Medicore mascot"><br><sub>Marco</sub> | **Sophistec Medicore** | Connected healthcare management for hospitals, clinics, pharmacies, laboratories, and radiology. | <a href="https://medicore.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
+| <img src="../assets/logos/main_denticon_01.png?v=2" width="52" alt="Sophistec Denticon logo"> | <img src="../assets/mascots/sophistec-denticon-stand.webp?v=4" height="64" alt="Dena, the Sophistec Denticon mascot"><br><sub>Dena</sub> | **Sophistec Denticon** | Digital solutions for dental practices and oral-health operations. | <a href="https://denticon.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
+| <img src="../assets/logos/main_key_trust_01.png?v=2" width="52" alt="Sophistec Key Trust logo"> | <img src="../assets/mascots/sophistec-key-trust-stand.webp?v=4" height="64" alt="Kai, the Sophistec Key Trust mascot"><br><sub>Kai</sub> | **Sophistec Key Trust** | Hardware-rooted device identity and security using **Physical Unclonable Function (PUF)** technology and **FIDO2** authentication, designed to secure every identity at its root. | <a href="https://keytrust.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
+| <img src="../assets/logos/main_lumora_01.png?v=2" width="52" alt="Sophistec Lumora logo"> | <img src="../assets/mascots/sophistec-lumora-stand.webp?v=4" height="64" alt="Lumi, the Sophistec Lumora mascot"><br><sub>Lumi</sub> | **Sophistec Lumora** | A modern photobooth platform for on-site photo experiences, roaming or mingle photography, branded event frames, instant sharing, and virtual greetings. | <a href="https://lumora.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
+| <img src="../assets/logos/main_nexus_01.png?v=2" width="52" alt="Sophistec Nexus logo"> | <img src="../assets/mascots/sophistec-nexus-stand.webp?v=4" height="64" alt="Neo &amp; Nia, the Sophistec Nexus mascot"><br><sub>Neo &amp; Nia</sub> | **Sophistec Nexus** | A living digital twin of your organization, with virtual offices and branches, team and role maps, process ownership, and a live view of work and data. | <a href="https://nexus.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
+| <img src="../assets/logos/main_career_hub_01.png?v=2" width="52" alt="Sophistec Career Hub logo"> | <img src="../assets/mascots/sophistec-career-hub-stand.webp?v=4" height="64" alt="Cara, the Sophistec Career Hub mascot"><br><sub>Cara</sub> | **Sophistec Career Hub** | Career and talent-development platform. | <a href="https://careerhub.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
+| <img src="../assets/logos/main_edu_pro_01.png?v=2" width="52" alt="Sophistec Edu Pro logo"> | <img src="../assets/mascots/sophistec-edu-pro-stand.webp?v=4" height="64" alt="Sofi, the Sophistec Edu Pro mascot"><br><sub>Sofi</sub> | **Sophistec Edu Pro** | Professional education and learning solutions. | <a href="https://edupro.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
+| <img src="../assets/logos/main_edu_plus_01.png?v=2" width="52" alt="Sophistec Edu Plus logo"> | <img src="../assets/mascots/sophistec-edu-plus-stand.webp?v=4" height="64" alt="Edo, the Sophistec Edu Plus mascot"><br><sub>Edo</sub> | **Sophistec Edu Plus** | Accessible education and learning solutions for wider communities. | <a href="https://eduplus.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
 
-## <img src="../assets/mascots/sophistec-wander-lens-badge.webp?v=3" height="56" align="absmiddle" alt=""> Communities
+## <img src="../assets/mascots/sophistec-wander-lens-badge.webp?v=4" height="56" align="absmiddle" alt=""> Communities
 
 | Logo | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Mascot&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Community | Purpose | Explore |
 | :---: | :---: | --- | --- | --- |
-| <img src="../assets/logos/main_wander_lens_01.png" width="52" alt="Sophistec Wander Lens logo"> | <img src="../assets/mascots/sophistec-wander-lens-stand.webp?v=3" height="64" alt="Mira, the Sophistec Wander Lens mascot"><br><sub>Mira</sub> | **Sophistec Wander Lens** | A community for people who explore, document, and experience the world through visual storytelling. | <a href="https://wanderlens.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
-| <img src="../assets/logos/main_photo_walk_01.png" width="52" alt="Sophistec Photo Walk logo"> | <img src="../assets/mascots/sophistec-photo-walk-stand.webp?v=3" height="64" alt="Pace, the Sophistec Photo Walk mascot"><br><sub>Pace</sub> | **Sophistec Photo Walk** | A photography community that creates opportunities to learn, connect, and explore together. | <a href="https://photowalk.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
-| <img src="../assets/logos/main_nasa_space_apps_01.png" width="52" alt="NASA Space Apps Challenge logo"> | <img src="../assets/mascots/sophistec-global-stand.webp?v=3" height="64" alt="Vin, the Sophistec Global mascot"><br><sub>Vin</sub> | **NASA Space Apps Challenge Indonesia** | A global innovation community and local program connecting people who use open data to solve real-world challenges. | <a href="https://nasaspaceappsindonesia.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
+| <img src="../assets/logos/main_wander_lens_01.png?v=2" width="52" alt="Sophistec Wander Lens logo"> | <img src="../assets/mascots/sophistec-wander-lens-stand.webp?v=4" height="64" alt="Mira, the Sophistec Wander Lens mascot"><br><sub>Mira</sub> | **Sophistec Wander Lens** | A community for people who explore, document, and experience the world through visual storytelling. | <a href="https://wanderlens.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
+| <img src="../assets/logos/main_photo_walk_01.png?v=2" width="52" alt="Sophistec Photo Walk logo"> | <img src="../assets/mascots/sophistec-photo-walk-stand.webp?v=4" height="64" alt="Pace, the Sophistec Photo Walk mascot"><br><sub>Pace</sub> | **Sophistec Photo Walk** | A photography community that creates opportunities to learn, connect, and explore together. | <a href="https://photowalk.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
+| <img src="../assets/logos/main_nasa_space_apps_01.png?v=2" width="52" alt="NASA Space Apps Challenge logo"> | <img src="../assets/mascots/sophistec-global-stand.webp?v=4" height="64" alt="Vin, the Sophistec Global mascot"><br><sub>Vin</sub> | **NASA Space Apps Challenge Indonesia** | A global innovation community and local program connecting people who use open data to solve real-world challenges. | <a href="https://nasaspaceappsindonesia.sophistec.global/" target="_blank" rel="noopener noreferrer">Explore</a> |
 
-## <img src="../assets/mascots/sophistec-nexus-badge.webp?v=3" height="56" align="absmiddle" alt=""> Meet the Sophistec Global Assistants
+## <img src="../assets/mascots/sophistec-nexus-badge.webp?v=4" height="56" align="absmiddle" alt=""> Meet the Sophistec Global Assistants
 
 <p align="center">
-  <img src="../assets/mascots/sophistec-global-wave.webp" width="64" alt="Vin" title="Vin · Sophistec Global">
-  <img src="../assets/mascots/sophistec-dev-house-wave.webp" width="64" alt="Dex" title="Dex · Sophistec Dev House">
-  <img src="../assets/mascots/sophistec-academy-wave.webp" width="64" alt="Sage" title="Sage · Sophistec Academy">
-  <img src="../assets/mascots/sophistec-studio-wave.webp" width="64" alt="Lenz" title="Lenz · Sophistec Studio">
-  <img src="../assets/mascots/sophistec-growth-hub-wave.webp" width="64" alt="Nova" title="Nova · Sophistec Growth Hub">
-  <img src="../assets/mascots/sophistec-aivora-wave.webp" width="64" alt="Ivo" title="Ivo · Sophistec Aivora">
-  <img src="../assets/mascots/sophistec-aureon-wave.webp" width="64" alt="Auro" title="Auro · Sophistec Aureon">
-  <img src="../assets/mascots/sophistec-c4c-wave.webp" width="64" alt="Cleo" title="Cleo · Sophistec C4C">
-  <img src="../assets/mascots/sophistec-career-hub-wave.webp" width="64" alt="Cara" title="Cara · Sophistec Career Hub">
-  <img src="../assets/mascots/sophistec-data-craft-wave.webp" width="64" alt="Dara" title="Dara · Sophistec Data Craft">
-  <img src="../assets/mascots/sophistec-denticon-wave.webp" width="64" alt="Dena" title="Dena · Sophistec Denticon">
-  <img src="../assets/mascots/sophistec-edu-plus-wave.webp" width="64" alt="Edo" title="Edo · Sophistec Edu Plus">
-  <img src="../assets/mascots/sophistec-edu-pro-wave.webp" width="64" alt="Sofi" title="Sofi · Sophistec Edu Pro">
-  <img src="../assets/mascots/sophistec-key-trust-wave.webp" width="64" alt="Kai" title="Kai · Sophistec Key Trust">
-  <img src="../assets/mascots/sophistec-lumora-wave.webp" width="64" alt="Lumi" title="Lumi · Sophistec Lumora">
-  <img src="../assets/mascots/sophistec-market-craft-wave.webp" width="64" alt="Clara" title="Clara · Sophistec Market Craft">
-  <img src="../assets/mascots/sophistec-medicore-wave.webp" width="64" alt="Marco" title="Marco · Sophistec Medicore">
-  <img src="../assets/mascots/sophistec-nexus-wave.webp" width="64" alt="Neo &amp; Nia" title="Neo &amp; Nia · Sophistec Nexus">
-  <img src="../assets/mascots/sophistec-omnichannel-wave.webp" width="64" alt="Link" title="Link · Sophistec Omnichannel">
-  <img src="../assets/mascots/sophistec-travier-wave.webp" width="64" alt="Tavi" title="Tavi · Sophistec Travier">
-  <img src="../assets/mascots/sophistec-optima-solutions-wave.webp" width="64" alt="Oliver" title="Oliver · Sophistec Optima Solutions">
-  <img src="../assets/mascots/sophistec-photo-walk-wave.webp" width="64" alt="Pace" title="Pace · Sophistec Photo Walk">
-  <img src="../assets/mascots/sophistec-service-hub-wave.webp" width="64" alt="Sam" title="Sam · Sophistec Service Hub">
-  <img src="../assets/mascots/sophistec-smart-rack-wave.webp" width="64" alt="Rafi" title="Rafi · Sophistec Smart Rack">
-  <img src="../assets/mascots/sophistec-vendix-wave.webp" width="64" alt="Vico" title="Vico · Sophistec Vendix">
-  <img src="../assets/mascots/sophistec-wander-lens-wave.webp" width="64" alt="Mira" title="Mira · Sophistec Wander Lens">
-  <img src="../assets/mascots/sophistec-founder-scape-wave.webp" width="64" alt="Echo" title="Echo · Founder Scape">
-  <img src="../assets/mascots/sophistec-dd-walk-wave.webp" width="64" alt="Dash" title="Dash · DD Walk">
-  <img src="../assets/mascots/sophistec-chill-mama-wave.webp" width="64" alt="Nana" title="Nana · Chill Mama">
+  <img src="../assets/mascots/sophistec-global-wave.webp?v=2" width="64" alt="Vin" title="Vin · Sophistec Global">
+  <img src="../assets/mascots/sophistec-dev-house-wave.webp?v=2" width="64" alt="Dex" title="Dex · Sophistec Dev House">
+  <img src="../assets/mascots/sophistec-academy-wave.webp?v=2" width="64" alt="Sage" title="Sage · Sophistec Academy">
+  <img src="../assets/mascots/sophistec-studio-wave.webp?v=2" width="64" alt="Lenz" title="Lenz · Sophistec Studio">
+  <img src="../assets/mascots/sophistec-growth-hub-wave.webp?v=2" width="64" alt="Nova" title="Nova · Sophistec Growth Hub">
+  <img src="../assets/mascots/sophistec-aivora-wave.webp?v=2" width="64" alt="Ivo" title="Ivo · Sophistec Aivora">
+  <img src="../assets/mascots/sophistec-aureon-wave.webp?v=2" width="64" alt="Auro" title="Auro · Sophistec Aureon">
+  <img src="../assets/mascots/sophistec-c4c-wave.webp?v=2" width="64" alt="Cleo" title="Cleo · Sophistec C4C">
+  <img src="../assets/mascots/sophistec-career-hub-wave.webp?v=2" width="64" alt="Cara" title="Cara · Sophistec Career Hub">
+  <img src="../assets/mascots/sophistec-data-craft-wave.webp?v=2" width="64" alt="Dara" title="Dara · Sophistec Data Craft">
+  <img src="../assets/mascots/sophistec-denticon-wave.webp?v=2" width="64" alt="Dena" title="Dena · Sophistec Denticon">
+  <img src="../assets/mascots/sophistec-edu-plus-wave.webp?v=2" width="64" alt="Edo" title="Edo · Sophistec Edu Plus">
+  <img src="../assets/mascots/sophistec-edu-pro-wave.webp?v=2" width="64" alt="Sofi" title="Sofi · Sophistec Edu Pro">
+  <img src="../assets/mascots/sophistec-key-trust-wave.webp?v=2" width="64" alt="Kai" title="Kai · Sophistec Key Trust">
+  <img src="../assets/mascots/sophistec-lumora-wave.webp?v=2" width="64" alt="Lumi" title="Lumi · Sophistec Lumora">
+  <img src="../assets/mascots/sophistec-market-craft-wave.webp?v=2" width="64" alt="Clara" title="Clara · Sophistec Market Craft">
+  <img src="../assets/mascots/sophistec-medicore-wave.webp?v=2" width="64" alt="Marco" title="Marco · Sophistec Medicore">
+  <img src="../assets/mascots/sophistec-nexus-wave.webp?v=2" width="64" alt="Neo &amp; Nia" title="Neo &amp; Nia · Sophistec Nexus">
+  <img src="../assets/mascots/sophistec-omnichannel-wave.webp?v=2" width="64" alt="Link" title="Link · Sophistec Omnichannel">
+  <img src="../assets/mascots/sophistec-travier-wave.webp?v=2" width="64" alt="Tavi" title="Tavi · Sophistec Travier">
+  <img src="../assets/mascots/sophistec-optima-solutions-wave.webp?v=2" width="64" alt="Oliver" title="Oliver · Sophistec Optima Solutions">
+  <img src="../assets/mascots/sophistec-photo-walk-wave.webp?v=2" width="64" alt="Pace" title="Pace · Sophistec Photo Walk">
+  <img src="../assets/mascots/sophistec-service-hub-wave.webp?v=2" width="64" alt="Sam" title="Sam · Sophistec Service Hub">
+  <img src="../assets/mascots/sophistec-smart-rack-wave.webp?v=2" width="64" alt="Rafi" title="Rafi · Sophistec Smart Rack">
+  <img src="../assets/mascots/sophistec-vendix-wave.webp?v=2" width="64" alt="Vico" title="Vico · Sophistec Vendix">
+  <img src="../assets/mascots/sophistec-wander-lens-wave.webp?v=2" width="64" alt="Mira" title="Mira · Sophistec Wander Lens">
+  <img src="../assets/mascots/sophistec-founder-scape-wave.webp?v=2" width="64" alt="Echo" title="Echo · Founder Scape">
+  <img src="../assets/mascots/sophistec-dd-walk-wave.webp?v=2" width="64" alt="Dash" title="Dash · DD Walk">
+  <img src="../assets/mascots/sophistec-chill-mama-wave.webp?v=2" width="64" alt="Nana" title="Nana · Chill Mama">
 </p>
 
 Every Sophistec brand has its own mascot. Click a video to meet them in about a minute (in English, with captions).
@@ -274,55 +274,55 @@ Every Sophistec brand has its own mascot. Click a video to meet them in about a 
   </tr>
 </table>
 
-## <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> Welcome to Sophistec City
+## <img src="../assets/mascots/sophistec-global-badge.webp?v=4" height="56" align="absmiddle" alt=""> Welcome to Sophistec City
 
 Every brand has its own building in our city. Click a building to visit it.
 
 <table>
   <tr>
-    <td align="center" valign="bottom" width="16%"><a href="https://sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-global.webp?v=4" width="100%" alt="Sophistec Global building"></a><br><sub><b>Global</b></sub></td>
-    <td align="center" valign="bottom" width="16%"><a href="https://devhouse.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-dev-house.webp?v=3" width="100%" alt="Sophistec Dev House building"></a><br><sub><b>Dev House</b></sub></td>
-    <td align="center" valign="bottom" width="16%"><a href="https://academy.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-academy.webp?v=3" width="100%" alt="Sophistec Academy building"></a><br><sub><b>Academy</b></sub></td>
-    <td align="center" valign="bottom" width="16%"><a href="https://studio.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-studio.webp?v=3" width="100%" alt="Sophistec Studio building"></a><br><sub><b>Studio</b></sub></td>
-    <td align="center" valign="bottom" width="16%"><a href="https://growthhub.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-growth-hub.webp?v=3" width="100%" alt="Sophistec Growth Hub building"></a><br><sub><b>Growth Hub</b></sub></td>
-    <td align="center" valign="bottom" width="16%"><a href="https://aivora.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-aivora.webp?v=3" width="100%" alt="Sophistec Aivora building"></a><br><sub><b>Aivora</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-global.webp?v=5" width="100%" alt="Sophistec Global building"></a><br><sub><b>Global</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://devhouse.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-dev-house.webp?v=4" width="100%" alt="Sophistec Dev House building"></a><br><sub><b>Dev House</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://academy.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-academy.webp?v=4" width="100%" alt="Sophistec Academy building"></a><br><sub><b>Academy</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://studio.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-studio.webp?v=4" width="100%" alt="Sophistec Studio building"></a><br><sub><b>Studio</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://growthhub.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-growth-hub.webp?v=4" width="100%" alt="Sophistec Growth Hub building"></a><br><sub><b>Growth Hub</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://aivora.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-aivora.webp?v=4" width="100%" alt="Sophistec Aivora building"></a><br><sub><b>Aivora</b></sub></td>
   </tr>
   <tr>
-    <td align="center" valign="bottom" width="16%"><a href="https://aureon.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-aureon.webp?v=3" width="100%" alt="Sophistec Aureon building"></a><br><sub><b>Aureon</b></sub></td>
-    <td align="center" valign="bottom" width="16%"><a href="https://c4c.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-c4c.webp?v=3" width="100%" alt="Sophistec C4C building"></a><br><sub><b>C4C</b></sub></td>
-    <td align="center" valign="bottom" width="16%"><a href="https://careerhub.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-career-hub.webp?v=3" width="100%" alt="Sophistec Career Hub building"></a><br><sub><b>Career Hub</b></sub></td>
-    <td align="center" valign="bottom" width="16%"><a href="https://datacraft.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-data-craft.webp?v=3" width="100%" alt="Sophistec Data Craft building"></a><br><sub><b>Data Craft</b></sub></td>
-    <td align="center" valign="bottom" width="16%"><a href="https://denticon.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-denticon.webp?v=3" width="100%" alt="Sophistec Denticon building"></a><br><sub><b>Denticon</b></sub></td>
-    <td align="center" valign="bottom" width="16%"><a href="https://eduplus.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-edu-plus.webp?v=3" width="100%" alt="Sophistec Edu Plus building"></a><br><sub><b>Edu Plus</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://aureon.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-aureon.webp?v=4" width="100%" alt="Sophistec Aureon building"></a><br><sub><b>Aureon</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://c4c.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-c4c.webp?v=4" width="100%" alt="Sophistec C4C building"></a><br><sub><b>C4C</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://careerhub.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-career-hub.webp?v=4" width="100%" alt="Sophistec Career Hub building"></a><br><sub><b>Career Hub</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://datacraft.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-data-craft.webp?v=4" width="100%" alt="Sophistec Data Craft building"></a><br><sub><b>Data Craft</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://denticon.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-denticon.webp?v=4" width="100%" alt="Sophistec Denticon building"></a><br><sub><b>Denticon</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://eduplus.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-edu-plus.webp?v=4" width="100%" alt="Sophistec Edu Plus building"></a><br><sub><b>Edu Plus</b></sub></td>
   </tr>
   <tr>
-    <td align="center" valign="bottom" width="16%"><a href="https://edupro.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-edu-pro.webp?v=3" width="100%" alt="Sophistec Edu Pro building"></a><br><sub><b>Edu Pro</b></sub></td>
-    <td align="center" valign="bottom" width="16%"><a href="https://keytrust.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-key-trust.webp?v=3" width="100%" alt="Sophistec Key Trust building"></a><br><sub><b>Key Trust</b></sub></td>
-    <td align="center" valign="bottom" width="16%"><a href="https://lumora.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-lumora.webp?v=3" width="100%" alt="Sophistec Lumora building"></a><br><sub><b>Lumora</b></sub></td>
-    <td align="center" valign="bottom" width="16%"><a href="https://marketcraft.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-market-craft.webp?v=3" width="100%" alt="Sophistec Market Craft building"></a><br><sub><b>Market Craft</b></sub></td>
-    <td align="center" valign="bottom" width="16%"><a href="https://medicore.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-medicore.webp?v=3" width="100%" alt="Sophistec Medicore building"></a><br><sub><b>Medicore</b></sub></td>
-    <td align="center" valign="bottom" width="16%"><a href="https://nexus.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-nexus.webp?v=3" width="100%" alt="Sophistec Nexus building"></a><br><sub><b>Nexus</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://edupro.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-edu-pro.webp?v=4" width="100%" alt="Sophistec Edu Pro building"></a><br><sub><b>Edu Pro</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://keytrust.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-key-trust.webp?v=4" width="100%" alt="Sophistec Key Trust building"></a><br><sub><b>Key Trust</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://lumora.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-lumora.webp?v=4" width="100%" alt="Sophistec Lumora building"></a><br><sub><b>Lumora</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://marketcraft.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-market-craft.webp?v=4" width="100%" alt="Sophistec Market Craft building"></a><br><sub><b>Market Craft</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://medicore.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-medicore.webp?v=4" width="100%" alt="Sophistec Medicore building"></a><br><sub><b>Medicore</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://nexus.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-nexus.webp?v=4" width="100%" alt="Sophistec Nexus building"></a><br><sub><b>Nexus</b></sub></td>
   </tr>
   <tr>
-    <td align="center" valign="bottom" width="16%"><a href="https://omnichannel.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-omnichannel.webp?v=3" width="100%" alt="Sophistec Omnichannel building"></a><br><sub><b>Omnichannel</b></sub></td>
-    <td align="center" valign="bottom" width="16%"><a href="https://devhouse.sophistec.global/products/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-travier.webp?v=3" width="100%" alt="Sophistec Travier building"></a><br><sub><b>Travier</b></sub></td>
-    <td align="center" valign="bottom" width="16%"><a href="https://optimasolutions.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-optima-solutions.webp?v=3" width="100%" alt="Sophistec Optima Solutions building"></a><br><sub><b>Optima Solutions</b></sub></td>
-    <td align="center" valign="bottom" width="16%"><a href="https://photowalk.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-photo-walk.webp?v=3" width="100%" alt="Sophistec Photo Walk building"></a><br><sub><b>Photo Walk</b></sub></td>
-    <td align="center" valign="bottom" width="16%"><a href="https://servicehub.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-service-hub.webp?v=3" width="100%" alt="Sophistec Service Hub building"></a><br><sub><b>Service Hub</b></sub></td>
-    <td align="center" valign="bottom" width="16%"><a href="https://smartrack.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-smart-rack.webp?v=3" width="100%" alt="Sophistec Smart Rack building"></a><br><sub><b>Smart Rack</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://omnichannel.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-omnichannel.webp?v=4" width="100%" alt="Sophistec Omnichannel building"></a><br><sub><b>Omnichannel</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://devhouse.sophistec.global/products/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-travier.webp?v=4" width="100%" alt="Sophistec Travier building"></a><br><sub><b>Travier</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://optimasolutions.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-optima-solutions.webp?v=4" width="100%" alt="Sophistec Optima Solutions building"></a><br><sub><b>Optima Solutions</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://photowalk.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-photo-walk.webp?v=4" width="100%" alt="Sophistec Photo Walk building"></a><br><sub><b>Photo Walk</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://servicehub.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-service-hub.webp?v=4" width="100%" alt="Sophistec Service Hub building"></a><br><sub><b>Service Hub</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://smartrack.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-smart-rack.webp?v=4" width="100%" alt="Sophistec Smart Rack building"></a><br><sub><b>Smart Rack</b></sub></td>
   </tr>
   <tr>
-    <td align="center" valign="bottom" width="16%"><a href="https://vendix.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-vendix.webp?v=3" width="100%" alt="Sophistec Vendix building"></a><br><sub><b>Vendix</b></sub></td>
-    <td align="center" valign="bottom" width="16%"><a href="https://wanderlens.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-wander-lens.webp?v=3" width="100%" alt="Sophistec Wander Lens building"></a><br><sub><b>Wander Lens</b></sub></td>
-    <td align="center" valign="bottom" width="16%"><a href="https://founderscape.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-founder-scape.webp?v=3" width="100%" alt="Founder Scape building"></a><br><sub><b>Founder Scape</b></sub></td>
-    <td align="center" valign="bottom" width="16%"><a href="https://ddwalk.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-dd-walk.webp?v=3" width="100%" alt="DD Walk building"></a><br><sub><b>DD Walk</b></sub></td>
-    <td align="center" valign="bottom" width="16%"><a href="https://chillmama.ca/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-chill-mama.webp?v=3" width="100%" alt="Chill Mama building"></a><br><sub><b>Chill Mama</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://vendix.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-vendix.webp?v=4" width="100%" alt="Sophistec Vendix building"></a><br><sub><b>Vendix</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://wanderlens.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-wander-lens.webp?v=4" width="100%" alt="Sophistec Wander Lens building"></a><br><sub><b>Wander Lens</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://founderscape.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-founder-scape.webp?v=4" width="100%" alt="Founder Scape building"></a><br><sub><b>Founder Scape</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://ddwalk.sophistec.global/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-dd-walk.webp?v=4" width="100%" alt="DD Walk building"></a><br><sub><b>DD Walk</b></sub></td>
+    <td align="center" valign="bottom" width="16%"><a href="https://chillmama.ca/" target="_blank" rel="noopener noreferrer"><img src="../assets/town/sophistec-chill-mama.webp?v=4" width="100%" alt="Chill Mama building"></a><br><sub><b>Chill Mama</b></sub></td>
   </tr>
 </table>
 
-## <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> One Ecosystem, End-to-End Support
+## <img src="../assets/mascots/sophistec-global-badge.webp?v=4" height="56" align="absmiddle" alt=""> One Ecosystem, End-to-End Support
 
-<img src="../assets/mascots/sophistec-global-stand.webp?v=3" align="right" height="120" alt="Vin, the Sophistec Global mascot">
+<img src="../assets/mascots/sophistec-global-stand.webp?v=4" align="right" height="120" alt="Vin, the Sophistec Global mascot">
 
 Sophistec brings business strategy, technology, creativity, growth, education, and community together in one connected ecosystem.
 
@@ -330,7 +330,7 @@ Whether you are entering the Indonesian market, establishing a local presence, b
 
 <div align="center">
 
-### <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> Our End-to-End Journey
+### <img src="../assets/mascots/sophistec-global-badge.webp?v=4" height="56" align="absmiddle" alt=""> Our End-to-End Journey
 
 <br clear="all">
 <img src="../assets/svg/motion/end-to-end.en.svg" width="667" alt="Sophistec animated end-to-end workflow">
@@ -345,75 +345,75 @@ Whether you are entering the Indonesian market, establishing a local presence, b
 
 
 
-## <img src="../assets/mascots/sophistec-dev-house-badge.webp?v=3" height="56" align="absmiddle" alt=""> Featured Engineering
+## <img src="../assets/mascots/sophistec-dev-house-badge.webp?v=4" height="56" align="absmiddle" alt=""> Featured Engineering
 
-### <img src="../assets/logos/main_sophistec_global_01.png" width="28" height="28" alt=""> Sophistec Global
+### <img src="../assets/logos/main_sophistec_global_01.png?v=2" width="28" height="28" alt=""> Sophistec Global
 
-<img src="../assets/mascots/sophistec-global-stand.webp?v=3" align="right" height="100" alt="Vin, the Sophistec Global mascot">
+<img src="../assets/mascots/sophistec-global-stand.webp?v=4" align="right" height="100" alt="Vin, the Sophistec Global mascot">
 
 `Market Entry` `Company Setup` `EOR` `Cross-Border`
 
 Indonesia market-entry consulting, company incorporation, Employer of Record (EOR), local hiring support, investment facilitation, and cross-border business expansion.
 
-### <img src="../assets/logos/main_dev_house_01.png" width="28" height="28" alt=""> Sophistec Dev House
+### <img src="../assets/logos/main_dev_house_01.png?v=2" width="28" height="28" alt=""> Sophistec Dev House
 
-<img src="../assets/mascots/sophistec-dev-house-stand.webp?v=3" align="right" height="100" alt="Dex, the Sophistec Dev House mascot">
+<img src="../assets/mascots/sophistec-dev-house-stand.webp?v=4" align="right" height="100" alt="Dex, the Sophistec Dev House mascot">
 
 `Custom Software` `Mobile Apps` `AI & Automation` `Cloud`
 
 Custom software development, mobile apps, API integration, AI, automation, cloud, data, UI/UX, and tech teams.
 
-### <img src="../assets/logos/main_academy_01.png" width="28" height="28" alt=""> Sophistec Academy
+### <img src="../assets/logos/main_academy_01.png?v=2" width="28" height="28" alt=""> Sophistec Academy
 
-<img src="../assets/mascots/sophistec-academy-stand.webp?v=3" align="right" height="100" alt="Sage, the Sophistec Academy mascot">
+<img src="../assets/mascots/sophistec-academy-stand.webp?v=4" align="right" height="100" alt="Sage, the Sophistec Academy mascot">
 
 `Study Abroad` `Language Courses` `Training` `Scholarships`
 
 Learning, executive training, founder education, and knowledge-sharing programs.
 
-### <img src="../assets/logos/main_studio_01.png" width="28" height="28" alt=""> Sophistec Studio
+### <img src="../assets/logos/main_studio_01.png?v=2" width="28" height="28" alt=""> Sophistec Studio
 
-<img src="../assets/mascots/sophistec-studio-stand.webp?v=3" align="right" height="100" alt="Lenz, the Sophistec Studio mascot">
+<img src="../assets/mascots/sophistec-studio-stand.webp?v=4" align="right" height="100" alt="Lenz, the Sophistec Studio mascot">
 
 `Photography` `Video Production` `Podcast` `Events`
 
 Creative technology, photography, videography, event documentation, and brand experiences.
 
-### <img src="../assets/logos/main_growth_hub_01.png" width="28" height="28" alt=""> Sophistec Growth Hub
+### <img src="../assets/logos/main_growth_hub_01.png?v=2" width="28" height="28" alt=""> Sophistec Growth Hub
 
-<img src="../assets/mascots/sophistec-growth-hub-stand.webp?v=3" align="right" height="100" alt="Nova, the Sophistec Growth Hub mascot">
+<img src="../assets/mascots/sophistec-growth-hub-stand.webp?v=4" align="right" height="100" alt="Nova, the Sophistec Growth Hub mascot">
 
 `Marketing` `Branding` `Social Media` `SEO`
 
 Strategic marketing, public relations, social media, brand growth, and community engagement.
 
-### <img src="../assets/logos/main_founder_scape_01.png" width="28" height="28" alt=""> Founder Scape
+### <img src="../assets/logos/main_founder_scape_01.png?v=2" width="28" height="28" alt=""> Founder Scape
 
-<img src="../assets/mascots/sophistec-founder-scape-stand.webp?v=3" align="right" height="100" alt="Echo, the Founder Scape mascot">
+<img src="../assets/mascots/sophistec-founder-scape-stand.webp?v=4" align="right" height="100" alt="Echo, the Founder Scape mascot">
 
 `Podcast` `Founders` `Leadership` `Innovation`
 
 A platform and podcast exploring business, innovation, leadership, and impact.
 
-### <img src="../assets/logos/main_dd_walk_01.png" width="28" height="28" alt=""> DD Walk
+### <img src="../assets/logos/main_dd_walk_01.png?v=2" width="28" height="28" alt=""> DD Walk
 
-<img src="../assets/mascots/sophistec-dd-walk-stand.webp?v=3" align="right" height="100" alt="Dash, the DD Walk mascot">
+<img src="../assets/mascots/sophistec-dd-walk-stand.webp?v=4" align="right" height="100" alt="Dash, the DD Walk mascot">
 
 `Walking` `Fitness` `Rewards` `Gamification`
 
 A free walking app for iPhone and Android that turns daily steps into DD Points you can swap for vouchers and discounts.
 
-### <img src="../assets/logos/main_chill_mama_01.png" width="28" height="28" alt=""> Chill Mama
+### <img src="../assets/logos/main_chill_mama_01.png?v=2" width="28" height="28" alt=""> Chill Mama
 
-<img src="../assets/mascots/sophistec-chill-mama-stand.webp?v=3" align="right" height="100" alt="Nana, the Chill Mama mascot">
+<img src="../assets/mascots/sophistec-chill-mama-stand.webp?v=4" align="right" height="100" alt="Nana, the Chill Mama mascot">
 
 `Household Support` `Working Moms` `Lifestyle` `Community`
 
 Household support for working moms.
 
-### <img src="../assets/logos/main_optima_solutions_01.png" width="28" height="28" alt=""> Sophistec Optima Solutions
+### <img src="../assets/logos/main_optima_solutions_01.png?v=2" width="28" height="28" alt=""> Sophistec Optima Solutions
 
-<img src="../assets/mascots/sophistec-optima-solutions-stand.webp?v=3" align="right" height="100" alt="Oliver, the Sophistec Optima Solutions mascot">
+<img src="../assets/mascots/sophistec-optima-solutions-stand.webp?v=4" align="right" height="100" alt="Oliver, the Sophistec Optima Solutions mascot">
 
 `Business Optimization` `Digital Solutions` `Workflow` `Automation`
 
@@ -421,34 +421,34 @@ Business optimization and digital-solution capabilities that connect
 operational needs with practical software, process improvement, and
 measurable outcomes.
 
-### <img src="../assets/logos/main_aivora_01.png" width="28" height="28" alt=""> Sophistec Aivora
+### <img src="../assets/logos/main_aivora_01.png?v=2" width="28" height="28" alt=""> Sophistec Aivora
 
-<img src="../assets/mascots/sophistec-aivora-stand.webp?v=3" align="right" height="100" alt="Ivo, the Sophistec Aivora mascot">
+<img src="../assets/mascots/sophistec-aivora-stand.webp?v=4" align="right" height="100" alt="Ivo, the Sophistec Aivora mascot">
 
 `AI Agents` `Workflow Orchestration` `Tool Integration` `Automation`
 
 An AI-agent platform for intelligent assistance, tool-connected workflows, controlled automation, and operational orchestration across business systems.
 
-### <img src="../assets/logos/main_aureon_01.png" width="28" height="28" alt=""> Sophistec Aureon
+### <img src="../assets/logos/main_aureon_01.png?v=2" width="28" height="28" alt=""> Sophistec Aureon
 
-<img src="../assets/mascots/sophistec-aureon-stand.webp?v=3" align="right" height="100" alt="Auro, the Sophistec Aureon mascot">
+<img src="../assets/mascots/sophistec-aureon-stand.webp?v=4" align="right" height="100" alt="Auro, the Sophistec Aureon mascot">
 
 `AI Tokens` `Model Routing` `Usage Budgets` `API Gateway`
 
 A premium AI token platform with one API key for many AI models, a shared credit wallet, model routing and switching, and budgets, usage tracking, and access control per agent, team, and project.
 
-### <img src="../assets/logos/main_data_craft_01.png" width="28" height="28" alt=""> Sophistec Data Craft
+### <img src="../assets/logos/main_data_craft_01.png?v=2" width="28" height="28" alt=""> Sophistec Data Craft
 
-<img src="../assets/mascots/sophistec-data-craft-stand.webp?v=3" align="right" height="100" alt="Dara, the Sophistec Data Craft mascot">
+<img src="../assets/mascots/sophistec-data-craft-stand.webp?v=4" align="right" height="100" alt="Dara, the Sophistec Data Craft mascot">
 
 `Data` `Analytics` `Intelligence` `Integration`
 
 Data-oriented systems for analytics, connected intelligence, and
 decision support.
 
-### <img src="../assets/logos/main_c4c_01.png" width="28" height="28" alt=""> Sophistec C4C
+### <img src="../assets/logos/main_c4c_01.png?v=2" width="28" height="28" alt=""> Sophistec C4C
 
-<img src="../assets/mascots/sophistec-c4c-stand.webp?v=3" align="right" height="100" alt="Cleo, the Sophistec C4C mascot">
+<img src="../assets/mascots/sophistec-c4c-stand.webp?v=4" align="right" height="100" alt="Cleo, the Sophistec C4C mascot">
 
 `Connected Ecosystem` `Platform` `Community` `Integration`
 
@@ -456,9 +456,9 @@ A connected ecosystem platform designed to bring organizations,
 services, communities, and digital experiences together through shared
 platform capabilities.
 
-### <img src="../assets/logos/main_omnichannel_01.png" width="28" height="28" alt=""> Sophistec Omnichannel
+### <img src="../assets/logos/main_omnichannel_01.png?v=2" width="28" height="28" alt=""> Sophistec Omnichannel
 
-<img src="../assets/mascots/sophistec-omnichannel-stand.webp?v=3" align="right" height="100" alt="Link, the Sophistec Omnichannel mascot">
+<img src="../assets/mascots/sophistec-omnichannel-stand.webp?v=4" align="right" height="100" alt="Link, the Sophistec Omnichannel mascot">
 
 `Commerce` `Marketplace APIs` `Logistics` `Payments` `Automation`
 
@@ -466,52 +466,52 @@ Unified commerce operations connecting sales channels, marketplace
 workflows, inventory, orders, logistics, payments, and operational
 integration.
 
-### <img src="../assets/logos/main_travier_01.png" width="28" height="28" alt=""> Sophistec Travier
+### <img src="../assets/logos/main_travier_01.png?v=2" width="28" height="28" alt=""> Sophistec Travier
 
-<img src="../assets/mascots/sophistec-travier-stand.webp?v=3" align="right" height="100" alt="Tavi, the Sophistec Travier mascot">
+<img src="../assets/mascots/sophistec-travier-stand.webp?v=4" align="right" height="100" alt="Tavi, the Sophistec Travier mascot">
 
 `Channel Manager` `OTA Sync` `Reservations` `Rate Management`
 
 A channel manager for hotels, villas, and multi-property operators that keeps availability, rates, and bookings in sync across every OTA from one calendar, so the same night is never sold twice.
 
-### <img src="../assets/logos/main_market_craft_01.png" width="28" height="28" alt=""> Sophistec Market Craft
+### <img src="../assets/logos/main_market_craft_01.png?v=2" width="28" height="28" alt=""> Sophistec Market Craft
 
-<img src="../assets/mascots/sophistec-market-craft-stand.webp?v=3" align="right" height="100" alt="Clara, the Sophistec Market Craft mascot">
+<img src="../assets/mascots/sophistec-market-craft-stand.webp?v=4" align="right" height="100" alt="Clara, the Sophistec Market Craft mascot">
 
 `Marketing` `Growth` `Campaigns` `Market Intelligence`
 
 Market-facing technology for brand growth, campaign operations,
 audience engagement, and data-informed marketing workflows.
 
-### <img src="../assets/logos/main_vendix_01.png" width="28" height="28" alt=""> Sophistec Vendix
+### <img src="../assets/logos/main_vendix_01.png?v=2" width="28" height="28" alt=""> Sophistec Vendix
 
-<img src="../assets/mascots/sophistec-vendix-stand.webp?v=3" align="right" height="100" alt="Vico, the Sophistec Vendix mascot">
+<img src="../assets/mascots/sophistec-vendix-stand.webp?v=4" align="right" height="100" alt="Vico, the Sophistec Vendix mascot">
 
 `Vending Machines` `Inventory` `Payments` `Telemetry`
 
 A connected vending-machine platform for inventory visibility, digital payments, device telemetry, replenishment workflows, and operational management.
 
-### <img src="../assets/logos/main_smart_rack_01.png" width="28" height="28" alt=""> Sophistec Smart Rack
+### <img src="../assets/logos/main_smart_rack_01.png?v=2" width="28" height="28" alt=""> Sophistec Smart Rack
 
-<img src="../assets/mascots/sophistec-smart-rack-stand.webp?v=3" align="right" height="100" alt="Rafi, the Sophistec Smart Rack mascot">
+<img src="../assets/mascots/sophistec-smart-rack-stand.webp?v=4" align="right" height="100" alt="Rafi, the Sophistec Smart Rack mascot">
 
 `Smart Operations` `Asset Management` `Inventory` `Monitoring`
 
 Smart-rack and operational-management capabilities for tracking assets,
 inventory, availability, and real-world operational activity.
 
-### <img src="../assets/logos/main_service_hub_01.png" width="28" height="28" alt=""> Sophistec Service Hub
+### <img src="../assets/logos/main_service_hub_01.png?v=2" width="28" height="28" alt=""> Sophistec Service Hub
 
-<img src="../assets/mascots/sophistec-service-hub-stand.webp?v=3" align="right" height="100" alt="Sam, the Sophistec Service Hub mascot">
+<img src="../assets/mascots/sophistec-service-hub-stand.webp?v=4" align="right" height="100" alt="Sam, the Sophistec Service Hub mascot">
 
 `Support` `Ticketing` `Customer Accounts` `Workflow`
 
 Centralized support and service-management infrastructure for customer
 interactions, service workflows, and product support.
 
-### <img src="../assets/logos/main_medicore_01.png" width="28" height="28" alt=""> Sophistec Medicore
+### <img src="../assets/logos/main_medicore_01.png?v=2" width="28" height="28" alt=""> Sophistec Medicore
 
-<img src="../assets/mascots/sophistec-medicore-stand.webp?v=3" align="right" height="100" alt="Marco, the Sophistec Medicore mascot">
+<img src="../assets/mascots/sophistec-medicore-stand.webp?v=4" align="right" height="100" alt="Marco, the Sophistec Medicore mascot">
 
 `Healthcare SaaS` `EMR` `SATUSEHAT` `BPJS` `API Integration`
 
@@ -520,9 +520,9 @@ laboratories, and radiology, spanning patient workflows, registration,
 appointments, billing, pharmacy, laboratory/radiology, inventory,
 reporting, and healthcare integrations.
 
-### <img src="../assets/logos/main_denticon_01.png" width="28" height="28" alt=""> Sophistec Denticon
+### <img src="../assets/logos/main_denticon_01.png?v=2" width="28" height="28" alt=""> Sophistec Denticon
 
-<img src="../assets/mascots/sophistec-denticon-stand.webp?v=3" align="right" height="100" alt="Dena, the Sophistec Denticon mascot">
+<img src="../assets/mascots/sophistec-denticon-stand.webp?v=4" align="right" height="100" alt="Dena, the Sophistec Denticon mascot">
 
 `Dental Operations` `Patient Workflow` `Appointments` `Healthcare`
 
@@ -530,35 +530,35 @@ Digital operations for dental practices, supporting patient journeys,
 appointments, clinical administration, service workflows, and connected
 practice management.
 
-### <img src="../assets/logos/main_key_trust_01.png" width="28" height="28" alt=""> Sophistec Key Trust
+### <img src="../assets/logos/main_key_trust_01.png?v=2" width="28" height="28" alt=""> Sophistec Key Trust
 
-<img src="../assets/mascots/sophistec-key-trust-stand.webp?v=3" align="right" height="100" alt="Kai, the Sophistec Key Trust mascot">
+<img src="../assets/mascots/sophistec-key-trust-stand.webp?v=4" align="right" height="100" alt="Kai, the Sophistec Key Trust mascot">
 
 `PUF` `FIDO2` `Device Identity` `Authentication`
 
 Hardware-rooted device identity and authentication designed to
 strengthen trust at the identity layer.
 
-### <img src="../assets/logos/main_lumora_01.png" width="28" height="28" alt=""> Sophistec Lumora
+### <img src="../assets/logos/main_lumora_01.png?v=2" width="28" height="28" alt=""> Sophistec Lumora
 
-<img src="../assets/mascots/sophistec-lumora-stand.webp?v=3" align="right" height="100" alt="Lumi, the Sophistec Lumora mascot">
+<img src="../assets/mascots/sophistec-lumora-stand.webp?v=4" align="right" height="100" alt="Lumi, the Sophistec Lumora mascot">
 
 `Photobooth` `Creative Experience` `Events` `Media`
 
 Modern photobooth and creative-media experiences for events, campaigns,
 communities, and memorable audience engagement.
 
-### <img src="../assets/logos/main_nexus_01.png" width="28" height="28" alt=""> Sophistec Nexus
+### <img src="../assets/logos/main_nexus_01.png?v=2" width="28" height="28" alt=""> Sophistec Nexus
 
-<img src="../assets/mascots/sophistec-nexus-stand.webp?v=3" align="right" height="100" alt="Neo &amp; Nia, the Sophistec Nexus mascot">
+<img src="../assets/mascots/sophistec-nexus-stand.webp?v=4" align="right" height="100" alt="Neo &amp; Nia, the Sophistec Nexus mascot">
 
 `Digital Twin` `Virtual Office` `Org Mapping` `Live Operations`
 
 A living digital twin of the organization, with virtual offices and branches, maps of teams, roles, and reporting lines, process ownership, company knowledge, and a live view of teams, work, and data.
 
-### <img src="../assets/logos/main_career_hub_01.png" width="28" height="28" alt=""> Sophistec Career Hub
+### <img src="../assets/logos/main_career_hub_01.png?v=2" width="28" height="28" alt=""> Sophistec Career Hub
 
-<img src="../assets/mascots/sophistec-career-hub-stand.webp?v=3" align="right" height="100" alt="Cara, the Sophistec Career Hub mascot">
+<img src="../assets/mascots/sophistec-career-hub-stand.webp?v=4" align="right" height="100" alt="Cara, the Sophistec Career Hub mascot">
 
 `Career Platform` `Talent` `Development` `Community`
 
@@ -566,43 +566,43 @@ A career and talent-development platform connecting people with
 learning, professional opportunities, community, and pathways for
 growth.
 
-### <img src="../assets/logos/main_edu_pro_01.png" width="28" height="28" alt=""> Sophistec Edu Pro
+### <img src="../assets/logos/main_edu_pro_01.png?v=2" width="28" height="28" alt=""> Sophistec Edu Pro
 
-<img src="../assets/mascots/sophistec-edu-pro-stand.webp?v=3" align="right" height="100" alt="Sofi, the Sophistec Edu Pro mascot">
+<img src="../assets/mascots/sophistec-edu-pro-stand.webp?v=4" align="right" height="100" alt="Sofi, the Sophistec Edu Pro mascot">
 
 `Professional Learning` `Education` `Courses` `Skills`
 
 Professional learning solutions designed to support structured skills
 development, practical education, and continuous career advancement.
 
-### <img src="../assets/logos/main_edu_plus_01.png" width="28" height="28" alt=""> Sophistec Edu Plus
+### <img src="../assets/logos/main_edu_plus_01.png?v=2" width="28" height="28" alt=""> Sophistec Edu Plus
 
-<img src="../assets/mascots/sophistec-edu-plus-stand.webp?v=3" align="right" height="100" alt="Edo, the Sophistec Edu Plus mascot">
+<img src="../assets/mascots/sophistec-edu-plus-stand.webp?v=4" align="right" height="100" alt="Edo, the Sophistec Edu Plus mascot">
 
 `Community Education` `Accessible Learning` `Knowledge` `Development`
 
 Accessible community-education experiences that broaden access to
 knowledge, practical learning, and personal development.
 
-### <img src="../assets/logos/main_wander_lens_01.png" width="28" height="28" alt=""> Sophistec Wander Lens
+### <img src="../assets/logos/main_wander_lens_01.png?v=2" width="28" height="28" alt=""> Sophistec Wander Lens
 
-<img src="../assets/mascots/sophistec-wander-lens-stand.webp?v=3" align="right" height="100" alt="Mira, the Sophistec Wander Lens mascot">
+<img src="../assets/mascots/sophistec-wander-lens-stand.webp?v=4" align="right" height="100" alt="Mira, the Sophistec Wander Lens mascot">
 
 `Visual Storytelling` `Travel` `Photography` `Community`
 
 A community for people who explore, document, and experience the world through visual storytelling.
 
-### <img src="../assets/logos/main_photo_walk_01.png" width="28" height="28" alt=""> Sophistec Photo Walk
+### <img src="../assets/logos/main_photo_walk_01.png?v=2" width="28" height="28" alt=""> Sophistec Photo Walk
 
-<img src="../assets/mascots/sophistec-photo-walk-stand.webp?v=3" align="right" height="100" alt="Pace, the Sophistec Photo Walk mascot">
+<img src="../assets/mascots/sophistec-photo-walk-stand.webp?v=4" align="right" height="100" alt="Pace, the Sophistec Photo Walk mascot">
 
 `Photography` `Photo Walks` `Learning` `Community`
 
 A photography community that creates opportunities to learn, connect, and explore together.
 
-## <img src="../assets/mascots/sophistec-nexus-badge.webp?v=3" height="56" align="absmiddle" alt=""> Platform & Ecosystem Architecture
+## <img src="../assets/mascots/sophistec-nexus-badge.webp?v=4" height="56" align="absmiddle" alt=""> Platform & Ecosystem Architecture
 
-<img src="../assets/mascots/sophistec-nexus-stand.webp?v=3" align="right" height="120" alt="Neo &amp; Nia, the Sophistec Nexus mascot">
+<img src="../assets/mascots/sophistec-nexus-stand.webp?v=4" align="right" height="120" alt="Neo &amp; Nia, the Sophistec Nexus mascot">
 
 Sophistec's platform direction connects identity, organizations,
 billing, product access, intelligence, integrations, and infrastructure
@@ -612,7 +612,7 @@ while allowing individual products to evolve independently.
 <img src="../assets/svg/platform-ecosystem.svg?v=12" width="100%" alt="Sophistec connected platform architecture">
 </p>
 
-### <img src="../assets/mascots/sophistec-dev-house-badge.webp?v=3" height="56" align="absmiddle" alt=""> Engineering Domain Map
+### <img src="../assets/mascots/sophistec-dev-house-badge.webp?v=4" height="56" align="absmiddle" alt=""> Engineering Domain Map
 
 ``` text
 Sophistec Engineering
@@ -623,9 +623,9 @@ Sophistec Engineering
 └── Infrastructure  → CI/CD · Deployment · Observability · Security
 ```
 
-## <img src="../assets/mascots/sophistec-aivora-badge.webp?v=3" height="56" align="absmiddle" alt=""> Sophistec Intelligence Layer
+## <img src="../assets/mascots/sophistec-aivora-badge.webp?v=4" height="56" align="absmiddle" alt=""> Sophistec Intelligence Layer
 
-<img src="../assets/mascots/sophistec-aivora-stand.webp?v=3" align="right" height="120" alt="Ivo, the Sophistec Aivora mascot">
+<img src="../assets/mascots/sophistec-aivora-stand.webp?v=4" align="right" height="120" alt="Ivo, the Sophistec Aivora mascot">
 
 AI is treated as an intelligence layer connected to products and
 operations---not simply as a chatbot feature.
@@ -637,13 +637,13 @@ LLMs, agents, RAG, memory, tools, MCP, APIs, permissions, and business
 logic can work together to retrieve trusted context and support
 controlled real-world actions.
 
-## <img src="../assets/mascots/sophistec-optima-solutions-badge.webp?v=3" height="56" align="absmiddle" alt=""> Animated Engineering Workflow
+## <img src="../assets/mascots/sophistec-optima-solutions-badge.webp?v=4" height="56" align="absmiddle" alt=""> Animated Engineering Workflow
 
 <p align="center">
 <img src="../assets/svg/engineering-journey.svg?v=12" width="100%" alt="Sophistec animated engineering workflow">
 </p>
 
-## <img src="../assets/mascots/sophistec-data-craft-badge.webp?v=3" height="56" align="absmiddle" alt=""> Product × Engineering Capability Map
+## <img src="../assets/mascots/sophistec-data-craft-badge.webp?v=4" height="56" align="absmiddle" alt=""> Product × Engineering Capability Map
 
 <table width="1200" cellspacing="0" cellpadding="6">
   <caption><img src="../assets/svg/table-width-spacer.svg?v=12" width="1200" height="1" alt=""></caption>
@@ -673,75 +673,75 @@ controlled real-world actions.
 
 <sub>● core/relevant capability · ◐ selective use or capability direction · not a primary product focus. Update this map as implementations evolve.</sub>
 
-## <img src="../assets/mascots/sophistec-key-trust-badge.webp?v=3" height="56" align="absmiddle" alt=""> Engineering Standards
+## <img src="../assets/mascots/sophistec-key-trust-badge.webp?v=4" height="56" align="absmiddle" alt=""> Engineering Standards
 
 <p align="center"><img src="../assets/svg/engineering-standards-table.svg?v=1" width="100%" alt="Engineering Standards table covering Build, Operate, Protect, and Evolve"></p>
 
-## <img src="../assets/mascots/sophistec-studio-badge.webp?v=3" height="56" align="absmiddle" alt=""> Sophistec Visual System
+## <img src="../assets/mascots/sophistec-studio-badge.webp?v=4" height="56" align="absmiddle" alt=""> Sophistec Visual System
 
 <p align="center">
   <img src="../assets/svg/hero-technology-network.svg?v=12" width="100%" alt="Sophistec Technology Ecosystem">
 </p>
 
-### <img src="../assets/mascots/sophistec-academy-badge.webp?v=3" height="56" align="absmiddle" alt=""> Product Constellation
-<p align="center"><img src="../assets/svg/product-constellation.svg?v=14" width="100%" alt="Sophistec Product Constellation"></p>
+### <img src="../assets/mascots/sophistec-academy-badge.webp?v=4" height="56" align="absmiddle" alt=""> Product Constellation
+<p align="center"><img src="../assets/svg/product-constellation.svg?v=16" width="100%" alt="Sophistec Product Constellation"></p>
 
-### <img src="../assets/mascots/sophistec-studio-badge.webp?v=3" height="56" align="absmiddle" alt=""> Cross-Border Collaboration
+### <img src="../assets/mascots/sophistec-studio-badge.webp?v=4" height="56" align="absmiddle" alt=""> Cross-Border Collaboration
 <p align="center"><img src="../assets/svg/global-collaboration.svg?v=12" width="100%" alt="Sophistec Cross-Border Collaboration"></p>
 
-### <img src="../assets/mascots/sophistec-growth-hub-badge.webp?v=3" height="56" align="absmiddle" alt=""> Request Lifecycle
+### <img src="../assets/mascots/sophistec-growth-hub-badge.webp?v=4" height="56" align="absmiddle" alt=""> Request Lifecycle
 <p align="center"><img src="../assets/svg/request-lifecycle.svg?v=13" width="100%" alt="Request to Production Lifecycle"></p>
 
-### <img src="../assets/mascots/sophistec-aivora-badge.webp?v=3" height="56" align="absmiddle" alt=""> Agentic Execution
+### <img src="../assets/mascots/sophistec-aivora-badge.webp?v=4" height="56" align="absmiddle" alt=""> Agentic Execution
 <p align="center"><img src="../assets/svg/agentic-execution-loop.svg?v=12" width="100%" alt="Agentic Execution Loop"></p>
 
-### <img src="../assets/mascots/sophistec-aureon-badge.webp?v=3" height="56" align="absmiddle" alt=""> Data to Intelligence
+### <img src="../assets/mascots/sophistec-aureon-badge.webp?v=4" height="56" align="absmiddle" alt=""> Data to Intelligence
 <p align="center"><img src="../assets/svg/data-intelligence-lifecycle.svg?v=12" width="100%" alt="Data Intelligence Lifecycle"></p>
 
-### <img src="../assets/mascots/sophistec-c4c-badge.webp?v=3" height="56" align="absmiddle" alt=""> Engineering Principles
+### <img src="../assets/mascots/sophistec-c4c-badge.webp?v=4" height="56" align="absmiddle" alt=""> Engineering Principles
 <p align="center"><img src="../assets/svg/engineering-principles.svg?v=12" width="100%" alt="Engineering Principles"></p>
 
-### <img src="../assets/mascots/sophistec-career-hub-badge.webp?v=3" height="56" align="absmiddle" alt=""> Capability System
+### <img src="../assets/mascots/sophistec-career-hub-badge.webp?v=4" height="56" align="absmiddle" alt=""> Capability System
 <p align="center"><img src="../assets/svg/capability-system.svg?v=12" width="100%" alt="Engineering Capability System"></p>
 
-## <img src="../assets/mascots/sophistec-lumora-badge.webp?v=3" height="56" align="absmiddle" alt=""> Premium Engineering Visuals
+## <img src="../assets/mascots/sophistec-lumora-badge.webp?v=4" height="56" align="absmiddle" alt=""> Premium Engineering Visuals
 
-<img src="../assets/mascots/sophistec-lumora-stand.webp?v=3" align="right" height="120" alt="Lumi, the Sophistec Lumora mascot">
+<img src="../assets/mascots/sophistec-lumora-stand.webp?v=4" align="right" height="120" alt="Lumi, the Sophistec Lumora mascot">
 
 These diagrams summarize how Sophistec approaches product engineering as connected systems rather than isolated technologies.
 
 <p align="center"><img src="../assets/svg/engineering-journey.svg?v=12" width="100%" alt="Engineering Journey"></p>
 
-### <img src="../assets/mascots/sophistec-data-craft-badge.webp?v=3" height="56" align="absmiddle" alt=""> Connected Platform
+### <img src="../assets/mascots/sophistec-data-craft-badge.webp?v=4" height="56" align="absmiddle" alt=""> Connected Platform
 <p align="center"><img src="../assets/svg/platform-ecosystem.svg?v=12" width="100%" alt="Connected Platform Architecture"></p>
 
-### <img src="../assets/mascots/sophistec-denticon-badge.webp?v=3" height="56" align="absmiddle" alt=""> Microservices & Distributed Systems
+### <img src="../assets/mascots/sophistec-denticon-badge.webp?v=4" height="56" align="absmiddle" alt=""> Microservices & Distributed Systems
 <p align="center"><img src="../assets/svg/microservices-architecture.svg?v=12" width="100%" alt="Microservices Architecture"></p>
 
-### <img src="../assets/mascots/sophistec-edu-plus-badge.webp?v=3" height="56" align="absmiddle" alt=""> AI-Native Intelligence
+### <img src="../assets/mascots/sophistec-edu-plus-badge.webp?v=4" height="56" align="absmiddle" alt=""> AI-Native Intelligence
 <p align="center"><img src="../assets/svg/ai-intelligence-layer.svg?v=12" width="100%" alt="AI Intelligence Layer"></p>
 
-### <img src="../assets/mascots/sophistec-edu-pro-badge.webp?v=3" height="56" align="absmiddle" alt=""> Enterprise RAG
+### <img src="../assets/mascots/sophistec-edu-pro-badge.webp?v=4" height="56" align="absmiddle" alt=""> Enterprise RAG
 <p align="center"><img src="../assets/svg/rag-pipeline.svg?v=12" width="100%" alt="Enterprise RAG Pipeline"></p>
 
-### <img src="../assets/mascots/sophistec-key-trust-badge.webp?v=3" height="56" align="absmiddle" alt=""> CI/CD & Production Delivery
+### <img src="../assets/mascots/sophistec-key-trust-badge.webp?v=4" height="56" align="absmiddle" alt=""> CI/CD & Production Delivery
 <p align="center"><img src="../assets/svg/cicd-pipeline.svg?v=12" width="100%" alt="CI CD Pipeline"></p>
 
-### <img src="../assets/mascots/sophistec-lumora-badge.webp?v=3" height="56" align="absmiddle" alt=""> Enterprise Integration
+### <img src="../assets/mascots/sophistec-lumora-badge.webp?v=4" height="56" align="absmiddle" alt=""> Enterprise Integration
 <p align="center"><img src="../assets/svg/integration-ecosystem.svg?v=12" width="100%" alt="Integration Ecosystem"></p>
 
-### <img src="../assets/mascots/sophistec-market-craft-badge.webp?v=3" height="56" align="absmiddle" alt=""> SaaS Identity & Entitlements
+### <img src="../assets/mascots/sophistec-market-craft-badge.webp?v=4" height="56" align="absmiddle" alt=""> SaaS Identity & Entitlements
 <p align="center"><img src="../assets/svg/saas-identity-flow.svg?v=12" width="100%" alt="SaaS Identity Flow"></p>
 
-### <img src="../assets/mascots/sophistec-medicore-badge.webp?v=3" height="56" align="absmiddle" alt=""> Observability & Reliability
+### <img src="../assets/mascots/sophistec-medicore-badge.webp?v=4" height="56" align="absmiddle" alt=""> Observability & Reliability
 <p align="center"><img src="../assets/svg/observability-loop.svg?v=12" width="100%" alt="Observability Loop"></p>
 
-### <img src="../assets/mascots/sophistec-nexus-badge.webp?v=3" height="56" align="absmiddle" alt=""> Security by Design
+### <img src="../assets/mascots/sophistec-nexus-badge.webp?v=4" height="56" align="absmiddle" alt=""> Security by Design
 <p align="center"><img src="../assets/svg/security-by-design.svg?v=12" width="100%" alt="Security by Design"></p>
 
-## <img src="../assets/mascots/sophistec-dev-house-badge.webp?v=3" height="56" align="absmiddle" alt=""> Technology & Engineering Capabilities
+## <img src="../assets/mascots/sophistec-dev-house-badge.webp?v=4" height="56" align="absmiddle" alt=""> Technology & Engineering Capabilities
 
-<img src="../assets/mascots/sophistec-dev-house-stand.webp?v=3" align="right" height="120" alt="Dex, the Sophistec Dev House mascot">
+<img src="../assets/mascots/sophistec-dev-house-stand.webp?v=4" align="right" height="120" alt="Dex, the Sophistec Dev House mascot">
 
 Sophistec combines product thinking, software engineering, artificial
 intelligence, data, infrastructure, and system integration to build
@@ -752,7 +752,7 @@ practical digital products from end to end.
 <img src="../assets/svg/motion/technology.en.svg" width="640" alt="Sophistec technology workflow">
 </p>
 
-### <img src="../assets/mascots/sophistec-omnichannel-badge.webp?v=3" height="56" align="absmiddle" alt=""> Frontend Development
+### <img src="../assets/mascots/sophistec-omnichannel-badge.webp?v=4" height="56" align="absmiddle" alt=""> Frontend Development
 
 <p>
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
@@ -770,7 +770,7 @@ practical digital products from end to end.
 
 We build SPA, SSR, and SSG experiences for responsive web applications, SaaS interfaces, management dashboards, admin panels, and customer portals. Our frontend work covers reusable component architecture, state management, design systems, authentication flows, API-first and real-time integration, accessibility, and performance optimization.
 
-### <img src="../assets/mascots/sophistec-optima-solutions-badge.webp?v=3" height="56" align="absmiddle" alt=""> Backend & API Engineering
+### <img src="../assets/mascots/sophistec-optima-solutions-badge.webp?v=4" height="56" align="absmiddle" alt=""> Backend & API Engineering
 
 <p>
   <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
@@ -789,7 +789,7 @@ We build SPA, SSR, and SSG experiences for responsive web applications, SaaS int
 
 Our backend work includes Go services, REST, GraphQL, gRPC, WebSockets, authentication and authorization with OAuth 2.0, JWT, and RBAC/ABAC, plus business logic, API gateways, service-to-service communication, background jobs, queues, workers, scheduled tasks, event processing, webhooks, notifications, audit trails, versioning, idempotency, rate limiting, caching, and third-party integrations.
 
-### <img src="../assets/mascots/sophistec-service-hub-badge.webp?v=3" height="56" align="absmiddle" alt=""> AI, LLM & Intelligent Systems
+### <img src="../assets/mascots/sophistec-service-hub-badge.webp?v=4" height="56" align="absmiddle" alt=""> AI, LLM & Intelligent Systems
 
 <p>
 <img src="https://img.shields.io/badge/Generative_AI-412991?style=flat-square&logo=openai&logoColor=white" alt="Generative AI">
@@ -824,7 +824,7 @@ knowledge and operational tools:
 
 <p align="center"><img src="../assets/svg/intelligent-application-architecture.svg?v=13" width="100%" alt="Intelligent application architecture connecting an AI agent with private knowledge and operational tools"></p>
 
-### <img src="../assets/mascots/sophistec-smart-rack-badge.webp?v=3" height="56" align="absmiddle" alt=""> RAG & Enterprise Knowledge Systems
+### <img src="../assets/mascots/sophistec-smart-rack-badge.webp?v=4" height="56" align="absmiddle" alt=""> RAG & Enterprise Knowledge Systems
 
 Our RAG-oriented architecture can include:
 
@@ -835,7 +835,7 @@ embeddings, vector databases, semantic retrieval, hybrid search,
 re-ranking, context construction, grounded generation, citations, and
 enterprise knowledge integration.
 
-### <img src="../assets/mascots/sophistec-travier-badge.webp?v=3" height="56" align="absmiddle" alt=""> Machine Learning & Data
+### <img src="../assets/mascots/sophistec-travier-badge.webp?v=4" height="56" align="absmiddle" alt=""> Machine Learning & Data
 
 <p>
 <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
@@ -849,7 +849,7 @@ analysis, visualization, feature engineering, classification,
 regression, clustering, predictive workflows, ML pipelines, model
 evaluation, and computer-vision-oriented applications.
 
-### <img src="../assets/mascots/sophistec-vendix-badge.webp?v=3" height="56" align="absmiddle" alt=""> Databases, Cache, Search & Data Infrastructure
+### <img src="../assets/mascots/sophistec-vendix-badge.webp?v=4" height="56" align="absmiddle" alt=""> Databases, Cache, Search & Data Infrastructure
 
 <p>
 <img src="https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white">
@@ -861,7 +861,7 @@ transactions · migrations · query optimization · caching · full-text
 search · search indexes · vector storage · semantic retrieval ·
 backup/recovery strategies · data integrity.
 
-### <img src="../assets/mascots/sophistec-wander-lens-badge.webp?v=3" height="56" align="absmiddle" alt=""> Databases & Data Infrastructure
+### <img src="../assets/mascots/sophistec-wander-lens-badge.webp?v=4" height="56" align="absmiddle" alt=""> Databases & Data Infrastructure
 
 <p>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
@@ -875,7 +875,7 @@ We work with relational data modeling, schema design, indexing, query
 optimization, caching, transactions, data integrity, migrations, vector
 storage, and semantic retrieval infrastructure.
 
-### <img src="../assets/mascots/sophistec-photo-walk-badge.webp?v=3" height="56" align="absmiddle" alt=""> Microservices, Distributed Systems & Event-Driven Architecture
+### <img src="../assets/mascots/sophistec-photo-walk-badge.webp?v=4" height="56" align="absmiddle" alt=""> Microservices, Distributed Systems & Event-Driven Architecture
 
 <p>
 <img src="https://img.shields.io/badge/Microservices-Architecture-0B5FFF?style=flat-square">
@@ -904,7 +904,7 @@ operational requirements, including:
 
 <p align="center"><img src="../assets/svg/microservices-architecture.svg?v=12" width="100%" alt="Microservices architecture from clients through API gateway, domain services, events, workers, automation, and data processing"></p>
 
-### <img src="../assets/mascots/sophistec-founder-scape-badge.webp?v=3" height="56" align="absmiddle" alt=""> Messaging, Queues & Event Processing
+### <img src="../assets/mascots/sophistec-founder-scape-badge.webp?v=4" height="56" align="absmiddle" alt=""> Messaging, Queues & Event Processing
 
 <p>
 <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white">
@@ -915,7 +915,7 @@ Message queues · publish/subscribe · background workers · asynchronous
 jobs · event consumers · retry/dead-letter strategies · notification
 pipelines · scheduled processing · data synchronization.
 
-### <img src="../assets/mascots/sophistec-dd-walk-badge.webp?v=3" height="56" align="absmiddle" alt=""> SaaS & Software Architecture
+### <img src="../assets/mascots/sophistec-dd-walk-badge.webp?v=4" height="56" align="absmiddle" alt=""> SaaS & Software Architecture
 
 Our engineering approach covers architecture beyond individual
 applications:
@@ -938,7 +938,7 @@ applications:
   <img src="../assets/svg/saas-organization-architecture.svg?v=14" width="100%" alt="SaaS organization architecture connecting users, identity, tenants, permissions, entitlements, billing, usage, audit and products">
 </p>
 
-### <img src="../assets/mascots/sophistec-chill-mama-badge.webp?v=3" height="56" align="absmiddle" alt=""> Integration Engineering
+### <img src="../assets/mascots/sophistec-chill-mama-badge.webp?v=4" height="56" align="absmiddle" alt=""> Integration Engineering
 
 Sophistec builds software that connects with wider digital ecosystems.
 
@@ -959,7 +959,7 @@ Integration areas can include:
 
 <p align="center"><img src="../assets/svg/integration-ecosystem.svg?v=12" width="100%" alt="Enterprise integration architecture connecting applications to internal services, external APIs, payments, marketplaces, logistics, government and healthcare systems, AI providers, and third-party SaaS"></p>
 
-### <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> DevOps, Cloud, Containers & Infrastructure
+### <img src="../assets/mascots/sophistec-global-badge.webp?v=4" height="56" align="absmiddle" alt=""> DevOps, Cloud, Containers & Infrastructure
 
 <p>
 <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white">
@@ -971,7 +971,7 @@ orchestration · reverse proxy · load balancing · deployment automation ·
 environment management · horizontal scaling · backups · health checks ·
 production monitoring.
 
-### <img src="../assets/mascots/sophistec-dev-house-badge.webp?v=3" height="56" align="absmiddle" alt=""> DevOps, Cloud & Infrastructure
+### <img src="../assets/mascots/sophistec-dev-house-badge.webp?v=4" height="56" align="absmiddle" alt=""> DevOps, Cloud & Infrastructure
 
 <p>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
@@ -988,7 +988,7 @@ troubleshooting.
 
 ---
 
-### <img src="../assets/mascots/sophistec-academy-badge.webp?v=3" height="56" align="absmiddle" alt=""> Additional Modern Engineering Capabilities
+### <img src="../assets/mascots/sophistec-academy-badge.webp?v=4" height="56" align="absmiddle" alt=""> Additional Modern Engineering Capabilities
 
 To complement the core stack above, Sophistec's engineering capability map also covers several important production-system areas:
 
@@ -1014,35 +1014,35 @@ To complement the core stack above, Sophistec's engineering capability map also 
 - **Data Governance Foundations:** data lifecycle, retention, access boundaries, audit trails, backups, recovery, and privacy-aware system design.
 - **Developer Platform Practices:** reusable shared services, common components, internal APIs, templates, automation, documentation, and standardized delivery workflows.
 
-### <img src="../assets/mascots/sophistec-studio-badge.webp?v=3" height="56" align="absmiddle" alt=""> Observability & Reliability Engineering
+### <img src="../assets/mascots/sophistec-studio-badge.webp?v=4" height="56" align="absmiddle" alt=""> Observability & Reliability Engineering
 
 Logging · metrics · monitoring · health checks · alerting · tracing ·
 distributed tracing · error tracking · uptime monitoring · performance
 profiling · incident troubleshooting · graceful failure · retry
 strategies · resilience patterns.
 
-### <img src="../assets/mascots/sophistec-growth-hub-badge.webp?v=3" height="56" align="absmiddle" alt=""> Security Engineering
+### <img src="../assets/mascots/sophistec-growth-hub-badge.webp?v=4" height="56" align="absmiddle" alt=""> Security Engineering
 
 Authentication · authorization · OAuth 2.0 · JWT · RBAC · ABAC · API
 keys · secrets management · TLS · encryption in transit · encryption at
 rest · audit logging · rate limiting · input validation · least
 privilege · secure API design · session security · security headers.
 
-### <img src="../assets/mascots/sophistec-aivora-badge.webp?v=3" height="56" align="absmiddle" alt=""> Testing & Quality Engineering
+### <img src="../assets/mascots/sophistec-aivora-badge.webp?v=4" height="56" align="absmiddle" alt=""> Testing & Quality Engineering
 
 Unit testing · integration testing · API testing · end-to-end testing ·
 regression testing · automated CI validation · linting · static analysis
 · code review · staging environments · performance testing ·
 documentation · maintainable architecture.
 
-### <img src="../assets/mascots/sophistec-aureon-badge.webp?v=3" height="56" align="absmiddle" alt=""> Platform Engineering
+### <img src="../assets/mascots/sophistec-aureon-badge.webp?v=4" height="56" align="absmiddle" alt=""> Platform Engineering
 
 Centralized identity · organizations · tenants · teams · roles ·
 permissions · SSO · product entitlements · subscription plans · billing
 · usage tracking · quotas · API keys · provisioning · audit trails ·
 multi-product account access.
 
-### <img src="../assets/mascots/sophistec-c4c-badge.webp?v=3" height="56" align="absmiddle" alt=""> Additional Engineering Coverage
+### <img src="../assets/mascots/sophistec-c4c-badge.webp?v=4" height="56" align="absmiddle" alt=""> Additional Engineering Coverage
 
 <table width="1260">
   <caption><img src="../assets/svg/table-width-spacer.svg?v=12" width="1260" height="1" alt=""></caption>
@@ -1067,7 +1067,7 @@ multi-product account access.
   </tbody>
 </table>
 
-## <img src="../assets/mascots/sophistec-data-craft-badge.webp?v=3" height="56" align="absmiddle" alt=""> Engineering Focus Areas
+## <img src="../assets/mascots/sophistec-data-craft-badge.webp?v=4" height="56" align="absmiddle" alt=""> Engineering Focus Areas
 
 <table width="1260">
   <caption><img src="../assets/svg/table-width-spacer.svg?v=12" width="1260" height="1" alt=""></caption>
@@ -1085,9 +1085,9 @@ multi-product account access.
   </tbody>
 </table>
 
-## <img src="../assets/mascots/sophistec-growth-hub-badge.webp?v=3" height="56" align="absmiddle" alt=""> From Product Idea to Production
+## <img src="../assets/mascots/sophistec-growth-hub-badge.webp?v=4" height="56" align="absmiddle" alt=""> From Product Idea to Production
 
-<img src="../assets/mascots/sophistec-growth-hub-stand.webp?v=3" align="right" height="120" alt="Nova, the Sophistec Growth Hub mascot">
+<img src="../assets/mascots/sophistec-growth-hub-stand.webp?v=4" align="right" height="120" alt="Nova, the Sophistec Growth Hub mascot">
 
 Sophistec's technology work is designed around the complete lifecycle of
 a digital product:
@@ -1099,9 +1099,9 @@ a digital product:
 This allows us to approach technology not as isolated code, but as a
 connected product, operational, and business system.
 
-## <img src="../assets/mascots/sophistec-academy-badge.webp?v=3" height="56" align="absmiddle" alt=""> Our Technology Philosophy
+## <img src="../assets/mascots/sophistec-academy-badge.webp?v=4" height="56" align="absmiddle" alt=""> Our Technology Philosophy
 
-<img src="../assets/mascots/sophistec-academy-stand.webp?v=3" align="right" height="120" alt="Sage, the Sophistec Academy mascot">
+<img src="../assets/mascots/sophistec-academy-stand.webp?v=4" align="right" height="120" alt="Sage, the Sophistec Academy mascot">
 
 > **Human ingenuity. AI acceleration. Practical impact.**
 
@@ -1126,7 +1126,7 @@ responsible, and designed to evolve**.
 
 ---
 
-## <img src="../assets/mascots/sophistec-omnichannel-badge.webp?v=3" height="56" align="absmiddle" alt=""> The Sophistec Engineering Loop
+## <img src="../assets/mascots/sophistec-omnichannel-badge.webp?v=4" height="56" align="absmiddle" alt=""> The Sophistec Engineering Loop
 
 <br clear="all">
 <p align="center">
@@ -1142,9 +1142,9 @@ improvement loop.</sub>
 
 ---
 
-## <img src="../assets/mascots/sophistec-aureon-badge.webp?v=3" height="56" align="absmiddle" alt=""> From Interface to Intelligence
+## <img src="../assets/mascots/sophistec-aureon-badge.webp?v=4" height="56" align="absmiddle" alt=""> From Interface to Intelligence
 
-<img src="../assets/mascots/sophistec-aureon-stand.webp?v=3" align="right" height="120" alt="Auro, the Sophistec Aureon mascot">
+<img src="../assets/mascots/sophistec-aureon-stand.webp?v=4" align="right" height="120" alt="Auro, the Sophistec Aureon mascot">
 
 Sophistec is designed to work across the complete technology stack
 rather than treating frontend, backend, infrastructure, data, and AI as
@@ -1156,7 +1156,7 @@ isolated disciplines.
 
 ---
 
-## <img src="../assets/mascots/sophistec-edu-pro-badge.webp?v=3" height="56" align="absmiddle" alt=""> Architecture Principles
+## <img src="../assets/mascots/sophistec-edu-pro-badge.webp?v=4" height="56" align="absmiddle" alt=""> Architecture Principles
 
 | Principle | How We Apply It |
 | --- | --- |
@@ -1171,7 +1171,7 @@ isolated disciplines.
 
 ---
 
-## <img src="../assets/mascots/sophistec-aivora-badge.webp?v=3" height="56" align="absmiddle" alt=""> AI-Native Product Architecture
+## <img src="../assets/mascots/sophistec-aivora-badge.webp?v=4" height="56" align="absmiddle" alt=""> AI-Native Product Architecture
 
 <br clear="all">
 <p align="center">
@@ -1185,7 +1185,7 @@ with software, and support real operational workflows.
 
 ---
 
-## <img src="../assets/mascots/sophistec-smart-rack-badge.webp?v=3" height="56" align="absmiddle" alt=""> Delivery Lifecycle
+## <img src="../assets/mascots/sophistec-smart-rack-badge.webp?v=4" height="56" align="absmiddle" alt=""> Delivery Lifecycle
 
 <p align="center">
   <img src="../assets/svg/delivery-lifecycle.svg?v=15" width="100%" alt="Eight-stage delivery lifecycle from discovery through strategy, architecture, build, validation, deployment, observation and scale">
@@ -1198,9 +1198,9 @@ production behavior → **improve and scale**.
 
 ---
 
-## <img src="../assets/mascots/sophistec-vendix-badge.webp?v=3" height="56" align="absmiddle" alt=""> Built for Real-World Systems
+## <img src="../assets/mascots/sophistec-vendix-badge.webp?v=4" height="56" align="absmiddle" alt=""> Built for Real-World Systems
 
-<img src="../assets/mascots/sophistec-vendix-stand.webp?v=3" align="right" height="120" alt="Vico, the Sophistec Vendix mascot">
+<img src="../assets/mascots/sophistec-vendix-stand.webp?v=4" align="right" height="120" alt="Vico, the Sophistec Vendix mascot">
 
 Our engineering capabilities are especially relevant to platforms where
 multiple domains need to work together:
@@ -1219,9 +1219,9 @@ wider platform ecosystem.
 
 ---
 
-## <img src="../assets/mascots/sophistec-edu-plus-badge.webp?v=3" height="56" align="absmiddle" alt=""> Engineering Maturity
+## <img src="../assets/mascots/sophistec-edu-plus-badge.webp?v=4" height="56" align="absmiddle" alt=""> Engineering Maturity
 
-<img src="../assets/mascots/sophistec-edu-plus-stand.webp?v=3" align="right" height="120" alt="Edo, the Sophistec Edu Plus mascot">
+<img src="../assets/mascots/sophistec-edu-plus-stand.webp?v=4" align="right" height="120" alt="Edo, the Sophistec Edu Plus mascot">
 
 A premium product is not defined only by its framework. We consider the
 operational characteristics that determine whether software is ready to
@@ -1238,9 +1238,9 @@ become infrastructure for a business.
 
 ---
 
-## <img src="../assets/mascots/sophistec-service-hub-badge.webp?v=3" height="56" align="absmiddle" alt=""> How We Work
+## <img src="../assets/mascots/sophistec-service-hub-badge.webp?v=4" height="56" align="absmiddle" alt=""> How We Work
 
-<img src="../assets/mascots/sophistec-service-hub-stand.webp?v=3" align="right" height="120" alt="Sam, the Sophistec Service Hub mascot">
+<img src="../assets/mascots/sophistec-service-hub-stand.webp?v=4" align="right" height="120" alt="Sam, the Sophistec Service Hub mascot">
 
 > We make ambitious ideas usable.
 
@@ -1257,33 +1257,33 @@ design, and ends with a solution that can create practical value.
 -   **Stronger together**: create with clients, partners, developers,
     creators, and communities.
 
-## <img src="../assets/mascots/sophistec-medicore-badge.webp?v=3" height="56" align="absmiddle" alt=""> Engineering Governance & Operational Maturity
+## <img src="../assets/mascots/sophistec-medicore-badge.webp?v=4" height="56" align="absmiddle" alt=""> Engineering Governance & Operational Maturity
 
-<img src="../assets/mascots/sophistec-medicore-stand.webp?v=3" align="right" height="120" alt="Marco, the Sophistec Medicore mascot">
+<img src="../assets/mascots/sophistec-medicore-stand.webp?v=4" align="right" height="120" alt="Marco, the Sophistec Medicore mascot">
 
 As systems become business-critical, engineering quality depends on more than implementation. Sophistec also considers how systems are changed, released, supported, documented, and continuously improved.
 
-### <img src="../assets/mascots/sophistec-career-hub-badge.webp?v=3" height="56" align="absmiddle" alt=""> API Lifecycle & Developer Experience
+### <img src="../assets/mascots/sophistec-career-hub-badge.webp?v=4" height="56" align="absmiddle" alt=""> API Lifecycle & Developer Experience
 <p align="center"><img src="../assets/svg/api-lifecycle.svg?v=12" width="100%" alt="API Lifecycle"></p>
 
 Contract-first design · OpenAPI / Swagger · versioning · consistent authentication and errors · contract testing · API observability · developer documentation.
 
-### <img src="../assets/mascots/sophistec-data-craft-badge.webp?v=3" height="56" align="absmiddle" alt=""> Product Learning Loop
+### <img src="../assets/mascots/sophistec-data-craft-badge.webp?v=4" height="56" align="absmiddle" alt=""> Product Learning Loop
 <p align="center"><img src="../assets/svg/product-feedback-loop.svg?v=12" width="100%" alt="Product Learning Loop"></p>
 
 Engineering delivery connects back to users and outcomes: understand the problem, validate assumptions, release iteratively, observe real usage, and use evidence to guide improvement.
 
-### <img src="../assets/mascots/sophistec-denticon-badge.webp?v=3" height="56" align="absmiddle" alt=""> Incident Response & Reliability
+### <img src="../assets/mascots/sophistec-denticon-badge.webp?v=4" height="56" align="absmiddle" alt=""> Incident Response & Reliability
 <p align="center"><img src="../assets/svg/incident-response-loop.svg?v=12" width="100%" alt="Incident Response Loop"></p>
 
 Production maturity includes detection, triage, containment, diagnosis, recovery, review, and preventive improvement.
 
-### <img src="../assets/mascots/sophistec-edu-plus-badge.webp?v=3" height="56" align="absmiddle" alt=""> Data Governance & Lifecycle
+### <img src="../assets/mascots/sophistec-edu-plus-badge.webp?v=4" height="56" align="absmiddle" alt=""> Data Governance & Lifecycle
 <p align="center"><img src="../assets/svg/data-governance-lifecycle.svg?v=12" width="100%" alt="Data Governance Lifecycle"></p>
 
 Architecture considers data purpose, classification, access boundaries, retention, auditability, backup/recovery, privacy-aware processing, and secure disposal.
 
-## <img src="../assets/mascots/sophistec-career-hub-badge.webp?v=3" height="56" align="absmiddle" alt=""> Documentation as Engineering
+## <img src="../assets/mascots/sophistec-career-hub-badge.webp?v=4" height="56" align="absmiddle" alt=""> Documentation as Engineering
 
 <table width="1200">
   <caption><img src="../assets/svg/table-width-spacer.svg?v=12" width="1200" height="1" alt=""></caption>
@@ -1306,7 +1306,7 @@ Architecture considers data purpose, classification, access boundaries, retentio
   </tbody>
 </table>
 
-## <img src="../assets/mascots/sophistec-dev-house-badge.webp?v=3" height="56" align="absmiddle" alt=""> Repository Standards
+## <img src="../assets/mascots/sophistec-dev-house-badge.webp?v=4" height="56" align="absmiddle" alt=""> Repository Standards
 
 ```text
 repository/
@@ -1331,34 +1331,34 @@ repository/
 
 `README` · `Architecture` · `API Docs` · `Tests` · `CI/CD` · `Security Policy` · `Contributing Guide` · `Changelog`
 
-## <img src="../assets/mascots/sophistec-photo-walk-badge.webp?v=3" height="56" align="absmiddle" alt=""> Open Source & Collaboration
+## <img src="../assets/mascots/sophistec-photo-walk-badge.webp?v=4" height="56" align="absmiddle" alt=""> Open Source & Collaboration
 
-<img src="../assets/mascots/sophistec-photo-walk-stand.webp?v=3" align="right" height="120" alt="Pace, the Sophistec Photo Walk mascot">
+<img src="../assets/mascots/sophistec-photo-walk-stand.webp?v=4" align="right" height="120" alt="Pace, the Sophistec Photo Walk mascot">
 
 Where appropriate, Sophistec can use GitHub as a public engineering surface for reusable libraries and SDKs, API examples, developer tooling, selected reference architectures, technical documentation, community contributions, and engineering research.
 
 > **Build openly where it creates value. Protect what must remain private. Document both deliberately.**
 
-## <img src="../assets/mascots/sophistec-key-trust-badge.webp?v=3" height="56" align="absmiddle" alt=""> Engineering Trust
+## <img src="../assets/mascots/sophistec-key-trust-badge.webp?v=4" height="56" align="absmiddle" alt=""> Engineering Trust
 
-<img src="../assets/mascots/sophistec-key-trust-stand.webp?v=3" align="right" height="120" alt="Kai, the Sophistec Key Trust mascot">
+<img src="../assets/mascots/sophistec-key-trust-stand.webp?v=4" align="right" height="120" alt="Kai, the Sophistec Key Trust mascot">
 
 Technical credibility should come from evidence rather than buzzwords: working products, clear architecture, maintained repositories, meaningful releases, automated testing, documented APIs, security practices, observable systems, reproducible deployment, and thoughtful engineering decisions.
 
 **The technology stack explains what we can use. The products and engineering practices demonstrate how we build.**
 
-## <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> Enterprise Engineering & Platform Direction
+## <img src="../assets/mascots/sophistec-global-badge.webp?v=4" height="56" align="absmiddle" alt=""> Enterprise Engineering & Platform Direction
 
-<img src="../assets/mascots/sophistec-global-stand.webp?v=3" align="right" height="120" alt="Vin, the Sophistec Global mascot">
+<img src="../assets/mascots/sophistec-global-stand.webp?v=4" align="right" height="120" alt="Vin, the Sophistec Global mascot">
 
 The next stage of Sophistec engineering is to evolve from a collection of products and technologies into a **coherent platform, architecture framework, developer ecosystem, and operational model**. The sections below describe that direction. Roadmap capabilities such as SDKs and CLI tooling should only be presented as generally available once implemented and supported.
 
-### <img src="../assets/mascots/sophistec-edu-pro-badge.webp?v=3" height="56" align="absmiddle" alt=""> Sophistec Engineering Framework
+### <img src="../assets/mascots/sophistec-edu-pro-badge.webp?v=4" height="56" align="absmiddle" alt=""> Sophistec Engineering Framework
 <p align="center"><img src="../assets/svg/engineering-framework.svg?v=12" width="100%" alt="Sophistec Engineering Framework"></p>
 
 Our framework uses eight pillars: **Product Value, Architecture, Security & Trust, Reliability, Performance, Operational Excellence, Cost Efficiency, and Sustainability & Evolution**.
 
-### <img src="../assets/mascots/sophistec-key-trust-badge.webp?v=3" height="56" align="absmiddle" alt=""> Sophistec Enterprise Platform
+### <img src="../assets/mascots/sophistec-key-trust-badge.webp?v=4" height="56" align="absmiddle" alt=""> Sophistec Enterprise Platform
 <p align="center"><img src="../assets/svg/enterprise-platform.svg?v=12" width="100%" alt="Sophistec Enterprise Platform"></p>
 
 ```text
@@ -1374,47 +1374,47 @@ Sophistec Platform
 
 Shared capabilities support product domains while allowing products to evolve independently.
 
-### <img src="../assets/mascots/sophistec-lumora-badge.webp?v=3" height="56" align="absmiddle" alt=""> Extension & Connector Framework
+### <img src="../assets/mascots/sophistec-lumora-badge.webp?v=4" height="56" align="absmiddle" alt=""> Extension & Connector Framework
 <p align="center"><img src="../assets/svg/extension-framework.svg?v=12" width="100%" alt="Extension Framework"></p>
 
 A modular extension model can separate **product core, modules, extensions, connectors, webhooks, and custom workflows**, making enterprise customization more controlled and maintainable.
 
-### <img src="../assets/mascots/sophistec-market-craft-badge.webp?v=3" height="56" align="absmiddle" alt=""> Developer Platform
+### <img src="../assets/mascots/sophistec-market-craft-badge.webp?v=4" height="56" align="absmiddle" alt=""> Developer Platform
 <p align="center"><img src="../assets/svg/developer-platform.svg?v=12" width="100%" alt="Developer Platform"></p>
 
 The developer-platform direction includes **documentation, API reference, SDKs, CLI tooling, sandbox environments, examples, starter kits, changelogs, status information, and integration guides**.
 
-### <img src="../assets/mascots/sophistec-medicore-badge.webp?v=3" height="56" align="absmiddle" alt=""> Developer Tooling Roadmap
+### <img src="../assets/mascots/sophistec-medicore-badge.webp?v=4" height="56" align="absmiddle" alt=""> Developer Tooling Roadmap
 <p align="center"><img src="../assets/svg/developer-tooling-roadmap.svg?v=12" width="100%" alt="Developer Tooling Roadmap"></p>
 
 Potential supported tooling includes JavaScript, Python, Go, and PHP SDKs plus a Sophistec CLI. These are **roadmap concepts**, not claims of current general availability unless separately published.
 
-## <img src="../assets/mascots/sophistec-denticon-badge.webp?v=3" height="56" align="absmiddle" alt=""> Reliability, Continuity & SRE
+## <img src="../assets/mascots/sophistec-denticon-badge.webp?v=4" height="56" align="absmiddle" alt=""> Reliability, Continuity & SRE
 <p align="center"><img src="../assets/svg/reliability-sre-model.svg?v=12" width="100%" alt="Reliability and SRE Model"></p>
 
 Enterprise operations consider **SLIs, SLOs, SLAs, availability, latency, error rates, RTO, RPO, disaster recovery, backup verification, failover, incident response, and business continuity**.
 
-## <img src="../assets/mascots/sophistec-aureon-badge.webp?v=3" height="56" align="absmiddle" alt=""> Cost & Capacity Engineering
+## <img src="../assets/mascots/sophistec-aureon-badge.webp?v=4" height="56" align="absmiddle" alt=""> Cost & Capacity Engineering
 <p align="center"><img src="../assets/svg/finops-lifecycle.svg?v=12" width="100%" alt="Cost and Capacity Engineering"></p>
 
 FinOps-oriented engineering connects **traffic, usage metering, capacity planning, cost allocation, cost per tenant/product, right-sizing, forecasting, and optimization**.
 
-## <img src="../assets/mascots/sophistec-dd-walk-badge.webp?v=3" height="56" align="absmiddle" alt=""> Sustainable Engineering
+## <img src="../assets/mascots/sophistec-dd-walk-badge.webp?v=4" height="56" align="absmiddle" alt=""> Sustainable Engineering
 <p align="center"><img src="../assets/svg/sustainability-engineering.svg?v=12" width="100%" alt="Sustainable Engineering"></p>
 
 Engineering sustainability includes resource efficiency, right-sizing, workload scheduling, sensible data retention, efficient storage, reduced unnecessary compute, and architecture longevity.
 
-## <img src="../assets/mascots/sophistec-optima-solutions-badge.webp?v=3" height="56" align="absmiddle" alt=""> Business Process Architecture
+## <img src="../assets/mascots/sophistec-optima-solutions-badge.webp?v=4" height="56" align="absmiddle" alt=""> Business Process Architecture
 <p align="center"><img src="../assets/svg/business-process-architecture.svg?v=12" width="100%" alt="Business Process Architecture"></p>
 
 Sophistec connects technology to business processes across **finance, operations, sales, customer service, healthcare, commerce, data, and intelligent automation**.
 
-## <img src="../assets/mascots/sophistec-market-craft-badge.webp?v=3" height="56" align="absmiddle" alt=""> Industry Solution Map
+## <img src="../assets/mascots/sophistec-market-craft-badge.webp?v=4" height="56" align="absmiddle" alt=""> Industry Solution Map
 <p align="center"><img src="../assets/svg/industry-solutions.svg?v=12" width="100%" alt="Industry Solution Map"></p>
 
 Current and adjacent solution contexts include **healthcare, commerce & retail, professional services, education, enterprise operations, data & analytics, and cross-border digital business**.
 
-## <img src="../assets/mascots/sophistec-nexus-badge.webp?v=3" height="56" align="absmiddle" alt=""> Sophistec Architecture Center
+## <img src="../assets/mascots/sophistec-nexus-badge.webp?v=4" height="56" align="absmiddle" alt=""> Sophistec Architecture Center
 <p align="center"><img src="../assets/svg/architecture-center.svg?v=12" width="100%" alt="Sophistec Architecture Center"></p>
 
 The Architecture Center is a knowledge model for organizing reusable engineering guidance:
@@ -1437,12 +1437,12 @@ architecture/
 └── runbooks/
 ```
 
-## <img src="../assets/mascots/sophistec-edu-pro-badge.webp?v=3" height="56" align="absmiddle" alt=""> Architecture Review Framework
+## <img src="../assets/mascots/sophistec-edu-pro-badge.webp?v=4" height="56" align="absmiddle" alt=""> Architecture Review Framework
 <p align="center"><img src="../assets/svg/architecture-review.svg?v=12" width="100%" alt="Architecture Review Framework"></p>
 
 Major systems can be reviewed against **product value, architecture, scalability, security, reliability, performance, observability, data, integration, AI controls, cost, maintainability, disaster recovery, and documentation**. Important decisions should be captured through Architecture Decision Records (ADRs).
 
-## <img src="../assets/mascots/sophistec-c4c-badge.webp?v=3" height="56" align="absmiddle" alt=""> Enterprise Architecture Checklist
+## <img src="../assets/mascots/sophistec-c4c-badge.webp?v=4" height="56" align="absmiddle" alt=""> Enterprise Architecture Checklist
 
 <table width="1200">
   <caption><img src="../assets/svg/table-width-spacer.svg?v=12" width="1200" height="1" alt=""></caption>
@@ -1470,15 +1470,15 @@ Major systems can be reviewed against **product value, architecture, scalability
 </table>
 
 
-## <img src="../assets/mascots/sophistec-key-trust-badge.webp?v=3" height="56" align="absmiddle" alt=""> Enterprise Trust & Assurance
+## <img src="../assets/mascots/sophistec-key-trust-badge.webp?v=4" height="56" align="absmiddle" alt=""> Enterprise Trust & Assurance
 
-<img src="../assets/mascots/sophistec-key-trust-stand.webp?v=3" align="right" height="120" alt="Kai, the Sophistec Key Trust mascot">
+<img src="../assets/mascots/sophistec-key-trust-stand.webp?v=4" align="right" height="120" alt="Kai, the Sophistec Key Trust mascot">
 
 Enterprise technology requires more than feature breadth. Sophistec's trust model brings together security, privacy, reliability, governance, compliance evidence, and transparency.
 
 <p align="center"><img src="../assets/svg/enterprise-trust-model.svg?v=12" width="100%" alt="Enterprise Trust Model"></p>
 
-### <img src="../assets/mascots/sophistec-nexus-badge.webp?v=3" height="56" align="absmiddle" alt=""> Trust Center Direction
+### <img src="../assets/mascots/sophistec-nexus-badge.webp?v=4" height="56" align="absmiddle" alt=""> Trust Center Direction
 
 <p align="center"><img src="../assets/svg/trust-center-model.svg?v=12" width="100%" alt="Trust Center Information Model"></p>
 
@@ -1495,7 +1495,7 @@ A future Sophistec Trust Center can centralize information such as:
 
 > Sophistec should distinguish between **compliance-aware architecture**, **compliance readiness**, and an independently verified **certification**. Certifications should never be claimed unless they have actually been obtained.
 
-## <img src="../assets/mascots/sophistec-aivora-badge.webp?v=3" height="56" align="absmiddle" alt=""> Responsible AI Framework
+## <img src="../assets/mascots/sophistec-aivora-badge.webp?v=4" height="56" align="absmiddle" alt=""> Responsible AI Framework
 
 <p align="center"><img src="../assets/svg/responsible-ai-lifecycle.svg?v=12" width="100%" alt="Responsible AI Lifecycle"></p>
 
@@ -1512,7 +1512,7 @@ Sophistec's AI direction should be governed by:
 - **Failure handling** for unavailable tools, uncertain context, and unsafe actions.
 - **Responsible automation** so AI accelerates people without silently bypassing controls.
 
-## <img src="../assets/mascots/sophistec-growth-hub-badge.webp?v=3" height="56" align="absmiddle" alt=""> Product Maturity Model
+## <img src="../assets/mascots/sophistec-growth-hub-badge.webp?v=4" height="56" align="absmiddle" alt=""> Product Maturity Model
 
 <p align="center"><img src="../assets/svg/product-maturity-lifecycle.svg?v=12" width="100%" alt="Product Maturity Lifecycle"></p>
 
@@ -1538,7 +1538,7 @@ Sophistec's AI direction should be governed by:
 
 Product repositories should clearly communicate maturity rather than making every project appear equally production-ready.
 
-## <img src="../assets/mascots/sophistec-omnichannel-badge.webp?v=3" height="56" align="absmiddle" alt=""> API Versioning & Deprecation
+## <img src="../assets/mascots/sophistec-omnichannel-badge.webp?v=4" height="56" align="absmiddle" alt=""> API Versioning & Deprecation
 
 <p align="center"><img src="../assets/svg/api-version-lifecycle.svg?v=12" width="100%" alt="API Version Lifecycle"></p>
 
@@ -1554,7 +1554,7 @@ Recommended principles:
 - maintain compatibility where reasonable,
 - monitor usage before retiring an API.
 
-## <img src="../assets/mascots/sophistec-smart-rack-badge.webp?v=3" height="56" align="absmiddle" alt=""> Deployment Models
+## <img src="../assets/mascots/sophistec-smart-rack-badge.webp?v=4" height="56" align="absmiddle" alt=""> Deployment Models
 
 <p align="center"><img src="../assets/svg/deployment-models.svg?v=12" width="100%" alt="Deployment Models"></p>
 
@@ -1568,13 +1568,13 @@ Depending on the product and customer requirements, architecture may support dif
 
 Availability of a deployment model should be stated per product rather than assumed globally.
 
-## <img src="../assets/mascots/sophistec-service-hub-badge.webp?v=3" height="56" align="absmiddle" alt=""> Release, Maintenance & Support Lifecycle
+## <img src="../assets/mascots/sophistec-service-hub-badge.webp?v=4" height="56" align="absmiddle" alt=""> Release, Maintenance & Support Lifecycle
 
 <p align="center"><img src="../assets/svg/release-support-lifecycle.svg?v=12" width="100%" alt="Release and Support Lifecycle"></p>
 
 A mature release process connects development with testing, preview channels, general availability, production observation, maintenance, patching, and where appropriate long-term support.
 
-## <img src="../assets/mascots/sophistec-c4c-badge.webp?v=3" height="56" align="absmiddle" alt=""> Integration Catalog
+## <img src="../assets/mascots/sophistec-c4c-badge.webp?v=4" height="56" align="absmiddle" alt=""> Integration Catalog
 
 <p align="center"><img src="../assets/svg/integration-catalog.svg?v=12" width="100%" alt="Integration Catalog"></p>
 
@@ -1597,13 +1597,13 @@ Sophistec's integration ecosystem can be organized as a reusable catalog rather 
 
 Each production connector should ultimately have ownership, versioning, authentication, observability, error handling, retry behavior, documentation, and support expectations.
 
-## <img src="../assets/mascots/sophistec-founder-scape-badge.webp?v=3" height="56" align="absmiddle" alt=""> Why Sophistec Engineering
+## <img src="../assets/mascots/sophistec-founder-scape-badge.webp?v=4" height="56" align="absmiddle" alt=""> Why Sophistec Engineering
 
-<img src="../assets/mascots/sophistec-founder-scape-stand.webp?v=3" align="right" height="120" alt="Echo, the Founder Scape mascot">
+<img src="../assets/mascots/sophistec-founder-scape-stand.webp?v=4" align="right" height="120" alt="Echo, the Founder Scape mascot">
 
 We connect **strategy, product thinking, engineering, data, AI, infrastructure, and integration** so digital products are designed as complete operating systems rather than isolated applications.
 
-### <img src="../assets/mascots/sophistec-omnichannel-badge.webp?v=3" height="56" align="absmiddle" alt=""> What We Optimize For
+### <img src="../assets/mascots/sophistec-omnichannel-badge.webp?v=4" height="56" align="absmiddle" alt=""> What We Optimize For
 
 - **Clarity**: architecture and ownership should be understandable.
 - **Interoperability**: products should connect through well-defined interfaces.
@@ -1613,15 +1613,15 @@ We connect **strategy, product thinking, engineering, data, AI, infrastructure, 
 - **Intelligence**: AI should have trusted context, controlled tools, and measurable purpose.
 - **Evolution**: systems should support change without unnecessary rewrites.
 
-## <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> Build With Us
+## <img src="../assets/mascots/sophistec-global-badge.webp?v=4" height="56" align="absmiddle" alt=""> Build With Us
 
-<img src="../assets/mascots/sophistec-global-stand.webp?v=3" align="right" height="120" alt="Vin, the Sophistec Global mascot">
+<img src="../assets/mascots/sophistec-global-stand.webp?v=4" align="right" height="120" alt="Vin, the Sophistec Global mascot">
 
 Sophistec is interested in collaborations around **SaaS, enterprise software, healthcare technology, omnichannel systems, AI agents, RAG, automation, data platforms, integrations, and cross-border digital products**.
 
 For product, engineering, partnership, or ecosystem conversations, use the contact channels below.
 
-## <img src="../assets/mascots/sophistec-chill-mama-badge.webp?v=3" height="56" align="absmiddle" alt=""> Connect with Us
+## <img src="../assets/mascots/sophistec-chill-mama-badge.webp?v=4" height="56" align="absmiddle" alt=""> Connect with Us
 
 <div align="center">
 
@@ -1660,41 +1660,41 @@ For product, engineering, partnership, or ecosystem conversations, use the conta
 ---
 
 <p align="center">
-  <img src="../assets/mascots/sophistec-global-stand.webp?v=3" height="72" alt="Vin">
-  <img src="../assets/mascots/sophistec-dev-house-stand.webp?v=3" height="72" alt="Dex">
-  <img src="../assets/mascots/sophistec-academy-stand.webp?v=3" height="72" alt="Sage">
-  <img src="../assets/mascots/sophistec-studio-stand.webp?v=3" height="72" alt="Lenz">
-  <img src="../assets/mascots/sophistec-growth-hub-stand.webp?v=3" height="72" alt="Nova">
-  <img src="../assets/mascots/sophistec-aivora-stand.webp?v=3" height="72" alt="Ivo">
-  <img src="../assets/mascots/sophistec-aureon-stand.webp?v=3" height="72" alt="Auro">
-  <img src="../assets/mascots/sophistec-c4c-stand.webp?v=3" height="72" alt="Cleo">
-  <img src="../assets/mascots/sophistec-career-hub-stand.webp?v=3" height="72" alt="Cara">
-  <img src="../assets/mascots/sophistec-data-craft-stand.webp?v=3" height="72" alt="Dara">
-  <img src="../assets/mascots/sophistec-denticon-stand.webp?v=3" height="72" alt="Dena">
-  <img src="../assets/mascots/sophistec-edu-plus-stand.webp?v=3" height="72" alt="Edo">
-  <img src="../assets/mascots/sophistec-edu-pro-stand.webp?v=3" height="72" alt="Sofi">
-  <img src="../assets/mascots/sophistec-key-trust-stand.webp?v=3" height="72" alt="Kai">
-  <img src="../assets/mascots/sophistec-lumora-stand.webp?v=3" height="72" alt="Lumi">
-  <img src="../assets/mascots/sophistec-market-craft-stand.webp?v=3" height="72" alt="Clara">
-  <img src="../assets/mascots/sophistec-medicore-stand.webp?v=3" height="72" alt="Marco">
-  <img src="../assets/mascots/sophistec-nexus-stand.webp?v=3" height="72" alt="Neo &amp; Nia">
-  <img src="../assets/mascots/sophistec-omnichannel-stand.webp?v=3" height="72" alt="Link">
-  <img src="../assets/mascots/sophistec-travier-stand.webp?v=3" height="72" alt="Tavi">
-  <img src="../assets/mascots/sophistec-optima-solutions-stand.webp?v=3" height="72" alt="Oliver">
-  <img src="../assets/mascots/sophistec-photo-walk-stand.webp?v=3" height="72" alt="Pace">
-  <img src="../assets/mascots/sophistec-service-hub-stand.webp?v=3" height="72" alt="Sam">
-  <img src="../assets/mascots/sophistec-smart-rack-stand.webp?v=3" height="72" alt="Rafi">
-  <img src="../assets/mascots/sophistec-vendix-stand.webp?v=3" height="72" alt="Vico">
-  <img src="../assets/mascots/sophistec-wander-lens-stand.webp?v=3" height="72" alt="Mira">
-  <img src="../assets/mascots/sophistec-founder-scape-stand.webp?v=3" height="72" alt="Echo">
-  <img src="../assets/mascots/sophistec-dd-walk-stand.webp?v=3" height="72" alt="Dash">
-  <img src="../assets/mascots/sophistec-chill-mama-stand.webp?v=3" height="72" alt="Nana">
+  <img src="../assets/mascots/sophistec-global-stand.webp?v=4" height="72" alt="Vin">
+  <img src="../assets/mascots/sophistec-dev-house-stand.webp?v=4" height="72" alt="Dex">
+  <img src="../assets/mascots/sophistec-academy-stand.webp?v=4" height="72" alt="Sage">
+  <img src="../assets/mascots/sophistec-studio-stand.webp?v=4" height="72" alt="Lenz">
+  <img src="../assets/mascots/sophistec-growth-hub-stand.webp?v=4" height="72" alt="Nova">
+  <img src="../assets/mascots/sophistec-aivora-stand.webp?v=4" height="72" alt="Ivo">
+  <img src="../assets/mascots/sophistec-aureon-stand.webp?v=4" height="72" alt="Auro">
+  <img src="../assets/mascots/sophistec-c4c-stand.webp?v=4" height="72" alt="Cleo">
+  <img src="../assets/mascots/sophistec-career-hub-stand.webp?v=4" height="72" alt="Cara">
+  <img src="../assets/mascots/sophistec-data-craft-stand.webp?v=4" height="72" alt="Dara">
+  <img src="../assets/mascots/sophistec-denticon-stand.webp?v=4" height="72" alt="Dena">
+  <img src="../assets/mascots/sophistec-edu-plus-stand.webp?v=4" height="72" alt="Edo">
+  <img src="../assets/mascots/sophistec-edu-pro-stand.webp?v=4" height="72" alt="Sofi">
+  <img src="../assets/mascots/sophistec-key-trust-stand.webp?v=4" height="72" alt="Kai">
+  <img src="../assets/mascots/sophistec-lumora-stand.webp?v=4" height="72" alt="Lumi">
+  <img src="../assets/mascots/sophistec-market-craft-stand.webp?v=4" height="72" alt="Clara">
+  <img src="../assets/mascots/sophistec-medicore-stand.webp?v=4" height="72" alt="Marco">
+  <img src="../assets/mascots/sophistec-nexus-stand.webp?v=4" height="72" alt="Neo &amp; Nia">
+  <img src="../assets/mascots/sophistec-omnichannel-stand.webp?v=4" height="72" alt="Link">
+  <img src="../assets/mascots/sophistec-travier-stand.webp?v=4" height="72" alt="Tavi">
+  <img src="../assets/mascots/sophistec-optima-solutions-stand.webp?v=4" height="72" alt="Oliver">
+  <img src="../assets/mascots/sophistec-photo-walk-stand.webp?v=4" height="72" alt="Pace">
+  <img src="../assets/mascots/sophistec-service-hub-stand.webp?v=4" height="72" alt="Sam">
+  <img src="../assets/mascots/sophistec-smart-rack-stand.webp?v=4" height="72" alt="Rafi">
+  <img src="../assets/mascots/sophistec-vendix-stand.webp?v=4" height="72" alt="Vico">
+  <img src="../assets/mascots/sophistec-wander-lens-stand.webp?v=4" height="72" alt="Mira">
+  <img src="../assets/mascots/sophistec-founder-scape-stand.webp?v=4" height="72" alt="Echo">
+  <img src="../assets/mascots/sophistec-dd-walk-stand.webp?v=4" height="72" alt="Dash">
+  <img src="../assets/mascots/sophistec-chill-mama-stand.webp?v=4" height="72" alt="Nana">
   <br><sub>The Sophistec Global Assistants</sub>
 </p>
 
 <div align="center">
 
-### <img src="../assets/mascots/sophistec-global-badge.webp?v=3" height="56" align="absmiddle" alt=""> "Building The Future, One Step At A Time." <img src="../assets/mascots/sophistec-dev-house-badge.webp?v=3" height="56" align="absmiddle" alt="">
+### <img src="../assets/mascots/sophistec-global-badge.webp?v=4" height="56" align="absmiddle" alt=""> "Building The Future, One Step At A Time." <img src="../assets/mascots/sophistec-dev-house-badge.webp?v=4" height="56" align="absmiddle" alt="">
 
 <br>
 
