@@ -7,7 +7,7 @@
 #   mascots  assets/mascots/<slug>-stand|badge  <- Marketing/Character/Mascot/<Brand - Mascot>/Full Body/... Default.png
 #            assets/mascots/<slug>-wave|hi      <- Marketing/Character/Stickers - Animation/.../WhatsApp/01 Hi ...webp
 #   tiles    assets/town/<slug>.webp            <- Marketing/Bangunan 3D/<Brand - Mascot>/Animasi/... Transparan.webm
-#                                                  (10 s of motion at 10 fps, then the 5 s rest as one held frame)
+#                                                  (motion at 2x speed, 15 fps, then the rest as one held frame)
 #   diagram  the 19 logos embedded in assets/svg/product-constellation.svg
 #
 # Source folder: SOPHISTEC_SOURCE (default C:/Users/imd09.EVERBIZ/Downloads/Check), holding
@@ -102,10 +102,12 @@ def building_frames(slug, fps=12, move_s=10):
         return [Image.open(p).convert('RGBA') for p in sorted(glob.glob(td + '/*.png'))]
 
 
-def tiles(slugs, W=300, H=255, fps=10, quality=68):
+def tiles(slugs, W=300, H=255, fps=15, speed=2.0, quality=68):
+    # fps: playback frames per second. speed: how much faster than the source (owner: the source
+    # motion is too slow). The source's 10 s of motion plays in 10 / speed s, its 5 s rest in 5 / speed s.
     k = W / 400  # layout was drawn for the old 400 x 340 tile
     for slug in slugs:
-        frames = building_frames(slug, fps)
+        frames = building_frames(slug, fps / speed)
         L = lambda v: round(v * k)
         # one crop box for every frame, so the building does not jump
         boxes = [fr.split()[-1].point(lambda v: 255 if v > 8 else 0).getbbox() for fr in frames]
@@ -123,9 +125,9 @@ def tiles(slugs, W=300, H=255, fps=10, quality=68):
             c.alpha_composite(b, (x0, L(336) - th))
             c.alpha_composite(man, (L(396) - man.width, L(336) - man.height))
             out_frames.append(c)
-        # the source rests for 5 s after 10 s of motion: hold the last frame that long
+        # the source rests 5 s after its motion: hold the last frame for that rest, sped up the same
         durs = [round(1000 / fps)] * len(out_frames)
-        durs[-1] = 5000
+        durs[-1] = round(5000 / speed)
         p = OUT + f'town/{slug}.webp'
         out_frames[0].save(p, save_all=True, append_images=out_frames[1:], duration=durs, loop=0,
                            quality=quality, method=4, lossless=False, minimize_size=True)
